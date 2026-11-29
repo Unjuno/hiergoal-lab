@@ -1,0 +1,43 @@
+{
+  "files": {
+    "authorization.json": {
+      "sha256": "7de10ad905a924208e936ec51c9d1efbb168444aa22487a523d9ab88a7a9e70d",
+      "size": 330
+    },
+    "ci-audit.json": {
+      "sha256": "9558e361f6a29391835bed59739d0528bde44c6647d1d33f21d067bb212c0b92",
+      "size": 1703
+    },
+    "ci-host.json": {
+      "sha256": "7756b5929c3056f99177e1f93590b75bde181d3e16a9ecbde1a12a2799542322",
+      "size": 297
+    },
+    "execution.json": {
+      "sha256": "32bff0485ab652e3db8a3ee52af8331be145167b72f1b5e2c1bd8daa92f06755",
+      "size": 135
+    },
+    "manifest.json": {
+      "sha256": "e98724d820814eaac7ead0f3a51f1cb0921944f495489b65f3f4e6cc300f89c6",
+      "size": 25928
+    },
+    "screen-0-0-18686-A.jsonl": {
+      "sha256": "14a2894ef413fceb7438c9fb063a3a613face92c21a721fe4703f209e36c6a78",
+      "size": 4226
+    },
+    "summary.json": {
+      "sha256": "9558e361f6a29391835bed59739d0528bde44c6647d1d33f21d067bb212c0b92",
+      "size": 1703
+    }
+  },
+  "identity": {
+    "attempt": "1",
+    "commit": "62b0a08ed66ff6b137d33987980ca48941876b88",
+    "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+    "phase": "screen",
+    "repository": "Unjuno/hiergoal-lab",
+    "run_id": "46259287207",
+    "workflow": ".github/workflows/trajectory-v03.yml"
+  },
+  "runner_outcome": "failure",
+  "screen_run_id": ""
+}

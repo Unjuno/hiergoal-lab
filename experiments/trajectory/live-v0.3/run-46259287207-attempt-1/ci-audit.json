@@ -1,0 +1,64 @@
+{
+  "assigned": 6,
+  "audit": "PASS",
+  "calls_started": 1,
+  "complete": false,
+  "complete_usage": false,
+  "efficacy": "UNCERTAIN",
+  "known_tokens": 0,
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "observed_models": [],
+  "rows": [
+    {
+      "arm": "A",
+      "blocked": 0,
+      "calls_started": 1,
+      "complete_usage": false,
+      "invalid_builds": 0,
+      "invalid_release": 0,
+      "known_tokens": 0,
+      "reason": "transport",
+      "redundant_builds": 0,
+      "root_sha256": "cf8e187543b7e0c1d8dac83f304ea15c3d4481f64f8a6912d241b96f6302b78b",
+      "slot": "screen-0-0-18686-A",
+      "status": "UNCERTAIN",
+      "task_id": "screen-0-0-18686",
+      "ticks": 0,
+      "trace_final_sha256": "cee6d31c7ee121e068404a0d45df360708ca2744e0d4d921ba2b6cf3ae667209",
+      "world_outcome": "running"
+    },
+    {
+      "arm": "A",
+      "slot": "screen-0-1-32243-A",
+      "status": "NOT_RUN",
+      "task_id": "screen-0-1-32243"
+    },
+    {
+      "arm": "A",
+      "slot": "screen-1-0-89884-A",
+      "status": "NOT_RUN",
+      "task_id": "screen-1-0-89884"
+    },
+    {
+      "arm": "A",
+      "slot": "screen-1-1-26640-A",
+      "status": "NOT_RUN",
+      "task_id": "screen-1-1-26640"
+    },
+    {
+      "arm": "A",
+      "slot": "screen-2-0-24247-A",
+      "status": "NOT_RUN",
+      "task_id": "screen-2-0-24247"
+    },
+    {
+      "arm": "A",
+      "slot": "screen-2-1-77019-A",
+      "status": "NOT_RUN",
+      "task_id": "screen-2-1-77019"
+    }
+  ],
+  "screen_eligible": false,
+  "split": "screen",
+  "time_audit_limit": "time budget is enforced by runner but not independently reconstructed; no latency inference from this audit"
+}

@@ -1,0 +1,10 @@
+{
+  "attempt": "1",
+  "commit": "62b0a08ed66ff6b137d33987980ca48941876b88",
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "phase": "screen",
+  "repository": "Unjuno/hiergoal-lab",
+  "run_id": "46259287207",
+  "screen_run_id": "",
+  "workflow": ".github/workflows/trajectory-v03.yml"
+}
