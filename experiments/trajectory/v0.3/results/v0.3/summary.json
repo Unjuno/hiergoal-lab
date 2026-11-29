@@ -1,0 +1,16 @@
+{
+  "abstract_states_summed": 24775,
+  "api_requests": 0,
+  "apparatus": "PASS",
+  "elapsed_seconds": 17.365340176000018,
+  "exact_cells": 900,
+  "llm_efficacy": "UNCERTAIN",
+  "note": "abstract-state representative cross-check; not exhaustive distinct raw histories or independent policy validation",
+  "optimal_inclusion_checks": 180,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "protocol_sha256": "632299b8c7bc41fdd2cbdacc37979dd3fb48427a44036e298657a1e3f3885e1f",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "reachability_cases": 75,
+  "transition_checks": 116862
+}

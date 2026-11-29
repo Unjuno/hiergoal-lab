@@ -1,0 +1,10 @@
+{
+  "api_requests": 0,
+  "elapsed_seconds": 15.354502948000004,
+  "exact_cells_checked": 900,
+  "exact_scalar_checks": 7200,
+  "method": "backward recurrence shares frozen transition and proposal; production receipt projection verified separately",
+  "normal_C_E_success_ties": 72,
+  "scalar_metrics_per_cell": 8,
+  "status": "PASS"
+}

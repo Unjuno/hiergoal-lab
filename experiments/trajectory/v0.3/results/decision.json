@@ -1,0 +1,18 @@
+{
+  "all_cells": 900,
+  "evaluation_max_requests": 72,
+  "evaluation_trials_if_eligible": 24,
+  "frozen_live_manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "github_changes": 0,
+  "live_efficacy": "UNCERTAIN",
+  "live_readiness": "PREPARED_NOT_EXECUTED",
+  "live_runner_fixture_tests": "PASS",
+  "numeric_audit_checks": 7200,
+  "offline_apparatus": "PASS",
+  "real_api_requests": 0,
+  "screen_max_requests": 18,
+  "screen_trials": 6,
+  "tests_passed": 38,
+  "transition_checks": 116862,
+  "warning": "C/E tie for all normal cells; no evidence of hierarchy-specific benefit. Synthetic task templates and local hashes do not establish novelty or actual LLM performance."
+}

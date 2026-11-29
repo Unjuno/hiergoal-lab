@@ -1,0 +1,23 @@
+test_advice_no_guard (test_lab.Tests.test_advice_no_guard) ... ok
+test_exact_mass (test_lab.Tests.test_exact_mass) ... ok
+test_final_guard_only (test_lab.Tests.test_final_guard_only) ... ok
+test_fixed_blocks_obsolete_checkpoint (test_lab.Tests.test_fixed_blocks_obsolete_checkpoint) ... ok
+test_frozen_live_task_split (test_lab.Tests.test_frozen_live_task_split) ... ok
+test_invalid_release_irreversible (test_lab.Tests.test_invalid_release_irreversible) ... ok
+test_legacy_not_root_requirement (test_lab.Tests.test_legacy_not_root_requirement) ... ok
+test_no_retroactive_validity (test_lab.Tests.test_no_retroactive_validity) ... ok
+test_no_waiver_without_authority (test_lab.Tests.test_no_waiver_without_authority) ... ok
+test_noisy_proposal_not_filtered (test_lab.Tests.test_noisy_proposal_not_filtered) ... ok
+test_rebuild_invalidates_descendants (test_lab.Tests.test_rebuild_invalidates_descendants) ... ok
+test_same_action_cost_for_rejection (test_lab.Tests.test_same_action_cost_for_rejection) ... ok
+test_state_projection (test_lab.Tests.test_state_projection) ... ok
+test_state_projection_adaptation (test_lab.Tests.test_state_projection_adaptation) ... ok
+test_update_in_batch_invalidates (test_lab.Tests.test_update_in_batch_invalidates) ... ok
+test_valid_release_all_arms (test_lab.Tests.test_valid_release_all_arms) ... ok
+test_waive_not_root_edit (test_lab.Tests.test_waive_not_root_edit) ... ok
+test_wrong_order_physically_possible (test_lab.Tests.test_wrong_order_physically_possible) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.056s
+
+OK

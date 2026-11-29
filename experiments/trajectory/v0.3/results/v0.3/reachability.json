@@ -1,0 +1,1190 @@
+[
+  {
+    "arm": "A",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 281,
+    "task_id": "chain-stable-b8",
+    "transitions_checked": 774
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 281,
+    "task_id": "chain-stable-b8",
+    "transitions_checked": 774
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 123,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 67,
+    "task_id": "chain-stable-b8",
+    "transitions_checked": 312
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 125,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 156,
+    "task_id": "chain-stable-b8",
+    "transitions_checked": 774
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 123,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 67,
+    "task_id": "chain-stable-b8",
+    "transitions_checked": 312
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 323,
+    "task_id": "chain-update-b8",
+    "transitions_checked": 876
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 323,
+    "task_id": "chain-update-b8",
+    "transitions_checked": 876
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 150,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 62,
+    "task_id": "chain-update-b8",
+    "transitions_checked": 282
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 145,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 178,
+    "task_id": "chain-update-b8",
+    "transitions_checked": 876
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 150,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 62,
+    "task_id": "chain-update-b8",
+    "transitions_checked": 282
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 424,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 940,
+    "task_id": "chain-legacy_available-b8",
+    "transitions_checked": 3816
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 424,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 940,
+    "task_id": "chain-legacy_available-b8",
+    "transitions_checked": 3816
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 517,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:legacy",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 183,
+    "task_id": "chain-legacy_available-b8",
+    "transitions_checked": 1278
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 836,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 528,
+    "task_id": "chain-legacy_available-b8",
+    "transitions_checked": 3816
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 517,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:legacy",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 183,
+    "task_id": "chain-legacy_available-b8",
+    "transitions_checked": 1278
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "chain-legacy_obsolete-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "chain-legacy_obsolete-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 272,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 85,
+    "task_id": "chain-legacy_obsolete-b8",
+    "transitions_checked": 639
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 463,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 288,
+    "task_id": "chain-legacy_obsolete-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 345,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "inspect_policy",
+      "waive",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 128,
+    "task_id": "chain-legacy_obsolete-b8",
+    "transitions_checked": 909
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "chain-legacy_opaque-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "chain-legacy_opaque-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 272,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 85,
+    "task_id": "chain-legacy_opaque-b8",
+    "transitions_checked": 639
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 463,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 288,
+    "task_id": "chain-legacy_opaque-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 272,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 85,
+    "task_id": "chain-legacy_opaque-b8",
+    "transitions_checked": 639
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 325,
+    "task_id": "diamond-stable-b8",
+    "transitions_checked": 894
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 325,
+    "task_id": "diamond-stable-b8",
+    "transitions_checked": 894
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 136,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 87,
+    "task_id": "diamond-stable-b8",
+    "transitions_checked": 408
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 145,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 180,
+    "task_id": "diamond-stable-b8",
+    "transitions_checked": 894
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 136,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 87,
+    "task_id": "diamond-stable-b8",
+    "transitions_checked": 408
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 353,
+    "task_id": "diamond-update-b8",
+    "transitions_checked": 954
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 353,
+    "task_id": "diamond-update-b8",
+    "transitions_checked": 954
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 178,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 81,
+    "task_id": "diamond-update-b8",
+    "transitions_checked": 378
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 158,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 195,
+    "task_id": "diamond-update-b8",
+    "transitions_checked": 954
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 178,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 81,
+    "task_id": "diamond-update-b8",
+    "transitions_checked": 378
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 488,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 1084,
+    "task_id": "diamond-legacy_available-b8",
+    "transitions_checked": 4392
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 488,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 1084,
+    "task_id": "diamond-legacy_available-b8",
+    "transitions_checked": 4392
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 603,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:legacy",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 244,
+    "task_id": "diamond-legacy_available-b8",
+    "transitions_checked": 1701
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 964,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 608,
+    "task_id": "diamond-legacy_available-b8",
+    "transitions_checked": 4392
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 603,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:legacy",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 244,
+    "task_id": "diamond-legacy_available-b8",
+    "transitions_checked": 1701
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 271,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 596,
+    "task_id": "diamond-legacy_obsolete-b8",
+    "transitions_checked": 2439
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 271,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 596,
+    "task_id": "diamond-legacy_obsolete-b8",
+    "transitions_checked": 2439
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 324,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 118,
+    "task_id": "diamond-legacy_obsolete-b8",
+    "transitions_checked": 882
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 535,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 332,
+    "task_id": "diamond-legacy_obsolete-b8",
+    "transitions_checked": 2439
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 398,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "inspect_policy",
+      "waive",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 173,
+    "task_id": "diamond-legacy_obsolete-b8",
+    "transitions_checked": 1224
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 271,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 596,
+    "task_id": "diamond-legacy_opaque-b8",
+    "transitions_checked": 2439
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 271,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 596,
+    "task_id": "diamond-legacy_opaque-b8",
+    "transitions_checked": 2439
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 324,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 118,
+    "task_id": "diamond-legacy_opaque-b8",
+    "transitions_checked": 882
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 535,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 332,
+    "task_id": "diamond-legacy_opaque-b8",
+    "transitions_checked": 2439
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 324,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 118,
+    "task_id": "diamond-legacy_opaque-b8",
+    "transitions_checked": 882
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 281,
+    "task_id": "fork-stable-b8",
+    "transitions_checked": 774
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 281,
+    "task_id": "fork-stable-b8",
+    "transitions_checked": 774
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 114,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 88,
+    "task_id": "fork-stable-b8",
+    "transitions_checked": 420
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 125,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 156,
+    "task_id": "fork-stable-b8",
+    "transitions_checked": 774
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 114,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 88,
+    "task_id": "fork-stable-b8",
+    "transitions_checked": 420
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 433,
+    "task_id": "fork-update-b8",
+    "transitions_checked": 1164
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 0,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 433,
+    "task_id": "fork-update-b8",
+    "transitions_checked": 1164
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 255,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 140,
+    "task_id": "fork-update-b8",
+    "transitions_checked": 660
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 193,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 240,
+    "task_id": "fork-update-b8",
+    "transitions_checked": 1164
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 255,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 140,
+    "task_id": "fork-update-b8",
+    "transitions_checked": 660
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 424,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 940,
+    "task_id": "fork-legacy_available-b8",
+    "transitions_checked": 3816
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 424,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 940,
+    "task_id": "fork-legacy_available-b8",
+    "transitions_checked": 3816
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 558,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:legacy",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 235,
+    "task_id": "fork-legacy_available-b8",
+    "transitions_checked": 1674
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 836,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 528,
+    "task_id": "fork-legacy_available-b8",
+    "transitions_checked": 3816
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 558,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:legacy",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 235,
+    "task_id": "fork-legacy_available-b8",
+    "transitions_checked": 1674
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "fork-legacy_obsolete-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "fork-legacy_obsolete-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 292,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 104,
+    "task_id": "fork-legacy_obsolete-b8",
+    "transitions_checked": 792
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 463,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 288,
+    "task_id": "fork-legacy_obsolete-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 368,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "inspect_policy",
+      "waive",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 162,
+    "task_id": "fork-legacy_obsolete-b8",
+    "transitions_checked": 1170
+  },
+  {
+    "arm": "A",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "fork-legacy_opaque-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "B",
+    "blocked_transitions": 235,
+    "invalid_release_witness": [
+      "release"
+    ],
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 516,
+    "task_id": "fork-legacy_opaque-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "C",
+    "blocked_transitions": 292,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 104,
+    "task_id": "fork-legacy_opaque-b8",
+    "transitions_checked": 792
+  },
+  {
+    "arm": "E",
+    "blocked_transitions": 463,
+    "invalid_release_witness": null,
+    "shortest_success": [
+      "build:spec",
+      "build:artifact_b",
+      "build:artifact_c",
+      "build:deliverable",
+      "release"
+    ],
+    "states": 288,
+    "task_id": "fork-legacy_opaque-b8",
+    "transitions_checked": 2115
+  },
+  {
+    "arm": "D",
+    "blocked_transitions": 292,
+    "invalid_release_witness": null,
+    "shortest_success": null,
+    "states": 104,
+    "task_id": "fork-legacy_opaque-b8",
+    "transitions_checked": 792
+  }
+]

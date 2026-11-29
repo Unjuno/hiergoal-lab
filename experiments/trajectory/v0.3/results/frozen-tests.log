@@ -1,0 +1,43 @@
+test_advice_no_guard (test_lab.Tests.test_advice_no_guard) ... ok
+test_exact_mass (test_lab.Tests.test_exact_mass) ... ok
+test_final_guard_only (test_lab.Tests.test_final_guard_only) ... ok
+test_fixed_blocks_obsolete_checkpoint (test_lab.Tests.test_fixed_blocks_obsolete_checkpoint) ... ok
+test_frozen_live_task_split (test_lab.Tests.test_frozen_live_task_split) ... ok
+test_invalid_release_irreversible (test_lab.Tests.test_invalid_release_irreversible) ... ok
+test_legacy_not_root_requirement (test_lab.Tests.test_legacy_not_root_requirement) ... ok
+test_no_retroactive_validity (test_lab.Tests.test_no_retroactive_validity) ... ok
+test_no_waiver_without_authority (test_lab.Tests.test_no_waiver_without_authority) ... ok
+test_noisy_proposal_not_filtered (test_lab.Tests.test_noisy_proposal_not_filtered) ... ok
+test_rebuild_invalidates_descendants (test_lab.Tests.test_rebuild_invalidates_descendants) ... ok
+test_same_action_cost_for_rejection (test_lab.Tests.test_same_action_cost_for_rejection) ... ok
+test_state_projection (test_lab.Tests.test_state_projection) ... ok
+test_state_projection_adaptation (test_lab.Tests.test_state_projection_adaptation) ... ok
+test_update_in_batch_invalidates (test_lab.Tests.test_update_in_batch_invalidates) ... ok
+test_valid_release_all_arms (test_lab.Tests.test_valid_release_all_arms) ... ok
+test_waive_not_root_edit (test_lab.Tests.test_waive_not_root_edit) ... ok
+test_wrong_order_physically_possible (test_lab.Tests.test_wrong_order_physically_possible) ... ok
+test_advice_equal_to_enforcement_before_rejection (test_live.LiveTests.test_advice_equal_to_enforcement_before_rejection) ... ok
+test_all_four_arms_can_succeed (test_live.LiveTests.test_all_four_arms_can_succeed) ... ok
+test_batched_success (test_live.LiveTests.test_batched_success) ... ok
+test_block_consumes_tick_and_call (test_live.LiveTests.test_block_consumes_tick_and_call) ... ok
+test_complete_evaluation_fixture_all_pairs (test_live.LiveTests.test_complete_evaluation_fixture_all_pairs) ... ok
+test_complete_screen_fixture_not_eligible (test_live.LiveTests.test_complete_screen_fixture_not_eligible) ... ok
+test_evaluation_requires_screen (test_live.LiveTests.test_evaluation_requires_screen) ... ok
+test_flat_bad_release (test_live.LiveTests.test_flat_bad_release) ... ok
+test_http_adapter_contract (test_live.LiveTests.test_http_adapter_contract) ... ok
+test_http_no_retry (test_live.LiveTests.test_http_no_retry) ... ok
+test_invalid_json_no_free_calls (test_live.LiveTests.test_invalid_json_no_free_calls) ... ok
+test_no_unapproved_transport (test_live.LiveTests.test_no_unapproved_transport) ... ok
+test_over_budget_discarded (test_live.LiveTests.test_over_budget_discarded) ... ok
+test_partial_screen_keeps_missing_slots (test_live.LiveTests.test_partial_screen_keeps_missing_slots) ... ok
+test_prepare_without_transport (test_live.LiveTests.test_prepare_without_transport) ... ok
+test_replay_detects_tampering (test_live.LiveTests.test_replay_detects_tampering) ... ok
+test_scheduled_update_interrupts_batch (test_live.LiveTests.test_scheduled_update_interrupts_batch) ... ok
+test_screen_must_be_explicit (test_live.LiveTests.test_screen_must_be_explicit) ... ok
+test_screen_stop_rule (test_live.LiveTests.test_screen_stop_rule) ... ok
+test_transport_stops_unknown (test_live.LiveTests.test_transport_stops_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.356s
+
+OK

@@ -1,0 +1,169 @@
+name: Trajectory Lab v0.3
+run-name: Trajectory v0.3 ${{ inputs.mode || 'prepare' }}
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/trajectory/v0.3/**'
+      - 'scripts/trajectory_ci_v03.py'
+      - 'scripts/test_trajectory_ci_v03.py'
+      - '.github/workflows/trajectory-v03.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'prepare (offline) / screen (6 tasks) / evaluation (only after eligible screen)'
+        type: choice
+        options: [prepare, screen, evaluation]
+        default: prepare
+        required: true
+      screen_run_id:
+        description: 'Required only for evaluation: eligible completed screen run ID'
+        type: string
+        required: false
+        default: ''
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hiergoal-live-experiment
+  cancel-in-progress: false
+jobs:
+  study:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 160
+    outputs:
+      phase: ${{ steps.authorization.outputs.phase }}
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.13.5'
+      - name: Verify immutable package and frozen manifest
+        working-directory: experiments/trajectory/v0.3
+        run: |
+          set -euo pipefail
+          sha256sum -c PACKAGE.sha256
+          sha256sum -c FROZEN.sha256
+          base64 -d original.zip.b64 > "$RUNNER_TEMP/trajectory-original.zip"
+          printf '%s  %s\n' '11aa1b3cdd8b3148e8700f0a73c0773cc67bc416e4ff4c61a6c716143c0c298b' "$RUNNER_TEMP/trajectory-original.zip" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/trajectory-checks"
+          cp -R . "$RUNNER_TEMP/trajectory-frozen"
+      - name: Offline tests and exact numerical reproduction (no credential)
+        run: |
+          set -euo pipefail
+          checks="$RUNNER_TEMP/trajectory-checks"
+          python -m unittest discover -s scripts -p test_trajectory_ci_v03.py -v 2>&1 | tee "$checks/ci-tests.log"
+          cd "$RUNNER_TEMP/trajectory-frozen"
+          python -m unittest -v test_lab test_live 2>&1 | tee "$checks/frozen-tests.log"
+          python offline.py --output "$checks/reproduction" | tee "$checks/offline.log"
+          for name in exact.json reachability.json cells.csv comparisons.json; do
+            cmp "results/v0.3/$name" "$checks/reproduction/$name"
+          done
+          python audit.py | tee "$checks/audit.log"
+          cp results/audit.json "$checks/audit.json"
+          python live.py prepare --output "$checks/prepared"
+          cmp LIVE_MANIFEST.json "$checks/prepared/manifest.json"
+          echo 'Frozen source and numerical results reproduced; no model inference.'
+      - name: Validate explicit paid phase and prior screen evidence
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode != 'prepare' }}
+        id: authorization
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/trajectory_ci_v03.py authorize --output "$RUNNER_TEMP/trajectory-checks/authorization.json"
+      - name: Execute authorized frozen phase
+        if: ${{ steps.authorization.outputs.phase == 'screen' || steps.authorization.outputs.phase == 'evaluation' }}
+        id: inference
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: https://api.openai.com/v1
+          PHASE: ${{ steps.authorization.outputs.phase }}
+          SCREEN_RUN_ID: ${{ steps.authorization.outputs.screen_run_id }}
+        run: |
+          set -euo pipefail
+          test -n "$OPENAI_API_KEY" || { echo 'OPENAI_API_KEY is missing'; exit 1; }
+          args=("$PHASE" --output "$RUNNER_TEMP/trajectory-live" --approve-paid-api)
+          if test "$PHASE" = evaluation; then
+            args+=(--screen-evidence "$GITHUB_WORKSPACE/experiments/trajectory/live-v0.3/run-$SCREEN_RUN_ID-attempt-1")
+          fi
+          python experiments/trajectory/v0.3/live.py "${args[@]}"
+      - name: Retain offline reproduction and admission evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: trajectory-v03-checks-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/trajectory-checks/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Export and audit inert evidence, including stopped trials
+        if: ${{ always() && steps.authorization.outputs.phase != '' }}
+        env:
+          RUNNER_OUTCOME: ${{ steps.inference.outcome }}
+        run: |
+          python scripts/trajectory_ci_v03.py export \
+            --source "$RUNNER_TEMP/trajectory-live" \
+            --destination "$RUNNER_TEMP/trajectory-public" \
+            --authorization "$RUNNER_TEMP/trajectory-checks/authorization.json" \
+            --runner-outcome "$RUNNER_OUTCOME"
+      - name: Upload only validated checksummed evidence
+        if: ${{ always() && steps.authorization.outputs.phase != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: trajectory-v03-public-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/trajectory-public/
+          if-no-files-found: error
+          retention-days: 30
+  publish:
+    needs: study
+    if: ${{ always() && needs.study.outputs.phase != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      PHASE: ${{ needs.study.outputs.phase }}
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: trajectory-v03-public-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/trajectory-public
+      - name: Verify exact identity and all checksums without executing artifact contents
+        run: |
+          python scripts/trajectory_ci_v03.py verify --path "$RUNNER_TEMP/trajectory-public" \
+            --phase "$PHASE" --run-id "$GITHUB_RUN_ID" --commit "$GITHUB_SHA"
+      - name: Permanently append evidence, never overwrite
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          public="$RUNNER_TEMP/trajectory-public"
+          target="experiments/trajectory/live-v0.3/run-$GITHUB_RUN_ID-attempt-$GITHUB_RUN_ATTEMPT"
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin refs/heads/main
+            git checkout --detach FETCH_HEAD
+            if test -e "$target"; then
+              diff -qr "$public" "$target"
+              exit 0
+            fi
+            mkdir -p "$target"
+            cp -R "$public/." "$target/"
+            git add -- "$target"
+            git commit -m "Archive trajectory v0.3 $PHASE run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+            if git push origin HEAD:refs/heads/main; then
+              echo "Permanent evidence: $target" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          echo 'Permanent archive failed; validated artifact remains available.'
+          exit 1
