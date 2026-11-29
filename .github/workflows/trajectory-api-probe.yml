@@ -1,0 +1,36 @@
+name: Trajectory API diagnostic (one request only)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/trajectory/diagnostics/key-check-20261130.json'
+permissions:
+  contents: read
+concurrency:
+  group: hiergoal-live-experiment
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Offline diagnostic tests
+        run: python3 -m scripts.trajectory_api_probe_20261130 test
+      - name: Verify unique authorized non-research request
+        run: python3 -m scripts.trajectory_api_probe_20261130 authorize
+      - name: One non-research API diagnostic
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python3 -m scripts.trajectory_api_probe_20261130 probe
+      - name: Retain sanitized diagnostic only
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: trajectory-api-diagnostic-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/trajectory-api-probe.json
+          if-no-files-found: warn
+          retention-days: 30

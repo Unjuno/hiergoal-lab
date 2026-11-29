@@ -1,0 +1,8 @@
+{
+  "purpose": "non-research connectivity check after user confirmed key update",
+  "user_request": "確認してください",
+  "approved_max_requests": 1,
+  "repository": "Unjuno/hiergoal-lab",
+  "base_commit": "bde551c8806d5021c217b213fc3e08af41dd057b",
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7"
+}
