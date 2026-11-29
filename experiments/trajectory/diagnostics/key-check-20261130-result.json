@@ -1,0 +1,20 @@
+{
+  "commit": "23871eb5353fdebe21de778f92c8706d561fed0d",
+  "elapsed_seconds": 1.6546970620000003,
+  "http_status": 200,
+  "json_valid": true,
+  "kind": "CONNECTIVITY_ONLY_NOT_RESEARCH",
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "max_output_tokens": 1200,
+  "model_observed": "gpt-6-luna",
+  "model_requested": "gpt-6-luna",
+  "request_count": 1,
+  "response_id": "resp_0b15dcbe1716ed41016b0cb4b119ac87d0a9d95744cb5b6ae0",
+  "response_status": "completed",
+  "result": "PASS",
+  "run_id": "46323339329",
+  "usage": {
+    "input_tokens": 35,
+    "output_tokens": 12
+  }
+}
