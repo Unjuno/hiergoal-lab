@@ -33,6 +33,7 @@ jobs:
     timeout-minutes: 160
     outputs:
       phase: ${{ steps.authorization.outputs.phase }}
+      exported: ${{ steps.evidence.outcome }}
     env:
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
@@ -100,6 +101,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Export and audit inert evidence, including stopped trials
+        id: evidence
         if: ${{ always() && steps.authorization.outputs.phase != '' }}
         env:
           RUNNER_OUTCOME: ${{ steps.inference.outcome }}
@@ -110,7 +112,7 @@ jobs:
             --authorization "$RUNNER_TEMP/trajectory-checks/authorization.json" \
             --runner-outcome "$RUNNER_OUTCOME"
       - name: Upload only validated checksummed evidence
-        if: ${{ always() && steps.authorization.outputs.phase != '' }}
+        if: ${{ always() && steps.evidence.outcome == 'success' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: trajectory-v03-public-${{ github.run_id }}-${{ github.run_attempt }}
@@ -119,7 +121,7 @@ jobs:
           retention-days: 30
   publish:
     needs: study
-    if: ${{ always() && needs.study.outputs.phase != '' }}
+    if: ${{ always() && needs.study.outputs.phase != '' && needs.study.outputs.exported == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:

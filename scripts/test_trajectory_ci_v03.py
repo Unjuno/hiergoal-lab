@@ -90,5 +90,59 @@ class CIAdapterTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             ci.scan(p, {"summary.json"})
 
+    def test_complete_screen_semantic_replay_and_publication(self):
+        from test_live import Fixture
+        src = self.root / "live"
+        src.mkdir()
+        m = ci.frozen()
+        ci.live.save(src / "manifest.json", m)
+        fixture = Fixture()
+        for slot in m["slots"]["screen"]:
+            ci.live.trial(slot, fixture, src / (slot["slot"] + ".jsonl"))
+        result = ci.live.audit_run(src, m, "screen")
+        ci.live.save(src / "summary.json", result)
+        dest = self.root / "public"
+        ci.export(src, dest, self.auth, "success")
+        ci.verify_public(dest, self.ident)
+        self.assertEqual(result, ci.load(dest / "ci-audit.json"))
+        self.assertEqual(result, ci.live.audit_run(dest, m, "screen"))
+        self.assertTrue(result["complete"])
+        self.assertFalse(result["screen_eligible"])
+        self.assertEqual(result["efficacy"], "UNCERTAIN")
+
+    def test_evaluation_requires_eligible_archived_screen(self):
+        from test_live import Fixture
+        m = ci.frozen()
+        screen_id = self.ident["run_id"]
+        src = self.root / "live"
+        src.mkdir()
+        ci.live.save(src / "manifest.json", m)
+        fixture = Fixture()
+        for slot in m["slots"]["screen"]:
+            ci.live.trial(slot, fixture, src / (slot["slot"] + ".jsonl"))
+        ci.live.save(src / "summary.json", ci.live.audit_run(src, m, "screen"))
+        arc = self.root / "archives"
+        dest = arc / ("run-" + screen_id + "-attempt-1")
+        ci.export(src, dest, self.auth, "success")
+        current_id = "9000000002"
+        eval_id = ci.identity(current_id, "evaluation", "b" * 40)
+        def info(ident):
+            return {"id": int(ident["run_id"]), "path": ci.WORKFLOW,
+                    "head_branch": "main", "event": "workflow_dispatch", "run_attempt": 1,
+                    "head_sha": ident["commit"], "display_title": "Trajectory v0.3 " + ident["phase"],
+                    "actor": {"login": ci.OWNER}, "triggering_actor": {"login": ci.OWNER},
+                    "status": "completed", "conclusion": "success",
+                    "created_at": "2026-11-29T01:00:00Z"}
+        with patch.object(ci, "ARCHIVE", arc), \
+             patch.object(ci, "check_event", return_value=(eval_id, screen_id)), \
+             patch.object(ci, "load", wraps=ci.load) as loader, \
+             patch.object(ci, "api", side_effect=lambda path: info(self.ident if path.endswith(screen_id) else eval_id)), \
+             patch.object(ci, "workflow_runs", return_value=[info(self.ident), info(eval_id)]), \
+             patch.dict(ci.os.environ, {"GITHUB_EVENT_PATH": str(self.auth),
+                                       "GITHUB_OUTPUT": str(self.root / "outputs")}):
+            with self.assertRaisesRegex(ValueError, "screen stop rule"):
+                ci.authorize(self.root / "evaluation-authorization.json")
+        self.assertFalse((self.root / "evaluation-authorization.json").exists())
+
 if __name__ == "__main__":
     unittest.main()
