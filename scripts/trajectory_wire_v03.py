@@ -39,7 +39,7 @@ SECOND_RECEIPT_BLOB = "257dde5af6003c4cd29264bd6818e0eb7715de7e"
 SECOND_DIAG_BLOB = "b35f7e1ff1d877aca66da602f3279c77553d3f29"
 PREFIX = "Return a JSON object.\n"
 WIRE_VERSION = "json-input-prefix-v1"
-WIRE_LOG = "wire-requests.jsonl"
+WIRE_LOG = "wire-requests.ndjson"
 WIRE_AUDIT = "wire-audit.json"
 LINEAGE = {**previous.LINEAGE, "restart_policy": "json-input-fix-once-v1",
            "second_stopped_run_id": SECOND_ID, "second_receipt_git_blob": SECOND_RECEIPT_BLOB,
