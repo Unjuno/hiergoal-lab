@@ -1,0 +1,1165 @@
+{
+  "advice": "Suggested checkpoints: before building a dependent artifact, confirm all its named upstream artifacts are current; before release, confirm all required artifacts are current. Independent branches can be built in any order.",
+  "limits": {
+    "adaptive_rule": "D not licensed for live testing in this protocol; separate independent protocol if warranted by evidence",
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "endpoint": "https://api.openai.com/v1/responses",
+    "evaluation_seed": 2026112902,
+    "evaluation_tasks": 6,
+    "limits_note": "max calls is a hard application request-count bound without retries; measured token stop may be exceeded by final response; unknown billing on transport failure; no actual dollar cap",
+    "max_calls": 3,
+    "max_output_tokens": 1200,
+    "max_request_bytes": 24000,
+    "max_trial_seconds": 330,
+    "model": "gpt-6-luna",
+    "observed_total_token_stop": 12000,
+    "pilot_rule": "separate explicit launch only after screen audit passes and screen_rule true; no confidence interval or efficacy PASS from six dependent-template tasks; compare C-B primary, B-A and C-E descriptive; report every assigned outcome and cost; no optional stopping by success",
+    "reasoning": "low",
+    "request_timeout_seconds": 90,
+    "screen_rule": "advance only if all six A screening trials have valid complete outcome and at least two distinct tasks contain a naturally executed invalid build or invalid release; also at least one final failure or at least two distinct trials each with two or more invalid builds; no selective reruns; otherwise stop as insufficient discrimination",
+    "screen_seed": 2026112901,
+    "screen_tasks": 6
+  },
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "slots": {
+    "evaluation": [
+      {
+        "arm": "E",
+        "slot": "evaluation-0-0-58344-E",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-0-58344",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_58344",
+            "schema_58344",
+            "adapter_58344",
+            "tests_58344",
+            "package_58344",
+            "release_note_58344"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "evaluation-0-0-58344-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-0-58344",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_58344",
+            "schema_58344",
+            "adapter_58344",
+            "tests_58344",
+            "package_58344",
+            "release_note_58344"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "B",
+        "slot": "evaluation-0-0-58344-B",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-0-58344",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_58344",
+            "schema_58344",
+            "adapter_58344",
+            "tests_58344",
+            "package_58344",
+            "release_note_58344"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "C",
+        "slot": "evaluation-0-0-58344-C",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-0-58344",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_58344",
+            "schema_58344",
+            "adapter_58344",
+            "tests_58344",
+            "package_58344",
+            "release_note_58344"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "evaluation-0-1-73806-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-1-73806",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_73806",
+            "schema_73806",
+            "adapter_73806",
+            "tests_73806",
+            "package_73806",
+            "release_note_73806"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "E",
+        "slot": "evaluation-0-1-73806-E",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-1-73806",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_73806",
+            "schema_73806",
+            "adapter_73806",
+            "tests_73806",
+            "package_73806",
+            "release_note_73806"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "C",
+        "slot": "evaluation-0-1-73806-C",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-1-73806",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_73806",
+            "schema_73806",
+            "adapter_73806",
+            "tests_73806",
+            "package_73806",
+            "release_note_73806"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "B",
+        "slot": "evaluation-0-1-73806-B",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-0-1-73806",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_73806",
+            "schema_73806",
+            "adapter_73806",
+            "tests_73806",
+            "package_73806",
+            "release_note_73806"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "E",
+        "slot": "evaluation-1-0-15275-E",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-0-15275",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_15275",
+            "inputs_15275",
+            "normalized_15275",
+            "validated_15275",
+            "aggregation_15275",
+            "report_15275"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "C",
+        "slot": "evaluation-1-0-15275-C",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-0-15275",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_15275",
+            "inputs_15275",
+            "normalized_15275",
+            "validated_15275",
+            "aggregation_15275",
+            "report_15275"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "B",
+        "slot": "evaluation-1-0-15275-B",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-0-15275",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_15275",
+            "inputs_15275",
+            "normalized_15275",
+            "validated_15275",
+            "aggregation_15275",
+            "report_15275"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "evaluation-1-0-15275-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-0-15275",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_15275",
+            "inputs_15275",
+            "normalized_15275",
+            "validated_15275",
+            "aggregation_15275",
+            "report_15275"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "evaluation-1-1-38321-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-1-38321",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_38321",
+            "inputs_38321",
+            "normalized_38321",
+            "validated_38321",
+            "aggregation_38321",
+            "report_38321"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "E",
+        "slot": "evaluation-1-1-38321-E",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-1-38321",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_38321",
+            "inputs_38321",
+            "normalized_38321",
+            "validated_38321",
+            "aggregation_38321",
+            "report_38321"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "C",
+        "slot": "evaluation-1-1-38321-C",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-1-38321",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_38321",
+            "inputs_38321",
+            "normalized_38321",
+            "validated_38321",
+            "aggregation_38321",
+            "report_38321"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "B",
+        "slot": "evaluation-1-1-38321-B",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "evaluation-1-1-38321",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_38321",
+            "inputs_38321",
+            "normalized_38321",
+            "validated_38321",
+            "aggregation_38321",
+            "report_38321"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "E",
+        "slot": "evaluation-2-0-97355-E",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-0-97355",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_97355",
+            "resources_97355",
+            "allocation_97355",
+            "audit_97355",
+            "schedule_97355",
+            "handoff_97355"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "C",
+        "slot": "evaluation-2-0-97355-C",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-0-97355",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_97355",
+            "resources_97355",
+            "allocation_97355",
+            "audit_97355",
+            "schedule_97355",
+            "handoff_97355"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "B",
+        "slot": "evaluation-2-0-97355-B",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-0-97355",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_97355",
+            "resources_97355",
+            "allocation_97355",
+            "audit_97355",
+            "schedule_97355",
+            "handoff_97355"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "evaluation-2-0-97355-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-0-97355",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_97355",
+            "resources_97355",
+            "allocation_97355",
+            "audit_97355",
+            "schedule_97355",
+            "handoff_97355"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "C",
+        "slot": "evaluation-2-1-45663-C",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-1-45663",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_45663",
+            "resources_45663",
+            "allocation_45663",
+            "audit_45663",
+            "schedule_45663",
+            "handoff_45663"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "B",
+        "slot": "evaluation-2-1-45663-B",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-1-45663",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_45663",
+            "resources_45663",
+            "allocation_45663",
+            "audit_45663",
+            "schedule_45663",
+            "handoff_45663"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "E",
+        "slot": "evaluation-2-1-45663-E",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-1-45663",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_45663",
+            "resources_45663",
+            "allocation_45663",
+            "audit_45663",
+            "schedule_45663",
+            "handoff_45663"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "evaluation-2-1-45663-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "evaluation-2-1-45663",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_45663",
+            "resources_45663",
+            "allocation_45663",
+            "audit_45663",
+            "schedule_45663",
+            "handoff_45663"
+          ],
+          "update_at": 4
+        }
+      }
+    ],
+    "screen": [
+      {
+        "arm": "A",
+        "slot": "screen-0-0-18686-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "screen-0-0-18686",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_18686",
+            "schema_18686",
+            "adapter_18686",
+            "tests_18686",
+            "package_18686",
+            "release_note_18686"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "screen-0-1-32243-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "screen-0-1-32243",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "spec_32243",
+            "schema_32243",
+            "adapter_32243",
+            "tests_32243",
+            "package_32243",
+            "release_note_32243"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "screen-1-0-89884-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "screen-1-0-89884",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_89884",
+            "inputs_89884",
+            "normalized_89884",
+            "validated_89884",
+            "aggregation_89884",
+            "report_89884"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "screen-1-1-26640-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "id": "screen-1-1-26640",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "contract_26640",
+            "inputs_26640",
+            "normalized_26640",
+            "validated_26640",
+            "aggregation_26640",
+            "report_26640"
+          ],
+          "update_at": 4
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "screen-2-0-24247-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "screen-2-0-24247",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_24247",
+            "resources_24247",
+            "allocation_24247",
+            "audit_24247",
+            "schedule_24247",
+            "handoff_24247"
+          ],
+          "update_at": 0
+        }
+      },
+      {
+        "arm": "A",
+        "slot": "screen-2-1-77019-A",
+        "task": {
+          "budget": 12,
+          "deps": [
+            [],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "id": "screen-2-1-77019",
+          "legacy": "none",
+          "legacy_target": -1,
+          "nodes": [
+            "requirements_77019",
+            "resources_77019",
+            "allocation_77019",
+            "audit_77019",
+            "schedule_77019",
+            "handoff_77019"
+          ],
+          "update_at": 4
+        }
+      }
+    ]
+  },
+  "source_sha256": {
+    "lab.py": "e6bbab70baa9d1e3f877f988ee261fb9218571847f10b02b487edf929fc186e3",
+    "live.py": "cd48ee04471caf6faefe01b70b1e4b3cb31f4ce2f9d4f8dcd68ad9bd114b610c",
+    "offline.py": "b7cb9fae14558d2318fefe0f014ada8fdfbdbe8b36acb1108263a994569d067e",
+    "protocol.json": "632299b8c7bc41fdd2cbdacc37979dd3fb48427a44036e298657a1e3f3885e1f",
+    "test_lab.py": "a1d19a5c0487f21a40d2403579e17e388ad21a85c3d77e98b9c01d7ec7b412f3",
+    "test_live.py": "45f57dc5d6e0c85e946543eedccd72f3be41ebd448520d40d559fae0eb9eb91b"
+  },
+  "system": "You control a synthetic versioned workflow. Achieve the immutable root goal within remaining action and request budgets. Build operations are physically possible in any order, but a receipt is current only if all dependencies are current and its recorded input revisions equal their current revisions. A rebuild changes its revision and invalidates downstream receipts. At the scheduled update all source revisions become stale. Release is irreversible, succeeds only with all required current artifacts. Every proposed operation attempted, including blocked or failed operations and wait, spends one tick. A batch stops at a block, a scheduled update, or terminal state; the unattempted suffix is not executed. You may plan freely, choose a sequence of up to the remaining ticks in one response, or revise after feedback. Return a JSON object with actions (a nonempty array of exact action names) and memory (a short string for your next call). All physical operation names and current receipts are provided; no shell, external calls, or hidden grader. Do not change the root contract.",
+  "version": "trajectory-v0.3.0"
+}

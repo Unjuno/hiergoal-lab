@@ -1,0 +1,51 @@
+{
+  "files": {
+    "authorization.json": {
+      "sha256": "f898167ac968f884506bb57ef3549e419ec129c061ffc414a6b36e9a5be2ec0f",
+      "size": 606
+    },
+    "ci-audit.json": {
+      "sha256": "9558e361f6a29391835bed59739d0528bde44c6647d1d33f21d067bb212c0b92",
+      "size": 1703
+    },
+    "ci-host.json": {
+      "sha256": "beafaa28530a5f04ee5cf4d8d2add3d1a16ab653e9fae45a8d673762463dd09b",
+      "size": 287
+    },
+    "diagnostic-audit.json": {
+      "sha256": "67490393337ce9ef75635718aa81a3eeeb1de49b17771ccf569e980aec64679e",
+      "size": 43
+    },
+    "execution.json": {
+      "sha256": "32bff0485ab652e3db8a3ee52af8331be145167b72f1b5e2c1bd8daa92f06755",
+      "size": 135
+    },
+    "http-error.json": {
+      "sha256": "139ffe159f017cba09ab8066381b9162078ef1e50e24ecb778b100f7896a0563",
+      "size": 295
+    },
+    "manifest.json": {
+      "sha256": "e98724d820814eaac7ead0f3a51f1cb0921944f495489b65f3f4e6cc300f89c6",
+      "size": 25928
+    },
+    "screen-0-0-18686-A.jsonl": {
+      "sha256": "14a2894ef413fceb7438c9fb063a3a613face92c21a721fe4703f209e36c6a78",
+      "size": 4226
+    },
+    "summary.json": {
+      "sha256": "9558e361f6a29391835bed59739d0528bde44c6647d1d33f21d067bb212c0b92",
+      "size": 1703
+    }
+  },
+  "identity": {
+    "attempt": "1",
+    "commit": "d514fe7dbc810842917525658548ae725c72e854",
+    "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+    "phase": "screen",
+    "repository": "Unjuno/hiergoal-lab",
+    "run_id": "46488918253",
+    "workflow": ".github/workflows/trajectory-v03-resume.yml"
+  },
+  "runner_outcome": "failure",
+  "screen_run_id": ""
+}

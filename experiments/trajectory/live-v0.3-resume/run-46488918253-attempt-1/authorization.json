@@ -1,0 +1,15 @@
+{
+  "attempt": "1",
+  "commit": "d514fe7dbc810842917525658548ae725c72e854",
+  "connectivity_result_git_blob": "ce325f7013c5d0a501f47d731f081dae3ee08a0d",
+  "connectivity_run_id": "46323339329",
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "phase": "screen",
+  "prior_receipt_git_blob": "502e7eb55a8036290bef76cb1facaa05633a9114",
+  "prior_run_id": "46259287207",
+  "repository": "Unjuno/hiergoal-lab",
+  "restart_policy": "transport-only-once-v1",
+  "run_id": "46488918253",
+  "screen_run_id": "",
+  "workflow": ".github/workflows/trajectory-v03-resume.yml"
+}
