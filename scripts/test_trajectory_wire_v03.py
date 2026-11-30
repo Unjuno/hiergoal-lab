@@ -67,7 +67,7 @@ class RestartTests(unittest.TestCase):
 
     def test_old_exact_stop_and_probe(self):
         self.assertEqual(r.old_evidence(), self.m)
-        with patch.object(r, "PROBE_BLOB", "0" * 40):
+        with patch.object(r, "SECOND_DIAG_BLOB", "0" * 40):
             with self.assertRaises(ValueError):
                 r.old_evidence()
 
