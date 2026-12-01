@@ -44,7 +44,8 @@ class RestartTests(unittest.TestCase):
         self.diagnostic = self.root / r.DIAG
         self.auth = self.root / "authorization.json"
         self.ident = r.identity("9000000001", "screen", "a" * 40)
-        r.save(self.auth, {**self.ident, **r.LINEAGE, "screen_run_id": ""})
+        r.save(self.auth, {**self.ident, **r.LINEAGE, "screen_run_id": "",
+                          "probe_run_id": "9000000000", "probe_commit": self.ident["commit"]})
         self.m = r.ci.frozen()
         env = patch.dict(os.environ, {"OPENAI_API_KEY": "FIXTURE_NOT_A_KEY",
                                      "OPENAI_BASE_URL": "https://api.openai.com/v1"}, clear=True)

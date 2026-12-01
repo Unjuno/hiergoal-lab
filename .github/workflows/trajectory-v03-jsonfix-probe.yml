@@ -1,0 +1,43 @@
+name: Trajectory v0.3 corrected-wire probe
+run-name: Trajectory v0.3 corrected-wire probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hiergoal-live-experiment
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Offline corrected-wire probe tests
+        run: python -m unittest -v scripts.test_trajectory_wire_probe_v03
+      - name: Authorize a single explicit non-research request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m scripts.trajectory_wire_probe_v03 authorize --output "$RUNNER_TEMP/corrected-wire-probe"
+      - name: One corrected-wire API diagnostic
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: https://api.openai.com/v1
+        run: python -m scripts.trajectory_wire_probe_v03 probe --output "$RUNNER_TEMP/corrected-wire-probe"
+      - name: Retain sanitized probe evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: corrected-wire-probe-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/corrected-wire-probe/
+          if-no-files-found: error
+          retention-days: 90

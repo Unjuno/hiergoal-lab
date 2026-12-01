@@ -20,6 +20,15 @@
 ## 起動・停止
 
 新しいワークフローのみ使用する。通常push・prepareではAPIを呼ばない。
+
+### 独立実通信診断（screenの前に必須）
+
+[Trajectory v0.3 corrected-wire probe](https://github.com/Unjuno/hiergoal-lab/actions/workflows/trajectory-v03-jsonfix-probe.yml) の Run workflow → main を一度だけ起動する。研究課題を含まない合成入力を使用し、最初に拒否された論理入力と同じ1136 UTF-8バイト、同じモデル・reasoning・出力上限・JSONモード・修正アダプタで最大1要求のみ送る。成功条件は完了した応答、検証済み使用量、厳密な `{"ok":true}`、送信意図記録の一致。応答本文・鍵は記録しない。結果と送信記録、許可リスト型HTTP診断をartifactに保存する。研究データとして集計しない。
+
+同一コミットの診断が正常終了し、診断ステップと証拠保存ステップが成功していない限りscreenは開始しない。診断失敗時はscreenをdispatchせず、記録を保持して再調査する。同一コミットの診断の再dispatch・Re-run jobsは拒否する。CI実行メタデータはゲートの根拠であり、提供者署名や将来の全要求成功を保証しない。診断後にmainが変更された場合はそのコミットの診断が必要。screen認可証拠に診断run IDとコミットを記録し、evaluationにも引き継ぐ。
+
+### 研究screen
+
 [Trajectory Lab v0.3 JSON input fix](https://github.com/Unjuno/hiergoal-lab/actions/workflows/trajectory-v03-jsonfix.yml)
 の Run workflow → main → screen → screen_run_id 空欄。
 旧2回のゼロ応答停止・診断を再検証し、新修正版を一回だけ明示的に起動できる（6課題、最大18要求）。

@@ -134,6 +134,67 @@ def screen_evidence(sid, m, prior_commit=None):
             "screen stop rule; no evaluation authorized")
     return path, hashlib.sha256((path / "receipt.json").read_bytes()).hexdigest()
 
+
+# Non-research corrected-wire probe; screen must use the same commit.
+WIRE_PROBE_WORKFLOW = ".github/workflows/trajectory-v03-jsonfix-probe.yml"
+WIRE_PROBE_TITLE = "Trajectory v0.3 corrected-wire probe"
+WIRE_PROBE_STEP = "One corrected-wire API diagnostic"
+
+def probe_runs():
+    rows = []
+    for page in range(1, 21):
+        response = ci.api("/actions/workflows/trajectory-v03-jsonfix-probe.yml/runs?"
+                          "branch=main&event=workflow_dispatch&per_page=100&page=" + str(page))
+        rows.extend(response["workflow_runs"])
+        if len(response["workflow_runs"]) < 100:
+            return rows
+    raise ValueError("bounded probe history incomplete")
+
+def check_probe_identity(run, commit):
+    require(run["path"] == WIRE_PROBE_WORKFLOW
+            and run["display_title"] == WIRE_PROBE_TITLE
+            and run["event"] == "workflow_dispatch" and run["head_branch"] == "main"
+            and run["run_attempt"] == 1 and run["head_sha"] == commit
+            and run["actor"]["login"] == ci.OWNER
+            and run["triggering_actor"]["login"] == ci.OWNER
+            and re.fullmatch(r"[1-9][0-9]{0,19}", str(run["id"])),
+            "corrected-wire probe identity mismatch")
+
+def check_probe_success(run, commit, jobs):
+    check_probe_identity(run, commit)
+    require(run["status"] == "completed" and run["conclusion"] == "success",
+            "corrected-wire probe did not complete successfully")
+    require(len(jobs) == 1 and jobs[0]["name"] == "probe"
+            and jobs[0]["status"] == "completed" and jobs[0]["conclusion"] == "success",
+            "corrected-wire probe job incomplete")
+    for name in (WIRE_PROBE_STEP, "Retain sanitized probe evidence"):
+        steps = [s for s in jobs[0]["steps"] if s["name"] == name]
+        require(len(steps) == 1 and steps[0]["status"] == "completed"
+                and steps[0]["conclusion"] == "success", "required probe step did not pass")
+    return str(run["id"])
+
+def verify_probe_run(run_id, commit):
+    require(re.fullmatch(r"[1-9][0-9]{0,19}", str(run_id)), "invalid probe run id")
+    run = ci.api("/actions/runs/" + str(run_id))
+    require(str(run["id"]) == str(run_id), "probe run id mismatch")
+    jobs = ci.api("/actions/runs/" + str(run_id) + "/jobs?per_page=100")
+    require(jobs["total_count"] == len(jobs["jobs"]), "incomplete probe jobs")
+    return check_probe_success(run, commit, jobs["jobs"])
+
+def successful_probe(commit):
+    rows = [r for r in probe_runs() if r.get("head_sha") == commit]
+    require(len(rows) == 1, "run corrected-wire probe once at this exact commit before screen")
+    return verify_probe_run(str(rows[0]["id"]), commit)
+
+def check_probe_authorization(auth, expected):
+    require(isinstance(auth.get("probe_run_id"), str)
+            and re.fullmatch(r"[1-9][0-9]{0,19}", auth["probe_run_id"])
+            and isinstance(auth.get("probe_commit"), str)
+            and re.fullmatch(r"[a-f0-9]{40}", auth["probe_commit"]),
+            "missing corrected-wire probe reference")
+    if expected["phase"] == "screen":
+        require(auth["probe_commit"] == expected["commit"], "probe commit differs from screen")
+
 def authorize(output):
     m = old_evidence()
     auth, sid = check_event(load(os.environ["GITHUB_EVENT_PATH"]), os.environ)
@@ -155,13 +216,19 @@ def authorize(output):
             and probe["path"] == ".github/workflows/trajectory-api-probe.yml",
             "connectivity workflow not confirmed")
     auth.update(LINEAGE, screen_run_id=sid)
+    if auth["phase"] == "screen":
+        auth.update(probe_run_id=successful_probe(auth["commit"]), probe_commit=auth["commit"])
     if auth["phase"] == "evaluation":
         screen = ci.api("/actions/runs/" + sid)
         check_run(screen, identity(sid, "screen", screen["head_sha"]))
         require(screen["status"] == "completed" and screen["conclusion"] == "success",
                 "restart screen workflow not complete")
-        _, sha = screen_evidence(sid, m, screen["head_sha"])
+        path, sha = screen_evidence(sid, m, screen["head_sha"])
+        prior_auth = load(path / "authorization.json")
+        auth.update(probe_run_id=verify_probe_run(prior_auth["probe_run_id"], prior_auth["probe_commit"]),
+                    probe_commit=prior_auth["probe_commit"])
         auth["screen_receipt_sha256"] = sha
+    check_probe_authorization(auth, auth)
     save(output, auth)
     with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
         f.write("phase=" + auth["phase"] + "\nscreen_run_id=" + sid + "\n")
@@ -260,12 +327,16 @@ def execute(output, diagnostic, authorization):
     auth = load(authorization)
     require(all(auth.get(k) == v for k, v in {**ident, **LINEAGE, "screen_run_id": sid}.items()),
             "authorization mismatch")
+    check_probe_authorization(auth, ident)
     require(not Path(output).exists() and not Path(diagnostic).exists()
             and not wire_path(diagnostic).exists(), "refusing overwrite")
     screen = None
     if ident["phase"] == "evaluation":
         screen, sha = screen_evidence(sid, m)
         require(auth["screen_receipt_sha256"] == sha, "screen receipt changed")
+        prior_auth = load(screen / "authorization.json")
+        require(all(auth[k] == prior_auth[k] for k in ("probe_run_id", "probe_commit")),
+                "screen probe lineage changed")
     return run_frozen(ident["phase"], output, diagnostic, screen=screen)
 
 def diagnostic_audit(path, audit):
@@ -305,6 +376,7 @@ def verify_public(path, expected):
     auth = load(path / "authorization.json")
     require(all(auth.get(k) == v for k, v in {**expected, **LINEAGE}.items())
             and auth["screen_run_id"] == receipt["screen_run_id"], "restart authorization mismatch")
+    check_probe_authorization(auth, expected)
     require(load(path / DIAG_AUDIT) == diagnostic_audit(path, load(path / "ci-audit.json")),
             "diagnostic linkage mismatch")
     require(load(path / WIRE_AUDIT) == wire_audit(path, load(path / "ci-audit.json")),
@@ -315,6 +387,7 @@ def export(source, destination, authorization, runner_outcome, diagnostic):
     auth = load(authorization)
     expected = identity(auth["run_id"], auth["phase"], auth["commit"])
     require(all(auth.get(k) == v for k, v in {**expected, **LINEAGE}.items()), "authorization mismatch")
+    check_probe_authorization(auth, expected)
     m = ci.frozen()
     destination.mkdir(parents=True, exist_ok=False)
     if source.exists():

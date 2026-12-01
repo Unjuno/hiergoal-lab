@@ -6,11 +6,14 @@ on:
     paths:
       - 'scripts/trajectory_wire_v03.py'
       - 'scripts/test_trajectory_wire_v03.py'
+      - 'scripts/trajectory_wire_probe_v03.py'
+      - 'scripts/test_trajectory_wire_probe_v03.py'
+      - '.github/workflows/trajectory-v03-jsonfix-probe.yml'
       - '.github/workflows/trajectory-v03-jsonfix.yml'
   workflow_dispatch:
     inputs:
       mode:
-        description: 'prepare (offline) / screen (6 tasks) / evaluation (only after eligible screen)'
+        description: 'prepare (offline) / screen (after corrected-wire probe) / evaluation (after eligible screen)'
         type: choice
         options: [prepare, screen, evaluation]
         default: prepare
