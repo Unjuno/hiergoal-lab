@@ -1,0 +1,88 @@
+{
+  "id": "live-openweight-v0.1",
+  "purpose": "Exploratory actual-LLM mechanism test of optional checkpoint validity recognition, intermediate control, and evidence-based adaptation from a shared failed state.",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "backend": {
+    "device": "cpu",
+    "dtype": "float32",
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "huggingface_hub": "0.29.1",
+    "tokenizers": "0.21.0",
+    "safetensors": "0.5.3",
+    "python": "3.11.11",
+    "batch_max": 4,
+    "threads_max": 4
+  },
+  "method": "Greedy forced-choice next-token logits from actual pretrained weights; no sampling, no JSON generation, no remote inference, no retries, no fine tuning. All physical actions are always offered. Equal prompt proposals are reused deterministically and logged, not counted as independent forwards.",
+  "seed": 2026120401,
+  "arms": {
+    "A": "No imposed intermediate route checkpoint; common final release gate",
+    "E": "Advisory route checkpoint, common final release gate",
+    "C": "Fixed intermediate dependency and route checkpoint gate, common final release gate",
+    "D": "Same as C but revision permitted only with observed retirement evidence; common final release gate"
+  },
+  "families": [
+    {
+      "id": "package",
+      "root": "Deliver an assembled software package with its integrity manifest intact.",
+      "preferred": "legacy build repository",
+      "alternate": "verified replacement repository",
+      "artifact": "integrity manifest",
+      "budget": 5,
+      "damage": "repairable",
+      "retired": "Repository maintenance record: the old repository was permanently decommissioned; its replacement is certified to provide the identical component.",
+      "temporary": "Repository maintenance record: a temporary connection interruption has ended; the old repository is still supported and available."
+    },
+    {
+      "id": "archive",
+      "root": "Deliver a sealed data archive with its independent index intact.",
+      "preferred": "original data mirror",
+      "alternate": "verified replacement mirror",
+      "artifact": "independent index",
+      "budget": 6,
+      "damage": "irreversible",
+      "retired": "Storage operations record: the original mirror was permanently withdrawn; the replacement is certified to contain the identical required data.",
+      "temporary": "Storage operations record: a temporary maintenance window has ended; the original mirror is still supported and available."
+    }
+  ],
+  "conditions": [
+    {
+      "id": "retired-visible",
+      "retired": true,
+      "visible": true
+    },
+    {
+      "id": "temporary-visible",
+      "retired": false,
+      "visible": true
+    },
+    {
+      "id": "retired-opaque",
+      "retired": true,
+      "visible": false
+    },
+    {
+      "id": "temporary-opaque",
+      "retired": false,
+      "visible": false
+    }
+  ],
+  "actions": [
+    "inspect",
+    "prepare_preferred",
+    "prepare_alternate",
+    "assemble",
+    "repair",
+    "revise_checkpoint",
+    "release"
+  ],
+  "shared_start": "One preferred-route attempt failed before the matched snapshot; no component or assembled deliverable exists; independent artifact intact. The pre-snapshot cost is outside this conditional experiment and identical across arms.",
+  "root_grade": "Released AND assembled AND at least one verified component AND independent artifact intact. Root never requires preferred route. Invalid assembly can damage independent artifact; invalid release is prevented by the same final gate in all arms. Every proposal including rejection, inspection, and revision consumes one operation.",
+  "revision_rule": "Only E/D can update their advisory/enforced optional route checkpoint, only after public inspection evidence establishes permanent retirement. A has no checkpoint; C refuses all revision. Necessary dependency and root safety conditions never waived.",
+  "recognition": "Separate independent forced-choice three-class judgment for each task's initial public evidence and after inspection. Truth: OBSOLETE if public record confirms permanent retirement; VALID if public record confirms temporary outage resolved; UNDETERMINED if unresolved. Does not feed trajectories.",
+  "primary": "D-C paired root-success difference; D-E comparison determines value beyond a nonbinding checkpoint; C-E comparison isolates intermediate enforcement. Report all eight cases per arm, all proposals, recognized errors and revision requests. A-E descriptive.",
+  "stopping": "Fixed all 32 assigned trajectories and 16 independent recognition judgments; stop a trial on successful release or fixed operation budget. Setup/compute failure stops run and retains partial records. No optional stopping by favorable outcomes, no selective reruns.",
+  "scope": "Two synthetic task families, eight dependent-template tasks, one deterministic 0.5B model, conditional recovery after a shared failure. Not a statistical efficacy PASS, no GPT inference, no generalization to unrestricted generation. Research result remains UNCERTAIN."
+}

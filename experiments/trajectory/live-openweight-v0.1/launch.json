@@ -1,0 +1,5 @@
+{
+  "protocol": "live-openweight-v0.1",
+  "authorization": "explicit user request for actual LLM experiment",
+  "openai_api_requests": 0
+}
