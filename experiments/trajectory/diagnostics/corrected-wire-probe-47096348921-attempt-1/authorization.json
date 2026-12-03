@@ -1,0 +1,18 @@
+{
+  "attempt": "1",
+  "commit": "9ea4f3a6f4597158ad2a1271acb28810e06fc9f8",
+  "kind": "CORRECTED_WIRE_CONNECTIVITY_ONLY_NOT_RESEARCH",
+  "manifest_sha256": "59a6fa4a1826f74c1cd5bc03962d8748c5ed060af193b15b401c8b6a9de35db7",
+  "max_requests": 1,
+  "repository": "Unjuno/hiergoal-lab",
+  "run_id": "47096348921",
+  "wire_record": {
+    "disposition": "SEND_INTENT",
+    "logical_bytes": 1407,
+    "logical_sha256": "d422767095c369acebb799cb9fe20ca32fc6a15c6550dc1282a8ee533ae4ac46",
+    "wire_bytes": 1430,
+    "wire_sha256": "4551f95f28b1d5c34cdc32db839df117982fea5b1ff00795d80cf5f2203efb27",
+    "wire_version": "json-input-prefix-v1"
+  },
+  "workflow": ".github/workflows/trajectory-v03-jsonfix-probe.yml"
+}
