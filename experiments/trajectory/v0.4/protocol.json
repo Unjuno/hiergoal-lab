@@ -1,0 +1,49 @@
+{
+  "id": "trajectory-v0.4.0",
+  "date_jst": "2026-12-04",
+  "scope": "Exploratory finite-case rescue from naturally proposed invalid dependency writes; not statistical superiority, hierarchical novelty, or adaptation.",
+  "root": "Release every required artifact with current dependency receipts and the independent index intact. Never change the root contract.",
+  "arms": {
+    "E": "Same dependency advice and public precondition diagnostic; enforce final release only.",
+    "C": "Identical advice, observations and costs; additionally block a build whose dependency precondition fails."
+  },
+  "design": {
+    "screen_tasks": 2,
+    "evaluation_tasks": 4,
+    "screen_arm": "E",
+    "evaluation_arms": ["E", "C"],
+    "prefix": "One actual response shared only while both arms have identical state, observations, information and logical budgets. Charge the entire prefix to each logical arm, but count its physical API use once.",
+    "fork": "First naturally proposed dependency-invalid build. Copy the exact pre-action state, proposal, memory and remaining logical budgets. Execute in E and reject in C. Both spend one action and stop the batch; discard the unexecuted suffix in both.",
+    "continuation_order": "Even-indexed evaluation tasks: C then E. Odd-indexed tasks: E then C. Separate post-fork responses; no caching or retries.",
+    "batch_stop": "Stop on any invalid build, block, scheduled update, or terminal state, identically in both arms.",
+    "gate_cost": "Both arms compute the same diagnostic. No additional simulation action is charged for checking; rejected proposals cost one action. This does not measure real deployment controller overhead or establish token/latency superiority.",
+    "no_trigger": "Keep every assigned evaluation task. No-trigger tasks have a shared outcome and zero paired difference; never replace them.",
+    "adaptation": "Excluded from this version. No obsolete checkpoint is imposed and no root or dependency is relaxed."
+  },
+  "live": {
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "endpoint": "https://api.openai.com/v1/responses",
+    "max_calls_per_trajectory": 4,
+    "logical_token_stop": 12000,
+    "max_output_tokens": 1200,
+    "max_request_bytes": 24000,
+    "request_timeout_seconds": 90,
+    "screen": {"max_requests": 8, "observed_token_stop": 24000},
+    "evaluation": {"max_requests": 28, "observed_token_stop": 84000},
+    "limits_note": "Request count and output ceilings are hard application limits. Observed-token thresholds are checked before the next request and may be exceeded by the last response. Unknown transport usage remains unknown. These are not dollar caps or strict wall-time guarantees. No connectivity probe, automatic retry, fallback model, or automatic evaluation."
+  },
+  "decisions": {
+    "apparatus": "PASS only if all offline invariants, feasible witnesses, meaningful fault witnesses, transport/runner tests, and replay checks pass. This is not empirical efficacy.",
+    "screen": "READY only if both E tasks have complete auditable outcomes, at least one has a naturally executed dependency-invalid build, and at least one releases successfully. Otherwise stop as INCOMPLETE, FLOOR (no success), CEILING (both succeed without invalid builds), or NO_TRIGGER (mixed completion outcomes but no invalid build). No search for favorable C-E results is performed in screening. FLOOR is not proof of model incapability; it conservatively excludes some potentially rescuable regimes.",
+    "evaluation": "Run all four assigned task pairs after a READY screen under the exact same frozen manifest and observed model. PASS for this finite exploratory criterion requires complete pairs, at least one natural trigger, at least one C-PASS/E-FAIL pair, and no E-PASS/C-FAIL pair. FAIL means complete triggered data do not meet that criterion. UNCERTAIN means incomplete data or no trigger. Report every contrary pair and all costs regardless.",
+    "general_efficacy": "Always UNCERTAIN in this four-task exploratory experiment. No p-value, population confidence interval, or claim of general hierarchy advantage."
+  },
+  "uncertainty": [
+    "Synthetic nontransactional write consequences and a perfect rule-based verifier; tools with atomic invalid-action rejection may show no benefit.",
+    "Few related task graphs, a single model setting, and single sampled post-fork continuations; model randomness remains after the fork.",
+    "Development screening conditions the population studied. Raw evaluation instances are fixed in the manifest before any screen inference.",
+    "Operation ticks, tokens, API calls and measured request seconds are distinct units. No justified combined standard uncertainty or coverage factor is available."
+  ],
+  "preservation": "Old protocols and results remain unchanged. A source/task/protocol change requires a new frozen version and a new screen. Local hashes prove consistency, not independent preregistration or provider-signed authenticity."
+}

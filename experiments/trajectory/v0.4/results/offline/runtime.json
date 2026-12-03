@@ -1,0 +1,18 @@
+{
+  "api_requests": 0,
+  "cpu_clock_hz": "not measured",
+  "elapsed_seconds": 0.850866817003407,
+  "implementation": "CPython",
+  "machine": "x86_64",
+  "model_batch_size": null,
+  "model_executed": false,
+  "performance_claim": false,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "not reported by runtime",
+  "python": "3.12.16",
+  "source_sha256": {
+    "offline.py": "18b7d5e1c8944b17785d311f56ca4869106068a98a1e1718c708eba3cbe13f45",
+    "test_world.py": "77608e3e5280e6696da7b3f3eda3a0305e3333196d1c26ebb4209d1bc9a56244",
+    "world.py": "0696d14a8506377830c7ed018d585f6c261570330a2700cfdc664c050aa5ebdb"
+  }
+}

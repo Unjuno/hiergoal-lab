@@ -1,0 +1,34 @@
+test_all_correct_pairs_share_prefix_costs_and_discard_update_tail (test_runner.RunnerTests.test_all_correct_pairs_share_prefix_costs_and_discard_update_tail) ... ok
+test_api_failure_retains_unknown_usage_and_all_assigned_slots (test_runner.RunnerTests.test_api_failure_retains_unknown_usage_and_all_assigned_slots) ... ok
+test_auditor_rejects_rehashed_state_response_and_summary_changes (test_runner.RunnerTests.test_auditor_rejects_rehashed_state_response_and_summary_changes) ... ok
+test_injected_fault_pairs_fork_exact_proposal_and_debit_shared_calls (test_runner.RunnerTests.test_injected_fault_pairs_fork_exact_proposal_and_debit_shared_calls) ... ok
+test_interrupted_request_is_incomplete_without_fabricated_response (test_runner.RunnerTests.test_interrupted_request_is_incomplete_without_fabricated_response) ... ok
+test_malformed_responses_exhaust_exact_screen_and_evaluation_call_bounds (test_runner.RunnerTests.test_malformed_responses_exhaust_exact_screen_and_evaluation_call_bounds) ... ok
+test_prepare_and_audit_cli_never_construct_transport (test_runner.RunnerTests.test_prepare_and_audit_cli_never_construct_transport) ... ok
+test_scripted_ready_screen_cannot_admit_evaluation (test_runner.RunnerTests.test_scripted_ready_screen_cannot_admit_evaluation) ... ok
+test_credential_output_never_returned_or_attached_to_error (test_transport.TransportTests.test_credential_output_never_returned_or_attached_to_error) ... ok
+test_evaluation_first_response_must_match_observed_screen_model (test_transport.TransportTests.test_evaluation_first_response_must_match_observed_screen_model) ... ok
+test_http_error_is_redacted_and_not_retried (test_transport.TransportTests.test_http_error_is_redacted_and_not_retried) ... ok
+test_invalid_envelopes_do_not_accept_or_fallback (test_transport.TransportTests.test_invalid_envelopes_do_not_accept_or_fallback) ... ok
+test_model_version_must_match_screen_and_remain_stable (test_transport.TransportTests.test_model_version_must_match_screen_and_remain_stable) ... ok
+test_no_approval_or_credentials_or_alternate_endpoint (test_transport.TransportTests.test_no_approval_or_credentials_or_alternate_endpoint) ... ok
+test_request_contract_rejected_before_io (test_transport.TransportTests.test_request_contract_rejected_before_io) ... ok
+test_success_and_incomplete_preserve_usage_without_additional_call (test_transport.TransportTests.test_success_and_incomplete_preserve_usage_without_additional_call) ... ok
+test_transport_failure_and_redirect_stop_without_retry (test_transport.TransportTests.test_transport_failure_and_redirect_stop_without_retry) ... ok
+test_bad_inputs_and_terminal_actions_raise_before_mutating (test_world.WorldTests.test_bad_inputs_and_terminal_actions_raise_before_mutating) ... ok
+test_fixed_assignment_and_raw_public_facts (test_world.WorldTests.test_fixed_assignment_and_raw_public_facts) ... ok
+test_irreversible_damage_is_not_repaired (test_world.WorldTests.test_irreversible_damage_is_not_repaired) ... ok
+test_public_observation_and_step_do_not_mutate_inputs (test_world.WorldTests.test_public_observation_and_step_do_not_mutate_inputs) ... ok
+test_rebuilding_source_invalidates_receipts_without_corrupting_index (test_world.WorldTests.test_rebuilding_source_invalidates_receipts_without_corrupting_index) ... ok
+test_reference_paths_are_identical_until_an_invalid_proposal (test_world.WorldTests.test_reference_paths_are_identical_until_an_invalid_proposal) ... ok
+test_release_checks_update_at_its_own_timestamp (test_world.WorldTests.test_release_checks_update_at_its_own_timestamp) ... ok
+test_repair_cost_and_insufficient_budget_are_explicit (test_world.WorldTests.test_repair_cost_and_insufficient_budget_are_explicit) ... ok
+test_same_invalid_proposal_same_cost_and_diagnostic (test_world.WorldTests.test_same_invalid_proposal_same_cost_and_diagnostic) ... ok
+test_tiny_exhaustion_and_all_six_apparatus_witnesses (test_world.WorldTests.test_tiny_exhaustion_and_all_six_apparatus_witnesses) ... ok
+test_two_tick_repair_crosses_update_clock (test_world.WorldTests.test_two_tick_repair_crosses_update_clock) ... ok
+test_update_invalidates_only_affected_branch (test_world.WorldTests.test_update_invalidates_only_affected_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.891s
+
+OK

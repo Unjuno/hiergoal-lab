@@ -1,0 +1,151 @@
+name: Trajectory v0.4 bounded Luna experiment
+run-name: Trajectory v0.4 — ${{ inputs.mode || 'offline' }}
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/trajectory/v0.4/**'
+      - '.github/workflows/trajectory-v04.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'prepare uses no API; screen and evaluation are separate paid runs'
+        type: choice
+        options: [prepare, screen, evaluation]
+        default: prepare
+        required: true
+      expected_manifest:
+        description: 'Exact manifest_sha256 from prepare; required for screen/evaluation'
+        type: string
+        default: ''
+      screen_run_id:
+        description: 'Successful audited screen run ID; required only for evaluation'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: hiergoal-live-experiment
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Verify the apparatus without credentials or model requests
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s experiments/trajectory/v0.4 -p 'test_*.py' -v
+          python experiments/trajectory/v0.4/offline.py --output "$RUNNER_TEMP/trajectory-offline"
+          python experiments/trajectory/v0.4/runner.py prepare --output "$RUNNER_TEMP/trajectory-prepared"
+      - name: Preserve preparation and offline evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: trajectory-v04-prepare-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/trajectory-offline/
+            ${{ runner.temp }}/trajectory-prepared/
+          if-no-files-found: warn
+          retention-days: 90
+
+  live:
+    needs: prepare
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository == 'Unjuno/hiergoal-lab' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == 1 &&
+      (inputs.mode == 'screen' || inputs.mode == 'evaluation')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      MODE: ${{ inputs.mode }}
+      EXPECTED_MANIFEST: ${{ inputs.expected_manifest }}
+      SCREEN_RUN_ID: ${{ inputs.screen_run_id }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Check explicit frozen run selection
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_MANIFEST" =~ ^[0-9a-f]{64}$ ]]
+          if [ "$MODE" = evaluation ]; then
+            [[ "$SCREEN_RUN_ID" =~ ^[0-9]+$ ]]
+          else
+            test -z "$SCREEN_RUN_ID"
+          fi
+      - name: Retrieve the completed screen evidence for evaluation
+        if: inputs.mode == 'evaluation'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SCREEN_RUN_ID" > "$RUNNER_TEMP/screen-run.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r = json.loads((Path(os.environ['RUNNER_TEMP']) / 'screen-run.json').read_text())
+          checks = [
+              r['id'] == int(os.environ['SCREEN_RUN_ID']),
+              r['repository']['full_name'] == os.environ['GITHUB_REPOSITORY'],
+              r['event'] == 'workflow_dispatch', r['head_branch'] == 'main',
+              r['path'] == '.github/workflows/trajectory-v04.yml',
+              r['run_attempt'] == 1, r['conclusion'] == 'success',
+          ]
+          if not all(checks):
+              raise SystemExit('Screen source is not a completed initial v0.4 manual run')
+          PY
+          gh run download "$SCREEN_RUN_ID" --repo "$GITHUB_REPOSITORY" \
+            --name "trajectory-v04-screen-$SCREEN_RUN_ID-1" \
+            --dir "$RUNNER_TEMP/trajectory-screen-evidence"
+          python experiments/trajectory/v0.4/runner.py audit --output "$RUNNER_TEMP/trajectory-screen-evidence"
+      - name: Execute the selected bounded phase without probe or retry
+        id: research
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [ "$MODE" = screen ]; then
+            python experiments/trajectory/v0.4/runner.py screen \
+              --output "$RUNNER_TEMP/trajectory-live" --approve-paid-api \
+              --expected-manifest "$EXPECTED_MANIFEST"
+          else
+            python experiments/trajectory/v0.4/runner.py evaluation \
+              --output "$RUNNER_TEMP/trajectory-live" --approve-paid-api \
+              --expected-manifest "$EXPECTED_MANIFEST" \
+              --screen-evidence "$RUNNER_TEMP/trajectory-screen-evidence"
+          fi
+      - name: Replay every available research record without API
+        if: always() && steps.research.outcome != 'skipped'
+        run: |
+          if [ -d "$RUNNER_TEMP/trajectory-live" ]; then
+            python experiments/trajectory/v0.4/runner.py audit --output "$RUNNER_TEMP/trajectory-live"
+          fi
+      - name: Preserve research evidence including incomplete runs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: trajectory-v04-${{ inputs.mode }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/trajectory-live/
+          if-no-files-found: warn
+          retention-days: 90

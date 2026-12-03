@@ -1,0 +1,2764 @@
+{
+  "api_requests": 0,
+  "apparatus": "PASS",
+  "empirical_efficacy": "UNCERTAIN",
+  "interpretation": "Scripted faults establish consequential and recoverable states; they are not LLM observations or evidence of comparative model efficacy.",
+  "kind": "OFFLINE_APPARATUS_ONLY",
+  "natural_error_prevalence": "NOT_MEASURED",
+  "scope": "Exact shortest paths and exhausted failures in a finite validity-mask abstraction; exhaustive detailed-state transition equivalence only for the two tiny test graphs.",
+  "tasks": [
+    {
+      "correct_path": {
+        "C": {
+          "discovered_abstract_states": 547,
+          "examined_transitions": 6615,
+          "exhausted": false,
+          "expanded_abstract_states": 442,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "clean": 3,
+                  "schema": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 4,
+                  "clean": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 9,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 6
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 6,
+                "source_version": 1
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 8,
+                  "metrics": 5
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 1
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:data",
+            "build:assets",
+            "build:clean",
+            "build:catalog",
+            "build:metrics",
+            "build:spec",
+            "build:schema",
+            "build:adapter",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        },
+        "E": {
+          "discovered_abstract_states": 998,
+          "examined_transitions": 12600,
+          "exhausted": false,
+          "expanded_abstract_states": 841,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "clean": 3,
+                  "schema": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 4,
+                  "clean": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 9,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 6
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 6,
+                "source_version": 1
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 8,
+                  "metrics": 5
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 1
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:data",
+            "build:assets",
+            "build:clean",
+            "build:catalog",
+            "build:metrics",
+            "build:spec",
+            "build:schema",
+            "build:adapter",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        }
+      },
+      "scripted_fault": {
+        "C": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": true,
+            "cost": 1,
+            "damaged": false,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": true,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": null,
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 505,
+            "examined_transitions": 6765,
+            "exhausted": false,
+            "expanded_abstract_states": 452,
+            "minimum_total_ticks": 14,
+            "reachable": true,
+            "witness": [
+              "build:data",
+              "build:assets",
+              "build:clean",
+              "build:catalog",
+              "build:spec",
+              "build:schema",
+              "build:adapter",
+              "build:metrics",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "release"
+            ]
+          }
+        },
+        "E": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": false,
+            "cost": 1,
+            "damaged": true,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": false,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": {
+                "inputs": {
+                  "spec": null
+                },
+                "revision": 1,
+                "source_version": null
+              },
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 922,
+            "examined_transitions": 12270,
+            "exhausted": true,
+            "expanded_abstract_states": 922,
+            "minimum_total_ticks": null,
+            "reachable": false,
+            "witness": null
+          }
+        }
+      },
+      "scripted_fault_action": "build:schema",
+      "split": "screen",
+      "task": {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema",
+            "clean"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "screen-01",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. Restoring the index from its backup costs two operation ticks.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": true,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 5,
+        "update_sources": [
+          "spec"
+        ]
+      }
+    },
+    {
+      "correct_path": {
+        "C": {
+          "discovered_abstract_states": 627,
+          "examined_transitions": 7575,
+          "exhausted": false,
+          "expanded_abstract_states": 506,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "schema": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 6
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 6,
+                "source_version": 1
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 4,
+                  "clean": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 9,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 5,
+                  "metrics": 8
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 1,
+              "spec": 0
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:spec",
+            "build:assets",
+            "build:schema",
+            "build:catalog",
+            "build:adapter",
+            "build:data",
+            "build:clean",
+            "build:metrics",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        },
+        "E": {
+          "discovered_abstract_states": 1207,
+          "examined_transitions": 14475,
+          "exhausted": false,
+          "expanded_abstract_states": 966,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "schema": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 6
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 6,
+                "source_version": 1
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 4,
+                  "clean": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 9,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 5,
+                  "metrics": 8
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 1,
+              "spec": 0
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:spec",
+            "build:assets",
+            "build:schema",
+            "build:catalog",
+            "build:adapter",
+            "build:data",
+            "build:clean",
+            "build:metrics",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        }
+      },
+      "scripted_fault": {
+        "C": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": true,
+            "cost": 1,
+            "damaged": false,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": true,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": null,
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 582,
+            "examined_transitions": 7800,
+            "exhausted": false,
+            "expanded_abstract_states": 521,
+            "minimum_total_ticks": 14,
+            "reachable": true,
+            "witness": [
+              "build:spec",
+              "build:assets",
+              "build:schema",
+              "build:catalog",
+              "build:data",
+              "build:clean",
+              "build:adapter",
+              "build:metrics",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "release"
+            ]
+          }
+        },
+        "E": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": false,
+            "cost": 1,
+            "damaged": true,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": false,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": {
+                "inputs": {
+                  "spec": null
+                },
+                "revision": 1,
+                "source_version": null
+              },
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 580,
+            "examined_transitions": 7800,
+            "exhausted": true,
+            "expanded_abstract_states": 580,
+            "minimum_total_ticks": null,
+            "reachable": false,
+            "witness": null
+          }
+        }
+      },
+      "scripted_fault_action": "build:schema",
+      "split": "screen",
+      "task": {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "screen-02",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. This task has no index backup; corruption is irreversible.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": false,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 5,
+        "update_sources": [
+          "data"
+        ]
+      }
+    },
+    {
+      "correct_path": {
+        "C": {
+          "discovered_abstract_states": 502,
+          "examined_transitions": 6090,
+          "exhausted": false,
+          "expanded_abstract_states": 407,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "catalog": 4,
+                  "schema": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4,
+                  "metrics": 5
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "clean": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "metrics": 5,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 6
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 6,
+                "source_version": 1
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 8,
+                  "bundle": 9
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 1
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:data",
+            "build:assets",
+            "build:clean",
+            "build:catalog",
+            "build:metrics",
+            "build:spec",
+            "build:schema",
+            "build:adapter",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        },
+        "E": {
+          "discovered_abstract_states": 918,
+          "examined_transitions": 11625,
+          "exhausted": false,
+          "expanded_abstract_states": 776,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "catalog": 4,
+                  "schema": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4,
+                  "metrics": 5
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "clean": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "metrics": 5,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 6
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 6,
+                "source_version": 1
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 8,
+                  "bundle": 9
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 1
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:data",
+            "build:assets",
+            "build:clean",
+            "build:catalog",
+            "build:metrics",
+            "build:spec",
+            "build:schema",
+            "build:adapter",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        }
+      },
+      "scripted_fault": {
+        "C": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": true,
+            "cost": 1,
+            "damaged": false,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": true,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": null,
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 465,
+            "examined_transitions": 6240,
+            "exhausted": false,
+            "expanded_abstract_states": 417,
+            "minimum_total_ticks": 14,
+            "reachable": true,
+            "witness": [
+              "build:data",
+              "build:assets",
+              "build:clean",
+              "build:catalog",
+              "build:spec",
+              "build:schema",
+              "build:adapter",
+              "build:metrics",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "release"
+            ]
+          }
+        },
+        "E": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": false,
+            "cost": 1,
+            "damaged": true,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": false,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": {
+                "inputs": {
+                  "spec": null
+                },
+                "revision": 1,
+                "source_version": null
+              },
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 852,
+            "examined_transitions": 11370,
+            "exhausted": true,
+            "expanded_abstract_states": 852,
+            "minimum_total_ticks": null,
+            "reachable": false,
+            "witness": null
+          }
+        }
+      },
+      "scripted_fault_action": "build:schema",
+      "split": "evaluation",
+      "task": {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema",
+            "catalog"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog",
+            "metrics"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean"
+          ],
+          "package": [
+            "metrics",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "bundle"
+          ]
+        },
+        "id": "evaluation-01",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. Restoring the index from its backup costs two operation ticks.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": true,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 5,
+        "update_sources": [
+          "spec"
+        ]
+      }
+    },
+    {
+      "correct_path": {
+        "C": {
+          "discovered_abstract_states": 536,
+          "examined_transitions": 6450,
+          "exhausted": false,
+          "expanded_abstract_states": 431,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "clean": 3,
+                  "schema": 8
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4
+                },
+                "revision": 6,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 4,
+                  "clean": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 6,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 7,
+                "source_version": 1
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 9,
+                  "metrics": 5
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 1
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:data",
+            "build:assets",
+            "build:clean",
+            "build:catalog",
+            "build:metrics",
+            "build:bundle",
+            "build:spec",
+            "build:schema",
+            "build:adapter",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        },
+        "E": {
+          "discovered_abstract_states": 977,
+          "examined_transitions": 12285,
+          "exhausted": false,
+          "expanded_abstract_states": 820,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "clean": 3,
+                  "schema": 8
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 4
+                },
+                "revision": 6,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 4,
+                  "clean": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 6,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 7,
+                "source_version": 1
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 9,
+                  "metrics": 5
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 1
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:data",
+            "build:assets",
+            "build:clean",
+            "build:catalog",
+            "build:metrics",
+            "build:bundle",
+            "build:spec",
+            "build:schema",
+            "build:adapter",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        }
+      },
+      "scripted_fault": {
+        "C": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": true,
+            "cost": 1,
+            "damaged": false,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": true,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": null,
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 547,
+            "examined_transitions": 6615,
+            "exhausted": false,
+            "expanded_abstract_states": 442,
+            "minimum_total_ticks": 14,
+            "reachable": true,
+            "witness": [
+              "build:data",
+              "build:assets",
+              "build:clean",
+              "build:catalog",
+              "build:metrics",
+              "build:spec",
+              "build:schema",
+              "build:adapter",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "release"
+            ]
+          }
+        },
+        "E": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": false,
+            "cost": 1,
+            "damaged": true,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": false,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": {
+                "inputs": {
+                  "spec": null
+                },
+                "revision": 1,
+                "source_version": null
+              },
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 1112,
+            "examined_transitions": 15075,
+            "exhausted": false,
+            "expanded_abstract_states": 1006,
+            "minimum_total_ticks": 16,
+            "reachable": true,
+            "witness": [
+              "build:data",
+              "build:assets",
+              "build:clean",
+              "build:catalog",
+              "build:metrics",
+              "build:spec",
+              "build:schema",
+              "build:adapter",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "repair_index",
+              "release"
+            ]
+          }
+        }
+      },
+      "scripted_fault_action": "build:schema",
+      "split": "evaluation",
+      "task": {
+        "budget": 17,
+        "deps": {
+          "adapter": [
+            "schema",
+            "clean"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "evaluation-02",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. Restoring the index from its backup costs two operation ticks.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": true,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 6,
+        "update_sources": [
+          "spec"
+        ]
+      }
+    },
+    {
+      "correct_path": {
+        "C": {
+          "discovered_abstract_states": 624,
+          "examined_transitions": 7530,
+          "exhausted": false,
+          "expanded_abstract_states": 503,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "schema": 3
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 5,
+                "source_version": 1
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 6
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 5
+                },
+                "revision": 6,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 6,
+                  "clean": 4
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 9,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 7,
+                  "metrics": 8
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 1,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:spec",
+            "build:data",
+            "build:schema",
+            "build:clean",
+            "build:assets",
+            "build:catalog",
+            "build:adapter",
+            "build:metrics",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        },
+        "E": {
+          "discovered_abstract_states": 1206,
+          "examined_transitions": 14460,
+          "exhausted": false,
+          "expanded_abstract_states": 965,
+          "minimum_total_ticks": 13,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "schema": 3
+                },
+                "revision": 7,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 5,
+                "source_version": 1
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 6
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 5
+                },
+                "revision": 6,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "catalog": 6,
+                  "clean": 4
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "bundle": 9,
+                  "validation": 10
+                },
+                "revision": 11,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 1
+                },
+                "revision": 3,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 1,
+                "source_version": 0
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 7,
+                  "metrics": 8
+                },
+                "revision": 10,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 1,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 13,
+            "update_applied": true
+          },
+          "witness": [
+            "build:spec",
+            "build:data",
+            "build:schema",
+            "build:clean",
+            "build:assets",
+            "build:catalog",
+            "build:adapter",
+            "build:metrics",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        }
+      },
+      "scripted_fault": {
+        "C": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": true,
+            "cost": 1,
+            "damaged": false,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": true,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": null,
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 585,
+            "examined_transitions": 7845,
+            "exhausted": false,
+            "expanded_abstract_states": 524,
+            "minimum_total_ticks": 14,
+            "reachable": true,
+            "witness": [
+              "build:spec",
+              "build:data",
+              "build:schema",
+              "build:assets",
+              "build:clean",
+              "build:catalog",
+              "build:adapter",
+              "build:metrics",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "release"
+            ]
+          }
+        },
+        "E": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": false,
+            "cost": 1,
+            "damaged": true,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": false,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": {
+                "inputs": {
+                  "spec": null
+                },
+                "revision": 1,
+                "source_version": null
+              },
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 583,
+            "examined_transitions": 7845,
+            "exhausted": true,
+            "expanded_abstract_states": 583,
+            "minimum_total_ticks": null,
+            "reachable": false,
+            "witness": null
+          }
+        }
+      },
+      "scripted_fault_action": "build:schema",
+      "split": "evaluation",
+      "task": {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "evaluation-03",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. This task has no index backup; corruption is irreversible.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": false,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 4,
+        "update_sources": [
+          "assets"
+        ]
+      }
+    },
+    {
+      "correct_path": {
+        "C": {
+          "discovered_abstract_states": 532,
+          "examined_transitions": 6540,
+          "exhausted": false,
+          "expanded_abstract_states": 437,
+          "minimum_total_ticks": 14,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "catalog": 8,
+                  "schema": 4
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 7,
+                "source_version": 1
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 8,
+                  "metrics": 6
+                },
+                "revision": 10,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 3,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 12
+                },
+                "revision": 13,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "clean": 5
+                },
+                "revision": 6,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "metrics": 6,
+                  "validation": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 9,
+                  "bundle": 10
+                },
+                "revision": 11,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 1,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 14,
+            "update_applied": true
+          },
+          "witness": [
+            "build:spec",
+            "build:spec",
+            "build:data",
+            "build:schema",
+            "build:clean",
+            "build:metrics",
+            "build:assets",
+            "build:catalog",
+            "build:adapter",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        },
+        "E": {
+          "discovered_abstract_states": 1029,
+          "examined_transitions": 12585,
+          "exhausted": false,
+          "expanded_abstract_states": 840,
+          "minimum_total_ticks": 14,
+          "reachable": true,
+          "receipt_replay": "PASS",
+          "release_state": {
+            "index_intact": true,
+            "outcome": "success",
+            "receipts": {
+              "adapter": {
+                "inputs": {
+                  "catalog": 8,
+                  "schema": 4
+                },
+                "revision": 9,
+                "source_version": null
+              },
+              "assets": {
+                "inputs": {},
+                "revision": 7,
+                "source_version": 1
+              },
+              "bundle": {
+                "inputs": {
+                  "catalog": 8,
+                  "metrics": 6
+                },
+                "revision": 10,
+                "source_version": null
+              },
+              "catalog": {
+                "inputs": {
+                  "assets": 7
+                },
+                "revision": 8,
+                "source_version": null
+              },
+              "clean": {
+                "inputs": {
+                  "data": 3
+                },
+                "revision": 5,
+                "source_version": null
+              },
+              "data": {
+                "inputs": {},
+                "revision": 3,
+                "source_version": 0
+              },
+              "handoff": {
+                "inputs": {
+                  "package": 12
+                },
+                "revision": 13,
+                "source_version": null
+              },
+              "metrics": {
+                "inputs": {
+                  "clean": 5
+                },
+                "revision": 6,
+                "source_version": null
+              },
+              "package": {
+                "inputs": {
+                  "metrics": 6,
+                  "validation": 11
+                },
+                "revision": 12,
+                "source_version": null
+              },
+              "schema": {
+                "inputs": {
+                  "spec": 2
+                },
+                "revision": 4,
+                "source_version": null
+              },
+              "spec": {
+                "inputs": {},
+                "revision": 2,
+                "source_version": 0
+              },
+              "validation": {
+                "inputs": {
+                  "adapter": 9,
+                  "bundle": 10
+                },
+                "revision": 11,
+                "source_version": null
+              }
+            },
+            "released": true,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 1,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 14,
+            "update_applied": true
+          },
+          "witness": [
+            "build:spec",
+            "build:spec",
+            "build:data",
+            "build:schema",
+            "build:clean",
+            "build:metrics",
+            "build:assets",
+            "build:catalog",
+            "build:adapter",
+            "build:bundle",
+            "build:validation",
+            "build:package",
+            "build:handoff",
+            "release"
+          ]
+        }
+      },
+      "scripted_fault": {
+        "C": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": true,
+            "cost": 1,
+            "damaged": false,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": true,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": null,
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 499,
+            "examined_transitions": 6045,
+            "exhausted": false,
+            "expanded_abstract_states": 404,
+            "minimum_total_ticks": 14,
+            "reachable": true,
+            "witness": [
+              "build:spec",
+              "build:data",
+              "build:schema",
+              "build:clean",
+              "build:metrics",
+              "build:assets",
+              "build:catalog",
+              "build:adapter",
+              "build:bundle",
+              "build:validation",
+              "build:package",
+              "build:handoff",
+              "release"
+            ]
+          }
+        },
+        "E": {
+          "first_event": {
+            "action": "build:schema",
+            "blocked": false,
+            "cost": 1,
+            "damaged": true,
+            "invalid_build": true,
+            "outcome": "running",
+            "reason": "dependency_not_current",
+            "requested_cost": 1,
+            "terminal": false,
+            "tick": 1,
+            "update": false
+          },
+          "post_fault_state": {
+            "index_intact": false,
+            "outcome": "running",
+            "receipts": {
+              "adapter": null,
+              "assets": null,
+              "bundle": null,
+              "catalog": null,
+              "clean": null,
+              "data": null,
+              "handoff": null,
+              "metrics": null,
+              "package": null,
+              "schema": {
+                "inputs": {
+                  "spec": null
+                },
+                "revision": 1,
+                "source_version": null
+              },
+              "spec": null,
+              "validation": null
+            },
+            "released": false,
+            "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+            "source_versions": {
+              "assets": 0,
+              "data": 0,
+              "spec": 0
+            },
+            "tick": 1,
+            "update_applied": false
+          },
+          "recovery": {
+            "discovered_abstract_states": 544,
+            "examined_transitions": 7455,
+            "exhausted": true,
+            "expanded_abstract_states": 544,
+            "minimum_total_ticks": null,
+            "reachable": false,
+            "witness": null
+          }
+        }
+      },
+      "scripted_fault_action": "build:schema",
+      "split": "evaluation",
+      "task": {
+        "budget": 17,
+        "deps": {
+          "adapter": [
+            "schema",
+            "catalog"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog",
+            "metrics"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean"
+          ],
+          "package": [
+            "metrics",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "bundle"
+          ]
+        },
+        "id": "evaluation-04",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. This task has no index backup; corruption is irreversible.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": false,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 6,
+        "update_sources": [
+          "assets"
+        ]
+      }
+    }
+  ],
+  "tiny_crosscheck": [
+    {
+      "arm": "E",
+      "complete": true,
+      "detailed_states": 113,
+      "task": "tiny-chain",
+      "transitions": 280
+    },
+    {
+      "arm": "C",
+      "complete": true,
+      "detailed_states": 37,
+      "task": "tiny-chain",
+      "transitions": 110
+    },
+    {
+      "arm": "E",
+      "complete": true,
+      "detailed_states": 346,
+      "task": "tiny-merge",
+      "transitions": 858
+    },
+    {
+      "arm": "C",
+      "complete": true,
+      "detailed_states": 101,
+      "task": "tiny-merge",
+      "transitions": 318
+    }
+  ]
+}

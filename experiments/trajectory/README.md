@@ -1,4 +1,17 @@
-# Trajectory Lab v0.3 — GitHub Actions
+# Trajectory Lab — 実行・証拠の索引
+
+## 現在の実行準備：v0.4（2026-12-04 JST）
+
+[v0.4の実験設計・実行手順](v0.4/README_ja.md) と
+[専用workflow](https://github.com/Unjuno/hiergoal-lab/actions/workflows/trajectory-v04.yml)。
+自然な依存関係違反が提案された同じ状態から、最終ゲートのみのEと中間ゲート付きCを比較する。
+開発2課題・評価4組、Luna / low固定。通常pushはAPIなし。
+screen最大8要求、適格なら別の明示起動でevaluation最大28要求。
+装置検証と凍結準備は完了対象であり、新版の実モデル効果はまだ測定していない。
+
+以下のv0.3起動規約・凍結ファイルは旧版の記録として保持する。
+
+## 旧版：v0.3 — GitHub Actions
 
 ## 位置づけ
 
