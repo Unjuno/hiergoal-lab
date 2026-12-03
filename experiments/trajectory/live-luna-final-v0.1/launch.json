@@ -1,0 +1,6 @@
+{
+  "protocol": "live-luna-final-v0.1",
+  "authorization": "explicit user request to finish actual Luna validation",
+  "model": "gpt-6-luna",
+  "maximum_api_requests": 7
+}

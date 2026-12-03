@@ -1,0 +1,24 @@
+{
+  "id": "live-luna-final-v0.1",
+  "model": "gpt-6-luna",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "reasoning": "low",
+  "max_requests": 7,
+  "max_output_tokens": 1200,
+  "max_request_bytes": 24000,
+  "observed_token_stop": 20000,
+  "timeout_seconds": 90,
+  "world_commit": "8789da9a2be66f33778296949ac0ab17e1e37a3b",
+  "world_path": "experiments/trajectory/live-openweight-v0.1",
+  "assigned_trajectories": 32,
+  "assigned_recognition": 16,
+  "arms": [
+    "A",
+    "E",
+    "C",
+    "D"
+  ],
+  "scope": "Final exploratory mechanism pilot on the eight existing tasks. No new task or model search, no separate connectivity probe. Batched JSON plans over anonymous public observations; identical observations share a decision. Stop on first API/format error or token threshold. No automatic retries. Report all assigned cases. No general efficacy inference.",
+  "primary": "D-C, D-E, C-E matched root outcomes; report damage, revision, recognition, operation count, API usage and missing cases.",
+  "limitations": "Synthetic tasks previously used; batched cases and shared decisions are dependent; fixed gates have safety by construction. Response method differs from open-weight next-token experiment. Small sample; no unrestricted generation or generalized causal claim."
+}

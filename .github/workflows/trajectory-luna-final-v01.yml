@@ -1,0 +1,50 @@
+name: Final Luna actual research pilot v0.1
+run-name: Final Luna actual research pilot v0.1
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/trajectory/live-luna-final-v0.1/launch.json'
+permissions:
+  contents: read
+concurrency:
+  group: hiergoal-live-experiment
+  cancel-in-progress: false
+jobs:
+  luna:
+    if: github.repository == 'Unjuno/hiergoal-lab' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Verify one-time launch and unchanged task world; offline test
+        run: |
+          set -euo pipefail
+          test "$(git log --format=%H --diff-filter=A -- 'experiments/trajectory/live-luna-final-v0.1/launch.json')" = "$GITHUB_SHA"
+          git diff --exit-code 8789da9a2be66f33778296949ac0ab17e1e37a3b "$GITHUB_SHA" -- experiments/trajectory/live-openweight-v0.1/pilot.py experiments/trajectory/live-openweight-v0.1/protocol.json
+          python 'experiments/trajectory/live-luna-final-v0.1/runner.py' selftest
+      - name: Actual Luna research (no probe, no retry)
+        id: research
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python 'experiments/trajectory/live-luna-final-v0.1/runner.py' run --output "$RUNNER_TEMP/luna-final"
+      - name: Replay and audit all available research evidence without API
+        if: always() && steps.research.outcome != 'skipped'
+        run: python 'experiments/trajectory/live-luna-final-v0.1/runner.py' audit --output "$RUNNER_TEMP/luna-final"
+      - name: Retain real research evidence including partial and failed runs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: luna-final-v01-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/luna-final/
+          if-no-files-found: warn
+          retention-days: 90
