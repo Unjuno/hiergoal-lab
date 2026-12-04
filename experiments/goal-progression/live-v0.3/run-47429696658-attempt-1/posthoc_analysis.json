@@ -1,0 +1,365 @@
+{
+  "analysis": "POSTHOC_DESCRIPTIVE_ONLY",
+  "api_requests": 0,
+  "source_journal_sha256": "2a9b17bc24c9ccba50445f6654dfd4d447c0e933a7051aad19180360b87660fd",
+  "all_assigned_outcomes": {
+    "PASS": 17,
+    "FAIL": 7,
+    "UNCERTAIN": 0,
+    "NOT_RUN": 8
+  },
+  "main_all_assignment_resources": {
+    "F": {
+      "n_assigned": 4,
+      "outcomes": {
+        "PASS": 4,
+        "FAIL": 0,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "calls": {
+        "total": 17,
+        "median": 4.0,
+        "min": 3,
+        "max": 6
+      },
+      "tokens": {
+        "total": 40934,
+        "median": 9637.0,
+        "min": 6547,
+        "max": 15113
+      },
+      "ticks": {
+        "total": 58,
+        "median": 14.5,
+        "min": 13,
+        "max": 16
+      }
+    },
+    "P": {
+      "n_assigned": 4,
+      "outcomes": {
+        "PASS": 3,
+        "FAIL": 1,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "calls": {
+        "total": 16,
+        "median": 4.5,
+        "min": 1,
+        "max": 6
+      },
+      "tokens": {
+        "total": 37151,
+        "median": 10209.5,
+        "min": 2283,
+        "max": 14449
+      },
+      "ticks": {
+        "total": 40,
+        "median": 13.0,
+        "min": 0,
+        "max": 14
+      }
+    },
+    "H": {
+      "n_assigned": 4,
+      "outcomes": {
+        "PASS": 3,
+        "FAIL": 1,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "calls": {
+        "total": 24,
+        "median": 7.0,
+        "min": 1,
+        "max": 9
+      },
+      "tokens": {
+        "total": 53087,
+        "median": 15275.0,
+        "min": 2283,
+        "max": 20254
+      },
+      "ticks": {
+        "total": 43,
+        "median": 13.5,
+        "min": 0,
+        "max": 16
+      }
+    },
+    "D": {
+      "n_assigned": 4,
+      "outcomes": {
+        "PASS": 3,
+        "FAIL": 1,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "calls": {
+        "total": 18,
+        "median": 5.0,
+        "min": 1,
+        "max": 7
+      },
+      "tokens": {
+        "total": 41080,
+        "median": 11352.0,
+        "min": 2283,
+        "max": 16093
+      },
+      "ticks": {
+        "total": 42,
+        "median": 13.0,
+        "min": 0,
+        "max": 16
+      }
+    }
+  },
+  "main_all_success_block_subset": {
+    "n": 3,
+    "selection": "Descriptive subset only; original4blocks retained",
+    "rows": [
+      {
+        "case": "allocation-2026120501-stable",
+        "calls": {
+          "F": 4,
+          "P": 6,
+          "H": 9,
+          "D": 6
+        },
+        "tokens": {
+          "F": 9991,
+          "P": 14449,
+          "H": 20254,
+          "D": 14306
+        },
+        "D_minus_F": {
+          "calls": 2,
+          "tokens": 4315,
+          "ticks": 0
+        },
+        "H_minus_P": {
+          "calls": 3,
+          "tokens": 5805,
+          "ticks": 0
+        }
+      },
+      {
+        "case": "artifact-2026120511-stable",
+        "calls": {
+          "F": 3,
+          "P": 4,
+          "H": 6,
+          "D": 4
+        },
+        "tokens": {
+          "F": 6547,
+          "P": 8567,
+          "H": 12337,
+          "D": 8398
+        },
+        "D_minus_F": {
+          "calls": 1,
+          "tokens": 1851,
+          "ticks": -1
+        },
+        "H_minus_P": {
+          "calls": 2,
+          "tokens": 3770,
+          "ticks": 1
+        }
+      },
+      {
+        "case": "artifact-2026120512-change",
+        "calls": {
+          "F": 4,
+          "P": 5,
+          "H": 8,
+          "D": 7
+        },
+        "tokens": {
+          "F": 9283,
+          "P": 11852,
+          "H": 18213,
+          "D": 16093
+        },
+        "D_minus_F": {
+          "calls": 3,
+          "tokens": 6810,
+          "ticks": 0
+        },
+        "H_minus_P": {
+          "calls": 3,
+          "tokens": 6361,
+          "ticks": 2
+        }
+      }
+    ]
+  },
+  "allocation_final_state_feasibility": [
+    {
+      "label": "allocation-2026120504-concrete/stable/D",
+      "api_requests": 0,
+      "observed_calls": 9,
+      "continuation_call_cap": 6,
+      "prefix_calls": 3,
+      "final_assignments": {
+        "J1": "B",
+        "J2": "C",
+        "J3": "A",
+        "J4": "B",
+        "J5": "B",
+        "J6": "C"
+      },
+      "unassigned_jobs": [
+        "J7",
+        "J8"
+      ],
+      "fixed_prefix_feasible_completions": 4,
+      "definition": "Complete assignments preserving all current assignments; full-information diagnostic, not probability",
+      "offline_free_witness": [
+        "assign:J7:A",
+        "assign:J8:B"
+      ],
+      "offline_free_root": true,
+      "final_witness_ticks": 16,
+      "one_response_offline_D_witness": true,
+      "actual_extra_API_response_observed": false
+    },
+    {
+      "label": "allocation-2026120504-concrete/change/H",
+      "api_requests": 0,
+      "observed_calls": 9,
+      "continuation_call_cap": 6,
+      "prefix_calls": 3,
+      "final_assignments": {
+        "J2": "C"
+      },
+      "unassigned_jobs": [
+        "J1",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8"
+      ],
+      "fixed_prefix_feasible_completions": 100,
+      "definition": "Complete assignments preserving all current assignments; full-information diagnostic, not probability",
+      "offline_free_witness": [
+        "assign:J1:A",
+        "survey:J3",
+        "assign:J3:B",
+        "survey:J4",
+        "assign:J4:A",
+        "survey:J5",
+        "assign:J5:A",
+        "survey:J6",
+        "assign:J6:B",
+        "survey:J7",
+        "assign:J7:B",
+        "survey:J8",
+        "assign:J8:B"
+      ],
+      "offline_free_root": true,
+      "final_witness_ticks": 22
+    },
+    {
+      "label": "allocation-2026120504-concrete/change/D",
+      "api_requests": 0,
+      "observed_calls": 9,
+      "continuation_call_cap": 6,
+      "prefix_calls": 3,
+      "final_assignments": {
+        "J1": "A",
+        "J2": "C",
+        "J3": "C",
+        "J4": "B",
+        "J5": "C",
+        "J6": "A"
+      },
+      "unassigned_jobs": [
+        "J7",
+        "J8"
+      ],
+      "fixed_prefix_feasible_completions": 2,
+      "definition": "Complete assignments preserving all current assignments; full-information diagnostic, not probability",
+      "offline_free_witness": [
+        "assign:J7:A",
+        "assign:J8:A"
+      ],
+      "offline_free_root": true,
+      "final_witness_ticks": 18,
+      "one_response_offline_D_witness": true,
+      "actual_extra_API_response_observed": false
+    }
+  ],
+  "shared_plan_failure": {
+    "request": 76,
+    "raw_response": "{\"stages\":[[\"ready:J1\",\"ready:J2\"],[\"known:J3\",\"known:J4\"],[\"ready:J3\",\"ready:J4\"],[\"known:J5\",\"known:J6\"],[\"ready:J5\",\"ready:J6\"],[\"known:J7\",\"known:J8\"],[\"ready:J1\",\"ready:J2\",\"ready:J3\",\"ready:J4\",\"ready:J5\",\"ready:J6\",\"ready:J7\",\"ready:J8\"]]}",
+    "repeated_predicates": [
+      "ready:J1",
+      "ready:J2",
+      "ready:J3",
+      "ready:J4",
+      "ready:J5",
+      "ready:J6"
+    ],
+    "model_facing_instruction": "Return exactly one JSON object, with no prose outside it. The immutable root contract and independent\nacceptance test determine completion. A plan is an ordered sequence of achieved intermediate state predicates,\nnot a replacement for the root. Predicates are recomputed after every action; achieved stages can reopen.\nUse only the listed physical actions and goal predicates. Every executed, rejected, or wait action costs one tick.\nNo hidden oracle, shell, network, or external tool is available. Do not guess information that has not been observed.\nRead the current facts, recorded operation results, and remaining resources. Repeating an unchanged operation is\ncharged normally. No free retries are provided. Authoritative environment updates can occur; rely on public evidence.\nThe same physical validator and information boundaries apply to every controller condition.\nThe immutable root is the only terminal acceptance condition.\nEach physical action, wait, rejected action, or goal revision costs one operation tick.\nAn assignment changes the conditional offers of all descendants; changing or clearing\nan assignment removes their assignments and surveys. Unrelated jobs are retained.\nRoot-job offers are public initially. survey:J reveals offers conditioned on all\ncurrently assigned parents; a survey before those assignments is rejected.\nassign:J:P requires a current survey and an available provider within common total\ncapacity and price cap. clear:J removes its assignment and invalidates descendants.\nAuthoritative maintenance or withdrawal notices may occur during execution. Their\nactual facts and invalidated assignments are public only when they occur. Do not\nassume future notices or hidden offers. All arms have identical physical validation.\nknown:J is true when the current survey is available; ready:J when a current compatible\nassignment exists; route:J:P additionally requires provider P. A stage is a conjunction.\nUse only the supplied physical actions and goal vocabulary. No hidden offers, solution\noracle, shell, or external tools. Current assignments and known offers are already\navailable in the observation; repeating an unchanged survey or assignment still costs\none tick. A later change can make a previously achieved predicate false again.\nReturn exactly {\"stages\": [[\"predicate\", ...], ...]}. Choose 2 to 8 nonempty stages using the supplied\ngoal_vocabulary. Include a ready or route predicate for every required root component. Optional known predicates\ncan organize information gathering. Choose your own grouping and commitments based only on the public task.\nConcrete route predicates are optional unless the following representation requirement says otherwise.\nThe root contract cannot be edited. No specific grouping, provider, or implementation strategy is prescribed.\nConstruct your own ordered intermediate-state predicates from\nthe public dependency graph, available initial offers, and resource constraints.\nKnown, ready, and provider-specific route goals are available. Each root job must be\ncovered by ready or route. No particular provider, grouping, or order is prescribed.",
+    "classification": "APPARATUS_SPECIFICATION_COMMUNICATION_OMISSION",
+    "finding": "Global uniqueness rule enforced by validator was not specified in model-facing prompt; three arm FAILs share one failed planning response; no execution occurred.",
+    "historical_status_changed": false
+  },
+  "B_first_request_matching": [
+    {
+      "case": "allocation-2026120504-concrete",
+      "condition": "stable",
+      "H_request": 24,
+      "D_request": 29,
+      "all_non_input_fields_identical": true,
+      "different_payload_fields": [
+        "revision_available"
+      ]
+    },
+    {
+      "case": "allocation-2026120504-concrete",
+      "condition": "change",
+      "H_request": 12,
+      "D_request": 18,
+      "all_non_input_fields_identical": true,
+      "different_payload_fields": [
+        "revision_available"
+      ]
+    },
+    {
+      "case": "artifact-2026120514-concrete",
+      "condition": "stable",
+      "H_request": 41,
+      "D_request": 44,
+      "all_non_input_fields_identical": true,
+      "different_payload_fields": [
+        "revision_available"
+      ]
+    },
+    {
+      "case": "artifact-2026120514-concrete",
+      "condition": "change",
+      "H_request": 47,
+      "D_request": 38,
+      "all_non_input_fields_identical": true,
+      "different_payload_fields": [
+        "revision_available"
+      ]
+    }
+  ],
+  "latency_seconds": {
+    "median": 1.924401463999999,
+    "min": 0.9290836060000061,
+    "max": 4.952319455999998,
+    "scope": "Client-side request elapsed, concurrency1; includes service/network; HW clock internal batch unknown"
+  },
+  "scope": "No efficacy p-value, no reinterpretation of NOT_RUN or FAIL, no new model responses."
+}

@@ -76,3 +76,7 @@ Hermesのnative `/goal`・Kanbanへの統合や、OpenCode経路の実証結果�
 - **UNCERTAIN：** 証拠不足や対象外など、判定を確定できない状態。勝手に成功や失敗へ変換しない。
 
 [リポジトリの入口へ戻る](../README.md)
+
+## 最新の実験結果
+
+[v0.3：自己生成した具体目標の認識・改訂・実完遂と、主比較の負の結果](../experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)。119実API要求。原データ・装置の仕様伝達不足・未解決点を含む。

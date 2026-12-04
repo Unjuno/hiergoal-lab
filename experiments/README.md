@@ -3,7 +3,13 @@
 ## 現行研究系列 — 2026-12-05
 
 [Goal progression](goal-progression/README.md) はモデルが構成した中間目標の達成・移行制御と構造適応を調べる現行系列。
-[v0.1実測](goal-progression/live-v0.1/run-47380920416-attempt-1/README_ja.md)は16試行終端、[v0.2実測](goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md)は10割当中7終端・全体予算停止。H-P差は観測されたが、構造適応0件、機構試験2件は未実行。
+[v0.3実測](goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)は119実API要求・274,371token。
+具体化要求下で自己選択した目標の追加の診断質問を伴わない認識・実改訂・成果物完遂を1例観測。
+主比較F 4/4、P/H/D各3/4。共有初期計画の重複禁止規則の未記載が3方式の共通失敗原因。
+自然条件Bの非露出8継続はNOT_RUN。固定構造の行き詰まりと、途中目標が有効な完成操作を止める反例を別検証した。
+一般的優位性は未確定で、元ZIP・実成果物・独立集計を保存した。
+
+過去の [v0.1実測](goal-progression/live-v0.1/run-47380920416-attempt-1/README_ja.md)は16試行終端、[v0.2実測](goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md)は10割当中7終端・全体予算停止。H-P差は観測されたが、構造適応0件、機構試験2件は未実行。
 [切り分け追試](goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)は25実API要求・53,020tokenで全割当終了。
 所与制約への明示診断は2/2正答、構造修正1件を観測したが撤回側は8要求で未完遂。
 8件の単発提示比較と同一提案の制御再生を分離し、旧Fの中断地点は別runの追加2要求で完遂した。

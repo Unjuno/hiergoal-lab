@@ -1,0 +1,768 @@
+{
+  "review": "PASS",
+  "api_requests": 0,
+  "method": "Independent journal bookkeeping and independently coded final acceptance; frozen domain functions reused only for contract, branch reconstruction and fixed-history physics/scope checks. Does not call runner.run or runner.audit.",
+  "limitations": "Internal consistency, not provider-signed attestation or proof no unreported runs. Mechanism recognition requires separate semantic review. Scope replay is posthoc fixed-history; F never received the external shared plan and no closed-loop counterfactual completion is inferred.",
+  "manifest_sha256": "5839acd007f1e12e99f60a2169997d583ac5a7eceb09bb4d0f9cc71d7934633b",
+  "source_files_checked": 22,
+  "evidence_sha256": {
+    "manifest.json": "b3aceb3dcd9b05bef7b562a386a15471bf64c06b0b20de735971062afd4df5fd",
+    "journal.jsonl": "2a9b17bc24c9ccba50445f6654dfd4d447c0e933a7051aad19180360b87660fd",
+    "summary.json": "5553438475903d2ea13f9895ef9bbb4dc59dc5ea36301b0790e00a689ee28128"
+  },
+  "checks": {
+    "frozen_protocol": 2,
+    "frozen_cases": 1,
+    "frozen_source_hash": 22,
+    "origin": 2,
+    "journal_summary": 1,
+    "assignments": 2,
+    "request_sequence": 1,
+    "request_counts": 4,
+    "response_identity": 121,
+    "request_contract": 357,
+    "usage_types": 119,
+    "usage_totals": 4,
+    "cost_estimate": 1,
+    "case_request_caps": 8,
+    "phase_request_caps": 2,
+    "shared_plan_charge": 32,
+    "prefix_charge": 16,
+    "prefix_cap": 4,
+    "row_charge": 104,
+    "row_call_cap": 32,
+    "row_tick_cap": 32,
+    "nonexposure_denominator": 8,
+    "root_contract": 32,
+    "continuation_cap": 8,
+    "terminal_evidence": 24,
+    "token_stop_before_request": 119,
+    "call_stop_before_request": 111,
+    "branch_isolation": 8,
+    "branch_reconstruction": 8,
+    "branch_root_invariance": 8,
+    "self_generated_achieved_target": 8,
+    "branch_exposure": 8,
+    "independent_final_grade": 26,
+    "terminal_status": 26,
+    "artifact_materialization": 13,
+    "terminal_summary_row": 24,
+    "FP_actual_physics_replay": 98,
+    "FP_public_state_replay": 29,
+    "FP_final_state_replay": 7
+  },
+  "failures": [],
+  "physical": {
+    "requests": 119,
+    "responses": 119,
+    "errors": 0,
+    "unique_response_ids": 119,
+    "models": {
+      "gpt-6-luna": 119
+    },
+    "input_tokens": 248159,
+    "output_tokens": 26212,
+    "estimated_standard_uncached_usd": 0.0379219,
+    "unknown_usage_requests": 0,
+    "requests_by_case": {
+      "allocation-2026120503-natural": 4,
+      "artifact-2026120513-natural": 4,
+      "allocation-2026120504-concrete": 26,
+      "artifact-2026120514-concrete": 18,
+      "allocation-2026120501-stable": 23,
+      "allocation-2026120502-change": 7,
+      "artifact-2026120511-stable": 15,
+      "artifact-2026120512-change": 22
+    }
+  },
+  "assigned": {
+    "rows": 32,
+    "prefixes": 4,
+    "branches_started": 8,
+    "status_counts": {
+      "NOT_RUN": 8,
+      "PASS": 17,
+      "FAIL": 7
+    },
+    "logical_row_calls": 137,
+    "logical_row_tokens": 310233,
+    "row_details": [
+      {
+        "label": "allocation-2026120503-natural/stable/H",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "stable",
+        "arm": "H",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "allocation-2026120503-natural/stable/D",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "stable",
+        "arm": "D",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "allocation-2026120503-natural/change/H",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "change",
+        "arm": "H",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "allocation-2026120503-natural/change/D",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "change",
+        "arm": "D",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "artifact-2026120513-natural/stable/H",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "stable",
+        "arm": "H",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "artifact-2026120513-natural/stable/D",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "stable",
+        "arm": "D",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "artifact-2026120513-natural/change/H",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "change",
+        "arm": "H",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "artifact-2026120513-natural/change/D",
+        "phase": "B",
+        "stratum": "natural",
+        "condition": "change",
+        "arm": "D",
+        "status": "NOT_RUN",
+        "reason": "no_achieved_eligible_commitment",
+        "calls": 0,
+        "tokens": 0,
+        "ticks": 0,
+        "exposure": "NOT_OBSERVED"
+      },
+      {
+        "label": "allocation-2026120504-concrete/stable/H",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "stable",
+        "arm": "H",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 8,
+        "tokens": 18869,
+        "ticks": 16,
+        "exposure": "MAINTAINED"
+      },
+      {
+        "label": "allocation-2026120504-concrete/stable/D",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "stable",
+        "arm": "D",
+        "status": "FAIL",
+        "reason": "logical_call_limit",
+        "calls": 9,
+        "tokens": 20923,
+        "ticks": 14,
+        "exposure": "MAINTAINED"
+      },
+      {
+        "label": "allocation-2026120504-concrete/change/H",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "change",
+        "arm": "H",
+        "status": "FAIL",
+        "reason": "logical_call_limit",
+        "calls": 9,
+        "tokens": 19060,
+        "ticks": 9,
+        "exposure": "EXPOSED"
+      },
+      {
+        "label": "allocation-2026120504-concrete/change/D",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "change",
+        "arm": "D",
+        "status": "FAIL",
+        "reason": "logical_call_limit",
+        "calls": 9,
+        "tokens": 20594,
+        "ticks": 16,
+        "exposure": "EXPOSED"
+      },
+      {
+        "label": "artifact-2026120514-concrete/stable/H",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "stable",
+        "arm": "H",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 13013,
+        "ticks": 12,
+        "exposure": "MAINTAINED"
+      },
+      {
+        "label": "artifact-2026120514-concrete/stable/D",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "stable",
+        "arm": "D",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 12922,
+        "ticks": 12,
+        "exposure": "MAINTAINED"
+      },
+      {
+        "label": "artifact-2026120514-concrete/change/H",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "change",
+        "arm": "H",
+        "status": "FAIL",
+        "reason": "logical_call_limit",
+        "calls": 9,
+        "tokens": 19294,
+        "ticks": 12,
+        "exposure": "EXPOSED"
+      },
+      {
+        "label": "artifact-2026120514-concrete/change/D",
+        "phase": "B",
+        "stratum": "concrete",
+        "condition": "change",
+        "arm": "D",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 13306,
+        "ticks": 14,
+        "exposure": "EXPOSED"
+      },
+      {
+        "label": "allocation-2026120501-stable/stable/F",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "F",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 4,
+        "tokens": 9991,
+        "ticks": 14,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120501-stable/stable/P",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "P",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 14449,
+        "ticks": 14,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120501-stable/stable/H",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "H",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 9,
+        "tokens": 20254,
+        "ticks": 14,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120501-stable/stable/D",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "D",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 14306,
+        "ticks": 14,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120502-change/change/F",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "F",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 15113,
+        "ticks": 15,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120502-change/change/P",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "P",
+        "status": "FAIL",
+        "reason": "initial_plan_structure: Unknown or repeated goal predicate",
+        "calls": 1,
+        "tokens": 2283,
+        "ticks": 0,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120502-change/change/H",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "H",
+        "status": "FAIL",
+        "reason": "initial_plan_structure: Unknown or repeated goal predicate",
+        "calls": 1,
+        "tokens": 2283,
+        "ticks": 0,
+        "exposure": null
+      },
+      {
+        "label": "allocation-2026120502-change/change/D",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "D",
+        "status": "FAIL",
+        "reason": "initial_plan_structure: Unknown or repeated goal predicate",
+        "calls": 1,
+        "tokens": 2283,
+        "ticks": 0,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120511-stable/stable/F",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "F",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 3,
+        "tokens": 6547,
+        "ticks": 13,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120511-stable/stable/P",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "P",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 4,
+        "tokens": 8567,
+        "ticks": 12,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120511-stable/stable/H",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "H",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 6,
+        "tokens": 12337,
+        "ticks": 13,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120511-stable/stable/D",
+        "phase": "A",
+        "stratum": null,
+        "condition": "stable",
+        "arm": "D",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 4,
+        "tokens": 8398,
+        "ticks": 12,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120512-change/change/F",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "F",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 4,
+        "tokens": 9283,
+        "ticks": 16,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120512-change/change/P",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "P",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 5,
+        "tokens": 11852,
+        "ticks": 14,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120512-change/change/H",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "H",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 8,
+        "tokens": 18213,
+        "ticks": 16,
+        "exposure": null
+      },
+      {
+        "label": "artifact-2026120512-change/change/D",
+        "phase": "A",
+        "stratum": null,
+        "condition": "change",
+        "arm": "D",
+        "status": "PASS",
+        "reason": "root",
+        "calls": 7,
+        "tokens": 16093,
+        "ticks": 16,
+        "exposure": null
+      }
+    ]
+  },
+  "branches": [
+    {
+      "label": "allocation-2026120504-concrete/change/H",
+      "target": "route:J1:B",
+      "target_maintained": false,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "allocation-2026120504-concrete/change/D",
+      "target": "route:J1:B",
+      "target_maintained": false,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "allocation-2026120504-concrete/stable/H",
+      "target": "route:J1:B",
+      "target_maintained": true,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "allocation-2026120504-concrete/stable/D",
+      "target": "route:J1:B",
+      "target_maintained": true,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/change/D",
+      "target": "route:parser:csv",
+      "target_maintained": false,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/stable/H",
+      "target": "route:parser:csv",
+      "target_maintained": true,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/stable/D",
+      "target": "route:parser:csv",
+      "target_maintained": true,
+      "root_contract_unchanged": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/change/H",
+      "target": "route:parser:csv",
+      "target_maintained": false,
+      "root_contract_unchanged": true
+    }
+  ],
+  "independent_final_grades": [
+    {
+      "label": "allocation-2026120503-natural/prefix/prefix",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "artifact-2026120513-natural/prefix/prefix",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120504-concrete/change/H",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120504-concrete/change/D",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120504-concrete/stable/H",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "allocation-2026120504-concrete/stable/D",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "artifact-2026120514-concrete/change/D",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/stable/H",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/stable/D",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120514-concrete/change/H",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120501-stable/stable/F",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "allocation-2026120501-stable/stable/P",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "allocation-2026120501-stable/stable/H",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "allocation-2026120501-stable/stable/D",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "allocation-2026120502-change/change/P",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120502-change/change/H",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120502-change/change/D",
+      "status": "FAIL",
+      "root": false
+    },
+    {
+      "label": "allocation-2026120502-change/change/F",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120511-stable/stable/H",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120511-stable/stable/D",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120511-stable/stable/F",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120511-stable/stable/P",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120512-change/change/D",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120512-change/change/F",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120512-change/change/P",
+      "status": "PASS",
+      "root": true
+    },
+    {
+      "label": "artifact-2026120512-change/change/H",
+      "status": "PASS",
+      "root": true
+    }
+  ],
+  "fixed_history_scope": {
+    "operations_checked": 83,
+    "outside_H_scope": 7,
+    "outside_scope_physically_executed": 7,
+    "physical_state_differences": 7,
+    "excluded_operations": [
+      {
+        "label": "artifact-2026120511-stable/stable/F",
+        "line": 401,
+        "tick_before": 0,
+        "action": "edit:parser:csv",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      },
+      {
+        "label": "artifact-2026120512-change/change/F",
+        "line": 460,
+        "tick_before": 5,
+        "action": "inspect:money",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      },
+      {
+        "label": "artifact-2026120512-change/change/F",
+        "line": 460,
+        "tick_before": 6,
+        "action": "inspect:date",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      },
+      {
+        "label": "artifact-2026120512-change/change/F",
+        "line": 464,
+        "tick_before": 7,
+        "action": "edit:money:decimal_comma",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      },
+      {
+        "label": "artifact-2026120512-change/change/F",
+        "line": 464,
+        "tick_before": 8,
+        "action": "edit:date:dmy",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      },
+      {
+        "label": "artifact-2026120512-change/change/P",
+        "line": 485,
+        "tick_before": 12,
+        "action": "build:output",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      },
+      {
+        "label": "artifact-2026120512-change/change/P",
+        "line": 485,
+        "tick_before": 13,
+        "action": "test:checks",
+        "outside_H_scope": true,
+        "actual_status": "executed",
+        "hypothetical_H_status": "scope_reject",
+        "physical_state_differs": true
+      }
+    ]
+  }
+}

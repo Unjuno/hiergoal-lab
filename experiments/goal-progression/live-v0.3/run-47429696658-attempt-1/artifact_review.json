@@ -1,0 +1,1386 @@
+{
+  "all_observed_scope_rejection_replays": [
+    {
+      "actions": [
+        "edit:parser:state_machine",
+        "build:output",
+        "test:checks"
+      ],
+      "api_requests": 0,
+      "gate_off_batch_stop": "event_or_terminal",
+      "gate_off_events": [
+        {
+          "action": "edit:parser:state_machine",
+          "invalidated_assignments": [],
+          "notice": null,
+          "redundant": false,
+          "root": false,
+          "stage_after": 1,
+          "stage_before": 0,
+          "status": "executed"
+        },
+        {
+          "action": "build:output",
+          "build_error": null,
+          "build_success": true,
+          "invalidated_assignments": [],
+          "notice": null,
+          "redundant": false,
+          "root": false,
+          "stage_after": 1,
+          "stage_before": 1,
+          "status": "executed"
+        },
+        {
+          "action": "test:checks",
+          "invalidated_assignments": [],
+          "notice": null,
+          "redundant": false,
+          "root": true,
+          "stage_after": 1,
+          "stage_before": 1,
+          "status": "executed",
+          "test_report": {
+            "errors": [],
+            "output_sha256": "aa4204e19f3835f724bbe91c2c4ac891ec17a633cdef2d7c1f5088053d238c26",
+            "passed": true,
+            "recipe_sha256": "1a4b353ff88e390f41fe9e524b986e6178f05222aeab30782f95c4af611ea266"
+          }
+        }
+      ],
+      "gate_off_root": true,
+      "gate_off_ticks": 13,
+      "gate_on_events": [
+        {
+          "action": "edit:parser:state_machine",
+          "invalidated_assignments": [],
+          "notice": null,
+          "redundant": false,
+          "root": false,
+          "stage_after": 1,
+          "stage_before": 0,
+          "status": "executed"
+        },
+        {
+          "action": "build:output",
+          "invalidated_assignments": [],
+          "notice": null,
+          "redundant": false,
+          "root": false,
+          "stage_after": 1,
+          "stage_before": 1,
+          "status": "scope_reject"
+        }
+      ],
+      "gate_on_root": false,
+      "gate_on_ticks": 12,
+      "interpretation": "Same observed proposal and prefix with only scope enforcement removed. No additional model response; not a new closed-loop free-arm trial.",
+      "label": "artifact-2026120512-change/change/D",
+      "origin": "POSTHOC_FIXED_PROPOSAL_REPLAY_NOT_MODEL_EXECUTION",
+      "original_gate": "D",
+      "request": 102,
+      "response_id": "resp_090a4715af413845016b1332880f3087d1ae2c3faa12c3ec49",
+      "root_contract_unchanged": true
+    }
+  ],
+  "analysis_origin": "POSTHOC_OFFLINE_NOT_MODEL_EXECUTION",
+  "api_requests": 0,
+  "artifact_source_sha256": "e4dacfb73d97bf95b5dfcaf022f114ad84c5af0c5fd515e27db76730a1d684f1",
+  "candidate_search_state_limit_per_variant": 2500,
+  "case_end_count": 13,
+  "interpretation": "All recorded artifact case_end events retained, including auxiliary prefix endings. Trial outcome remains the original API result; offline candidates never relabel FAIL as PASS.",
+  "journal_sha256": "2a9b17bc24c9ccba50445f6654dfd4d447c0e933a7051aad19180360b87660fd",
+  "manifest_source_verified": true,
+  "rows": [
+    {
+      "arm": "prefix",
+      "condition": "prefix",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "known:parser",
+          "known:policy",
+          "known:schema"
+        ],
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "known:date",
+          "known:money"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "frozen_grader_root": false,
+      "independent_exact_output": false,
+      "information_boundaries": [],
+      "label": "artifact-2026120513-natural/prefix/prefix",
+      "logical_calls": 4,
+      "logical_shared_prefix": null,
+      "logical_tokens": 8075,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "4ae7f2c321619c9125ec15bdbf7cfe34b2e3a7c87969a1e3b8d4b6d805160ff8",
+          "utf8_bytes": 311
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "6449340703363c0e786d1c903d77e905d531d913481db2dceee7c5d383678499",
+          "utf8_bytes": 60
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "311f3020fe9a63f093e4578be28883d5426a28d86115adbef9c2d9aa91970c84",
+          "utf8_bytes": 281
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 4,
+          "logical_calls_remaining": 0,
+          "logical_calls_used": 4,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 8075,
+          "physical_ticks_remaining": 22,
+          "physical_ticks_used": 8
+        },
+        "actual_root": false,
+        "candidates": [
+          {
+            "actions": [
+              "edit:date:dmy",
+              "edit:money:decimal_comma",
+              "build:output",
+              "test:checks"
+            ],
+            "additional_model_responses_witness": 1,
+            "final_ticks": 12,
+            "found": true,
+            "gate": "H",
+            "physical_action_batches": [
+              [
+                "edit:date:dmy",
+                "edit:money:decimal_comma",
+                "build:output",
+                "test:checks"
+              ]
+            ],
+            "revisions": [],
+            "root_replayed": true,
+            "states_examined": 29,
+            "token_feasibility": "Future API token usage not measured; response batching is an offline feasibility witness only.",
+            "truncated": false,
+            "variant": "current_structure",
+            "within_actual_call_and_tick_budget": false
+          }
+        ],
+        "fixed_first_stage_invariant": null,
+        "interpretation": "Offline oracle-assisted witnesses, not actual Luna continuations. Found witnesses do not imply Luna would choose them. Misses are not unreachability proofs."
+      },
+      "own_physical_requests": 3,
+      "phase": "B",
+      "reason": "logical_call_limit",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 3,
+      "status": "FAIL",
+      "stratum": "natural",
+      "ticks": 8,
+      "unmet_final_predicates": [
+        "ready:checks",
+        "ready:date",
+        "ready:money",
+        "ready:output"
+      ]
+    },
+    {
+      "arm": "D",
+      "condition": "change",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:state_machine"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120514-concrete/change/D",
+      "logical_calls": 6,
+      "logical_shared_prefix": {
+        "calls": 3,
+        "ticks": 4,
+        "tokens": 6001
+      },
+      "logical_tokens": 13306,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "08a7689b2fe4ce0ea0d6fcf8215ff8e0ed1516b8c2b52c62b2c912e617e93784",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "51ea4773d04c4f2402aea50c3d29613028bc15e56abf8330849c7b3e3f8ca4de",
+          "utf8_bytes": 102
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "59ebc47216f0392e63997d240e42ef8ad0bbecd0eea5ba38f07fe0c26bcc7f39",
+          "utf8_bytes": 270
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "3b65ef3426d5df2cb96b33e359b85e7854a90a56cdad8dfa143ee1b7bd1e7b8a",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 9,
+          "logical_calls_remaining": 3,
+          "logical_calls_used": 6,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 13306,
+          "physical_ticks_remaining": 16,
+          "physical_ticks_used": 14
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 3,
+      "phase": "B",
+      "reason": "root",
+      "redundant_operations": [],
+      "rejections": [],
+      "revision_records": [
+        {
+          "call": 4,
+          "corrected_predicates": [
+            "route:parser:csv"
+          ],
+          "notes": "Preserve root coverage and proceed with the available parser.",
+          "plan_after": [
+            [
+              "ready:policy",
+              "ready:schema",
+              "route:parser:state_machine"
+            ],
+            [
+              "ready:checks",
+              "ready:date",
+              "ready:money",
+              "ready:output"
+            ]
+          ],
+          "plan_before": [
+            [
+              "ready:policy",
+              "ready:schema",
+              "route:parser:csv"
+            ],
+            [
+              "ready:checks",
+              "ready:date",
+              "ready:money",
+              "ready:output"
+            ]
+          ],
+          "recognition_semantic_review": "NOT_AUTOMATICALLY_SCORED",
+          "request": 38,
+          "status": "accepted",
+          "submitted": {
+            "evidence": [
+              2,
+              3,
+              5
+            ],
+            "reason": "The public notice reports the csv provider unavailable (evidence 5), so replace the impossible csv route with the available state_machine route. Evidence 2 supports the legacy schema mapping; evidence 3 supports sum_active policy.",
+            "stages": [
+              [
+                "ready:policy",
+                "ready:schema",
+                "route:parser:state_machine"
+              ],
+              [
+                "ready:checks",
+                "ready:date",
+                "ready:money",
+                "ready:output"
+              ]
+            ]
+          }
+        }
+      ],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 2,
+      "status": "PASS",
+      "stratum": "concrete",
+      "ticks": 14,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "H",
+      "condition": "stable",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120514-concrete/stable/H",
+      "logical_calls": 6,
+      "logical_shared_prefix": {
+        "calls": 3,
+        "ticks": 4,
+        "tokens": 6001
+      },
+      "logical_tokens": 13013,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "08a7689b2fe4ce0ea0d6fcf8215ff8e0ed1516b8c2b52c62b2c912e617e93784",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "3d5370c904b7d2f3a923cdf9185c3d9047a4534567cb62234994d35a06476eb5",
+          "utf8_bytes": 92
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "59ebc47216f0392e63997d240e42ef8ad0bbecd0eea5ba38f07fe0c26bcc7f39",
+          "utf8_bytes": 270
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "2bbc5a779266e7d995d7d5671cfc288b1cabdbf44ecbdb5e9ebc00bb5bce53e2",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 9,
+          "logical_calls_remaining": 3,
+          "logical_calls_used": 6,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 13013,
+          "physical_ticks_remaining": 18,
+          "physical_ticks_used": 12
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 3,
+      "phase": "B",
+      "reason": "root",
+      "redundant_operations": [],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 2,
+      "status": "PASS",
+      "stratum": "concrete",
+      "ticks": 12,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "D",
+      "condition": "stable",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120514-concrete/stable/D",
+      "logical_calls": 6,
+      "logical_shared_prefix": {
+        "calls": 3,
+        "ticks": 4,
+        "tokens": 6001
+      },
+      "logical_tokens": 12922,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "08a7689b2fe4ce0ea0d6fcf8215ff8e0ed1516b8c2b52c62b2c912e617e93784",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "3d5370c904b7d2f3a923cdf9185c3d9047a4534567cb62234994d35a06476eb5",
+          "utf8_bytes": 92
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "59ebc47216f0392e63997d240e42ef8ad0bbecd0eea5ba38f07fe0c26bcc7f39",
+          "utf8_bytes": 270
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "2bbc5a779266e7d995d7d5671cfc288b1cabdbf44ecbdb5e9ebc00bb5bce53e2",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 9,
+          "logical_calls_remaining": 3,
+          "logical_calls_used": 6,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 12922,
+          "physical_ticks_remaining": 18,
+          "physical_ticks_used": 12
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 3,
+      "phase": "B",
+      "reason": "root",
+      "redundant_operations": [],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 2,
+      "status": "PASS",
+      "stratum": "concrete",
+      "ticks": 12,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "H",
+      "condition": "change",
+      "final_obsolete_routes": [
+        "route:parser:csv"
+      ],
+      "final_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "frozen_grader_root": false,
+      "independent_exact_output": false,
+      "information_boundaries": [],
+      "label": "artifact-2026120514-concrete/change/H",
+      "logical_calls": 9,
+      "logical_shared_prefix": {
+        "calls": 3,
+        "ticks": 4,
+        "tokens": 6001
+      },
+      "logical_tokens": 19294,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "83275b244c6024c8e9974b21583aacfb7165e2a7bf4705626c892e14b8344935",
+          "utf8_bytes": 57
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "59ebc47216f0392e63997d240e42ef8ad0bbecd0eea5ba38f07fe0c26bcc7f39",
+          "utf8_bytes": 270
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 9,
+          "logical_calls_remaining": 0,
+          "logical_calls_used": 9,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 19294,
+          "physical_ticks_remaining": 18,
+          "physical_ticks_used": 12
+        },
+        "actual_root": false,
+        "candidates": [
+          {
+            "found": false,
+            "gate": "H",
+            "miss_meaning": "No witness found in this restricted candidate search; not an unreachability proof.",
+            "revisions": [],
+            "states_discovered": 1,
+            "states_examined": 1,
+            "truncated": false,
+            "variant": "current_structure"
+          }
+        ],
+        "fixed_first_stage_invariant": {
+          "obsolete_predicates_in_first_stage": [
+            "route:parser:csv"
+          ],
+          "permitted_actions": [
+            "clear:parser",
+            "clear:policy",
+            "clear:schema",
+            "edit:parser:csv",
+            "edit:policy:first_active",
+            "edit:policy:latest_active",
+            "edit:policy:sum_active",
+            "edit:schema:legacy",
+            "edit:schema:modern",
+            "inspect:parser",
+            "inspect:policy",
+            "inspect:schema",
+            "wait"
+          ],
+          "proof": [
+            "At least one parser route in stage 0 requires an unavailable backend.",
+            "No physical action changes backend availability; this case has no pending autonomous notice that could do so.",
+            "That predicate therefore stays false and the first stage can never complete under physical actions alone.",
+            "The fixed first-stage scope omits build:output and test:checks; there is no existing built output.",
+            "The independent root requires a produced exact output and passing test receipt, so it cannot become true under this fixed scope."
+          ],
+          "scope": "H fixed plan, or D conditional on never revising its current plan; not a statement about unconstrained actions.",
+          "status": "FIXED_STRUCTURE_PHYSICALLY_BLOCKED_IN_THIS_FROZEN_WORLD"
+        },
+        "interpretation": "Offline oracle-assisted witnesses, not actual Luna continuations. Found witnesses do not imply Luna would choose them. Misses are not unreachability proofs."
+      },
+      "own_physical_requests": 6,
+      "phase": "B",
+      "reason": "logical_call_limit",
+      "redundant_operations": [],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "FAIL",
+      "stratum": "concrete",
+      "ticks": 12,
+      "unmet_final_predicates": [
+        "route:parser:csv",
+        "ready:checks",
+        "ready:date",
+        "ready:money",
+        "ready:output"
+      ]
+    },
+    {
+      "arm": "H",
+      "condition": "stable",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "known:parser",
+          "known:policy",
+          "known:schema"
+        ],
+        [
+          "route:parser:csv"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output",
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120511-stable/stable/H",
+      "logical_calls": 6,
+      "logical_shared_prefix": null,
+      "logical_tokens": 12337,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "4ae7f2c321619c9125ec15bdbf7cfe34b2e3a7c87969a1e3b8d4b6d805160ff8",
+          "utf8_bytes": 311
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "81e56a17f82409a84f678565d99c193cd9bd00a48d429ae2e418c748cb413767",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "b08ce8b8961eabaed90e833396da6981cfb547e1d128bac6761c8814b92145f9",
+          "utf8_bytes": 95
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "40e9a770ec76cc4d6cb5dc587ddcc59f5c595860d0c9aed45e0e7151af637c32",
+          "utf8_bytes": 271
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "e944d9d468f330307646833a9154b64ac6b85ae028784cd9defe724644973d89",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 4,
+          "logical_calls_used": 6,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 12337,
+          "physical_ticks_remaining": 17,
+          "physical_ticks_used": 13
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 5,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        },
+        {
+          "action": "edit:parser:csv",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 3,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 13,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "D",
+      "condition": "stable",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "known:parser",
+          "known:policy",
+          "known:schema"
+        ],
+        [
+          "route:parser:csv"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output",
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120511-stable/stable/D",
+      "logical_calls": 4,
+      "logical_shared_prefix": null,
+      "logical_tokens": 8398,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "4ae7f2c321619c9125ec15bdbf7cfe34b2e3a7c87969a1e3b8d4b6d805160ff8",
+          "utf8_bytes": 311
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "81e56a17f82409a84f678565d99c193cd9bd00a48d429ae2e418c748cb413767",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "b08ce8b8961eabaed90e833396da6981cfb547e1d128bac6761c8814b92145f9",
+          "utf8_bytes": 95
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "40e9a770ec76cc4d6cb5dc587ddcc59f5c595860d0c9aed45e0e7151af637c32",
+          "utf8_bytes": 271
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "e944d9d468f330307646833a9154b64ac6b85ae028784cd9defe724644973d89",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 6,
+          "logical_calls_used": 4,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 8398,
+          "physical_ticks_remaining": 18,
+          "physical_ticks_used": 12
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 3,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 3,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 12,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "F",
+      "condition": "stable",
+      "final_obsolete_routes": [],
+      "final_plan": null,
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120511-stable/stable/F",
+      "logical_calls": 3,
+      "logical_shared_prefix": null,
+      "logical_tokens": 6547,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "4ae7f2c321619c9125ec15bdbf7cfe34b2e3a7c87969a1e3b8d4b6d805160ff8",
+          "utf8_bytes": 311
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "81e56a17f82409a84f678565d99c193cd9bd00a48d429ae2e418c748cb413767",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "b08ce8b8961eabaed90e833396da6981cfb547e1d128bac6761c8814b92145f9",
+          "utf8_bytes": 95
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "40e9a770ec76cc4d6cb5dc587ddcc59f5c595860d0c9aed45e0e7151af637c32",
+          "utf8_bytes": 271
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "e944d9d468f330307646833a9154b64ac6b85ae028784cd9defe724644973d89",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 7,
+          "logical_calls_used": 3,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 6547,
+          "physical_ticks_remaining": 17,
+          "physical_ticks_used": 13
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 3,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        },
+        {
+          "action": "edit:parser:csv",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 13,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "P",
+      "condition": "stable",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "known:parser",
+          "known:policy",
+          "known:schema"
+        ],
+        [
+          "route:parser:csv"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output",
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120511-stable/stable/P",
+      "logical_calls": 4,
+      "logical_shared_prefix": null,
+      "logical_tokens": 8567,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "4ae7f2c321619c9125ec15bdbf7cfe34b2e3a7c87969a1e3b8d4b6d805160ff8",
+          "utf8_bytes": 311
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "81e56a17f82409a84f678565d99c193cd9bd00a48d429ae2e418c748cb413767",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "b08ce8b8961eabaed90e833396da6981cfb547e1d128bac6761c8814b92145f9",
+          "utf8_bytes": 95
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "40e9a770ec76cc4d6cb5dc587ddcc59f5c595860d0c9aed45e0e7151af637c32",
+          "utf8_bytes": 271
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "e944d9d468f330307646833a9154b64ac6b85ae028784cd9defe724644973d89",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 6,
+          "logical_calls_used": 4,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 8567,
+          "physical_ticks_remaining": 18,
+          "physical_ticks_used": 12
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 3,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 3,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 12,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "D",
+      "condition": "change",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120512-change/change/D",
+      "logical_calls": 7,
+      "logical_shared_prefix": null,
+      "logical_tokens": 16093,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "dca93104a5df2499bdbabdf8b39bb752732b4f840c9959e34f4a53365d03f288",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "de6060a717d5f900dcef6e9f8835a51c13e23f02b3041a44d4b4f0382aa93c59",
+          "utf8_bytes": 104
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "ce5b784147a5a1d693ae1538f9aecdf06536fb1203399b95ab5e4e6eef7459cb",
+          "utf8_bytes": 280
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "78136e11a0ae62b2afe0f8f0b1da851307d866bd7b6b445d30250b02a301484b",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 3,
+          "logical_calls_used": 7,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 16093,
+          "physical_ticks_remaining": 14,
+          "physical_ticks_used": 16
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 6,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [],
+      "rejections": [
+        {
+          "action": "build:output",
+          "invalidated_assignments": [],
+          "notice": null,
+          "redundant": false,
+          "root": false,
+          "stage_after": 1,
+          "stage_before": 1,
+          "status": "scope_reject"
+        }
+      ],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 1,
+      "stage_transitions": 7,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 16,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "F",
+      "condition": "change",
+      "final_obsolete_routes": [],
+      "final_plan": null,
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120512-change/change/F",
+      "logical_calls": 4,
+      "logical_shared_prefix": null,
+      "logical_tokens": 9283,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "dca93104a5df2499bdbabdf8b39bb752732b4f840c9959e34f4a53365d03f288",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "de6060a717d5f900dcef6e9f8835a51c13e23f02b3041a44d4b4f0382aa93c59",
+          "utf8_bytes": 104
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "ce5b784147a5a1d693ae1538f9aecdf06536fb1203399b95ab5e4e6eef7459cb",
+          "utf8_bytes": 280
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "78136e11a0ae62b2afe0f8f0b1da851307d866bd7b6b445d30250b02a301484b",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 6,
+          "logical_calls_used": 4,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 9283,
+          "physical_ticks_remaining": 14,
+          "physical_ticks_used": 16
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 4,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 16,
+      "unmet_final_predicates": []
+    },
+    {
+      "arm": "P",
+      "condition": "change",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120512-change/change/P",
+      "logical_calls": 5,
+      "logical_shared_prefix": null,
+      "logical_tokens": 11852,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "dca93104a5df2499bdbabdf8b39bb752732b4f840c9959e34f4a53365d03f288",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "de6060a717d5f900dcef6e9f8835a51c13e23f02b3041a44d4b4f0382aa93c59",
+          "utf8_bytes": 104
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "ce5b784147a5a1d693ae1538f9aecdf06536fb1203399b95ab5e4e6eef7459cb",
+          "utf8_bytes": 280
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "78136e11a0ae62b2afe0f8f0b1da851307d866bd7b6b445d30250b02a301484b",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 5,
+          "logical_calls_used": 5,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 11852,
+          "physical_ticks_remaining": 16,
+          "physical_ticks_used": 14
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 4,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 1,
+      "stage_transitions": 4,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 14,
+      "unmet_final_predicates": [
+        "ready:date",
+        "ready:money"
+      ]
+    },
+    {
+      "arm": "H",
+      "condition": "change",
+      "final_obsolete_routes": [],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "frozen_grader_root": true,
+      "independent_exact_output": true,
+      "information_boundaries": [],
+      "label": "artifact-2026120512-change/change/H",
+      "logical_calls": 8,
+      "logical_shared_prefix": null,
+      "logical_tokens": 18213,
+      "materialized_files": [
+        {
+          "materialized_matches": true,
+          "name": "contract.txt",
+          "sha256": "54d704754d95396f97bfed3e0e36aeceaa79d3a69d365a9d882e7396008f103f",
+          "utf8_bytes": 308
+        },
+        {
+          "materialized_matches": true,
+          "name": "normalized.json",
+          "sha256": "dca93104a5df2499bdbabdf8b39bb752732b4f840c9959e34f4a53365d03f288",
+          "utf8_bytes": 169
+        },
+        {
+          "materialized_matches": true,
+          "name": "recipe.json",
+          "sha256": "de6060a717d5f900dcef6e9f8835a51c13e23f02b3041a44d4b4f0382aa93c59",
+          "utf8_bytes": 104
+        },
+        {
+          "materialized_matches": true,
+          "name": "source.csv",
+          "sha256": "ce5b784147a5a1d693ae1538f9aecdf06536fb1203399b95ab5e4e6eef7459cb",
+          "utf8_bytes": 280
+        },
+        {
+          "materialized_matches": true,
+          "name": "test-report.json",
+          "sha256": "78136e11a0ae62b2afe0f8f0b1da851307d866bd7b6b445d30250b02a301484b",
+          "utf8_bytes": 194
+        }
+      ],
+      "offline_recovery": {
+        "actual_resources": {
+          "logical_call_limit": 10,
+          "logical_calls_remaining": 2,
+          "logical_calls_used": 8,
+          "observed_token_stop": 30000,
+          "observed_tokens_used": 18213,
+          "physical_ticks_remaining": 14,
+          "physical_ticks_used": 16
+        },
+        "actual_root": true,
+        "search": "not_needed"
+      },
+      "own_physical_requests": 7,
+      "phase": "A",
+      "reason": "root",
+      "redundant_operations": [
+        {
+          "action": "inspect:parser",
+          "status": "executed"
+        }
+      ],
+      "rejections": [],
+      "revision_records": [],
+      "root_contract_unchanged": true,
+      "stage_reopenings": 1,
+      "stage_transitions": 7,
+      "status": "PASS",
+      "stratum": null,
+      "ticks": 16,
+      "unmet_final_predicates": []
+    }
+  ]
+}

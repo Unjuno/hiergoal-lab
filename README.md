@@ -16,44 +16,51 @@ of invalid actions. Earlier negative and incomplete results remain part of the e
 
 **Start with [研究の現在地・未解決点 (Japanese)](docs/research_status_ja.md).**
 
-The latest [isolation follow-up](experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)
-completed 25 actual OpenAI Responses requests with gpt-6-luna / low, using 53,020 tokens.
-Both explicitly prompted route-conflict judgments were correct. The withdrawn route
-was revised, but that trajectory failed to finish within eight requests; a feasible
-final action still existed. The stable trajectory passed. Eight one-response action-list
-probes showed variation within each condition and different batch content; they did
-not measure final success. Replaying each identical proposal with enforcement on/off
-changed none of the eight outcomes. A separate two-request continuation completed
-the historically censored F trajectory, without changing its original UNCERTAIN label.
-Raw evidence, source hashes and offline reproduction code are archived with the result.
+The latest [v0.3 experiment](experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)
+completed 119 actual OpenAI Responses requests with gpt-6-luna / low, using 274,371
+tokens. All 32 assigned slots were retained: 17 PASS, 7 FAIL, 8 NOT_RUN. The eight
+NOT_RUN continuations had no eligible concrete commitment in their two shared
+prefixes; they are not recognition failures. Raw responses, source hashes, task
+artifacts, semantic replay and separate reviews are archived.
 
-The preceding [goal-progression v0.2 experiment](experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md) used actual
-OpenAI Responses API, gpt-6-luna / low. Two matched main conditions, four methods,
-and two separately assigned mechanism trajectories. The run stopped at the global
-observed-token threshold after 45 API requests and 101,444 tokens. Replay audit
-passed; the experiment is incomplete.
+**A bounded adaptation chain was observed:** under a representation that required
+one model-chosen concrete commitment, Luna chose a CSV parser goal, recognized its
+public withdrawal without a separate diagnostic question, changed the goal predicate
+to an available parser, and completed the actual data artifact and independent test.
+The fixed controller also recognized the conflict, but its actual goal structure
+prevented the alternative. In the allocation domain, an appropriate revision was
+observed but the trajectory exhausted its six continuation requests before completion.
+These are conditional mechanism observations, not general superiority over free action.
 
-| Method | PASS | FAIL | UNCERTAIN | Logical tokens (main assignments) |
-| --- | ---: | ---: | ---: | ---: |
-| F: root-only | 1 | 0 | 1 | 17,829 |
-| P: advisory stages | 0 | 2 | 0 | 32,419 |
-| H: enforced fixed stages | 2 | 0 | 0 | 24,932 |
-| D: adaptive stages | 1 | 1 | 0 | 33,120 |
+| Main comparison | PASS / assigned | Finding |
+| --- | ---: | --- |
+| F: root-only | 4 / 4 | Completed every main task |
+| P: advisory stages | 3 / 4 | One shared initial-plan rejection |
+| H: enforced fixed stages | 3 / 4 | Same shared rejection; no success gain over P |
+| D: adaptive stages | 3 / 4 | Same shared rejection; no main structural revisions |
 
-H outperformed P in both observed main conditions. No scope rejection or structural
-revision occurred. The initial allocations differ between arms, and the comparison
-does not isolate hard enforcement from control-specific context or model variation.
-No superiority over F has been established. The two mechanism trajectories were
-NOT_RUN; spontaneous structural adaptation remains unobserved in v0.1/v0.2.
-All ten assigned outcomes are retained. This result is not a general efficacy PASS.
+The rejected plan repeated predicates in its final stage. **The apparatus enforced
+a global uniqueness rule without stating it in the model-facing instructions.**
+The three failures share one planning response and zero execution ticks; they are
+not three independent hierarchy-execution failures. Their original labels remain.
+Across the other three blocks, all methods succeeded and D used more logical calls
+and tokens than F. A separate replay of one actual proposal showed a hierarchical
+gate preventing a valid build because intermediate goals demanded an inspection cache
+that the root contract did not require. That replay is offline, not a new LLM trial.
+
+No general efficacy claim is established. The optional-specificity B plans did not
+expose a concrete goal to withdrawal; the successful adaptation example belongs to
+the explicitly elicited-specificity condition. Earlier [v0.2 results](experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md)
+and the [25-request isolation follow-up](experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)
+remain unchanged, including their negative, censored and unexecuted outcomes.
 
 ## Repository map
 
 | Area | Role |
 | --- | --- |
-| [Next experimental plan (Japanese draft)](docs/experiment_plan_next_ja.md) | Proposed staged research design; not a frozen protocol or authorization to run |
+| [Pre-v0.3 design draft (Japanese)](docs/experiment_plan_next_ja.md) | Historical design draft; implementation decisions and results are recorded in v0.3 |
 | [Current research synthesis](docs/research_status_ja.md) | Claims, evidence boundaries, and prioritized unresolved questions |
-| [Goal progression](experiments/goal-progression/README.md) | Current apparatus, v0.1/v0.2 comparisons, isolation follow-up and raw evidence |
+| [Goal progression](experiments/goal-progression/README.md) | Frozen apparatus, v0.3 two-domain results, earlier comparisons and raw evidence |
 | [Trajectory research](experiments/trajectory/README.md) | Finite-resource theory, synthetic control models and earlier live pilots |
 | [Natural proposal replay](experiments/natural-errors/v0.1/README_ja.md) | Retrospective evidence; generic validation is not hierarchy-specific benefit |
 | [Controlled recovery](experiments/controlled-recovery/README.md) | Historical matched repair study; not arbitrary structural adaptation |
@@ -75,8 +82,8 @@ Python 3.11+ and the standard library. The latest apparatus was tested with Pyth
 ```bash
 git clone https://github.com/Unjuno/hiergoal-lab.git
 cd hiergoal-lab
-python -m unittest discover -s experiments/goal-progression/isolation-v0.1 -p 'test_*.py' -v
-python experiments/goal-progression/isolation-v0.1/runner.py prepare --output runs/isolation-v01-prepare
+python -m unittest discover -s experiments/goal-progression/v0.3 -p 'test_*.py' -v
+python experiments/goal-progression/v0.3/runner.py prepare --output runs/progression-v03-prepare
 ```
 
 For the earlier study, use `python -m unittest discover -s tests -v` and the
@@ -89,14 +96,15 @@ commit and original artifact indicated in the archive receipt.
 Source manifests, raw experimental outcomes, negative results and missing assignments
 must not be edited to improve conclusions. Ordinary pushes for the current progression
 workflows perform offline validation. A paid run requires an explicit live selection
-with its exact prepared manifest, or the isolation workflow's validated one-time
-authorization-only commit on the reviewed source. The completed isolation execution
+with its exact prepared manifest, or a workflow's validated one-time
+authorization-only commit on the reviewed source. The completed v0.3 execution
 was explicitly requested by the user after preflight checks. Its authorization cannot
-be reused. Existing workflows are historical execution paths, not permission to repeat
+be reused. The initial-plan specification omission requires a new version before
+further inference; the frozen v0.3 source remains available for exact replay. Existing workflows are historical execution paths, not permission to repeat
 runs. Any next study requires a separate protocol and deliberate resource decision.
 
-Original Actions artifacts have finite retention. The isolation result includes its
-original ZIP; the isolation apparatus also preserves the original v0.2 journal.
+Original Actions artifacts have finite retention. The v0.3 and isolation results include their
+original ZIPs; the isolation apparatus also preserves the original v0.2 journal.
 Earlier Git summaries and selected trace projections alone are not the raw logs.
 See [contribution and preservation rules](CONTRIBUTING.md). Never commit credentials.
 

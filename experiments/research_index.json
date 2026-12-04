@@ -1,10 +1,10 @@
 {
   "schema": "hiergoal.research_index.v1",
   "as_of_date_jst": "2026-12-05",
-  "source_snapshot": "f433e9516ac6e85a4898426c90d3ce03c0e1c426",
+  "source_snapshot": "2beeb3c199d17724224429e7e72e9f17116cbdf2",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
-  "latest_protocol": "experiments/goal-progression/isolation-v0.1/protocol.json",
+  "latest_protocol": "experiments/goal-progression/v0.3/protocol.json",
   "general_efficacy": "NOT_ESTABLISHED",
   "new_model_requests_during_organization": 0,
   "progression_runs": [
@@ -88,6 +88,63 @@
         }
       },
       "mechanism_status": "NOT_RUN"
+    },
+    {
+      "version": "v0.3",
+      "path": "experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/",
+      "apparatus_commit": "c687a2a0b618af875d38f59f628d59bbb4fda37a",
+      "execution_commit": "2beeb3c199d17724224429e7e72e9f17116cbdf2",
+      "run_id": 47429696658,
+      "summary": "experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/summary.json",
+      "receipt": "experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/receipt.json",
+      "raw_zip": "experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/evidence.zip",
+      "assigned": 32,
+      "prefixes": 4,
+      "terminal": 24,
+      "outcomes": {
+        "PASS": 17,
+        "FAIL": 7,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 8
+      },
+      "not_run_reason": "2 optional-specificity prefixes without eligible concrete commitment; 4 branches each",
+      "api_requests": 119,
+      "input_tokens": 248159,
+      "output_tokens": 26212,
+      "observed_tokens": 274371,
+      "accepted_structural_revisions": 2,
+      "schedule_completed": true,
+      "audit": "PASS",
+      "main_outcomes": {
+        "F": {
+          "PASS": 4,
+          "FAIL": 0
+        },
+        "P": {
+          "PASS": 3,
+          "FAIL": 1
+        },
+        "H": {
+          "PASS": 3,
+          "FAIL": 1
+        },
+        "D": {
+          "PASS": 3,
+          "FAIL": 1
+        }
+      },
+      "main_failure_qualification": "One shared initial plan rejected because validator global uniqueness rule was not stated in model-facing prompt; three arm failures at zero physical ticks. Original statuses preserved.",
+      "self_generated_structural_revision_then_root": {
+        "observed": 1,
+        "scope": "Elicited concrete commitment in bounded artifact domain; optional-specificity exposure absent in two B prefixes; not general efficacy"
+      },
+      "scope_rejection_local_counterexample": {
+        "request": 102,
+        "evidence_kind": "Offline replay of same actual proposal with only gate removed",
+        "root_gate_on": false,
+        "root_gate_off": true,
+        "additional_model_requests": 0
+      }
     }
   ],
   "historical_series": [
@@ -126,12 +183,14 @@
     {
       "id": "U2",
       "priority": "core",
-      "topic": "recognition and correction of self-generated goal structure"
+      "topic": "recognition and correction of self-generated goal structure",
+      "latest_evidence": "One elicited-specificity self-generated predicate revision followed by real artifact completion; one allocation revision without completion. Natural exposure and arbitrary goal structures unresolved."
     },
     {
       "id": "U3",
       "priority": "core",
-      "topic": "isolate enforcement from advisory context and model variation"
+      "topic": "isolate enforcement from advisory context and model variation",
+      "latest_evidence": "Actual fixed-goal deadlock recognized by H and D; same-proposal gate-removal replay shows direct hindrance in one artifact response. Full closed-loop factorial separation unresolved."
     },
     {
       "id": "U4",
@@ -165,7 +224,7 @@
     }
   ],
   "scope": "Navigation only; no relabeling or pooling. Earlier experiments/index.json is retained unchanged as its historical snapshot.",
-  "latest_main_protocol": "experiments/goal-progression/v0.2/protocol.json",
+  "latest_main_protocol": "experiments/goal-progression/v0.3/protocol.json",
   "followup_runs": [
     {
       "version": "isolation-v0.1",
@@ -207,5 +266,8 @@
         "original_paired_results_changed": false
       }
     }
-  ]
+  ],
+  "latest_report": "experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md",
+  "current_operations_issue": "Global predicate uniqueness was not stated in v0.3 planning prompt. Preserve frozen run; future version must align public contract and validator.",
+  "new_model_requests_during_current_execution": 119
 }
