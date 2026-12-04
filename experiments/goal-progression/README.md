@@ -9,9 +9,10 @@ F/P/H/Dはroot-only、助言、固定進行、適応進行を表す。過去のT
 |---|---|---|---|
 | [v0.1](v0.1/README_ja.md) | 16/16終端・43 API | F/P/D 4/4、H 3/4、適応0 | [結果](live-v0.1/run-47380920416-attempt-1/README_ja.md)・[receipt](live-v0.1/run-47380920416-attempt-1/receipt.json) |
 | [v0.2](v0.2/README_ja.md) | 7/10終端・45 API・予算停止 | H-P 2勝、D-H 1負1同、F一件未確定、B未実行、適応0 | [結果](live-v0.2/run-47392851630-attempt-1/README_ja.md)・[receipt](live-v0.2/run-47392851630-attempt-1/receipt.json) |
+| [切り分けv0.1](isolation-v0.1/README_ja.md) | 全割当終了・25 API・53,020token | 所与制約の認識2/2、修正1件、撤回側は8要求で未完遂。8単発比較、F別補完PASS | [結果](live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)・[原ZIP](live-isolation-v0.1/run-47418268351-attempt-1/evidence.zip)・[receipt](live-isolation-v0.1/run-47418268351-attempt-1/receipt.json) |
 
-現行装置はv0.2。実行済みプロトコルを上書きしない。
-v0.2は再開済み・全件完了ではない。APIエラーではなく全体資源停止。
-未実施の機構診断に別予算を確保することは次の設計候補であり、現在の記録は変更しない。
-元のZIPは各receiptのartifact URLを参照し、保管期限に注意する。
-この索引の追加はAPI起動を意味しない。
+v0.2の方式比較と、切り分けv0.1の別追試を区別する。実行済みプロトコルは凍結する。
+旧v0.2の全体資源停止・UNCERTAIN・NOT_RUNは変更しない。未実施だった機構は別予算の
+追試で観測し、Fの中断地点も別runで補完した。所与の構造への明示診断なので、モデルが
+自ら生成した構造の自発的な認識・修正とは異なる。一般的優位性は依然未実証。
+新追試の原ZIPはGitにも保全。その他の元ZIPは各receiptのartifact URLと保管期限を参照。

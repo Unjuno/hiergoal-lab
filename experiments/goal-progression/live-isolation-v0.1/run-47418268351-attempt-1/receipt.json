@@ -1,0 +1,75 @@
+{
+  "schema": "hiergoal.live_receipt.v1",
+  "date_jst": "2026-12-05",
+  "run_id": 47418268351,
+  "run_attempt": 1,
+  "run_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47418268351",
+  "prepare_job_id": 145339668281,
+  "live_job_id": 145340044207,
+  "workflow": ".github/workflows/goal-progression-isolation-v01.yml",
+  "apparatus_commit": "43f916b04d43ee21566593ec6e917a94653101ff",
+  "execution_commit": "f433e9516ac6e85a4898426c90d3ce03c0e1c426",
+  "manifest_sha256": "3b05d6be7cd2839f38a7f57b0609b3c222f7af1e165f2b274ef07cfab2e66023",
+  "authorization_path": "experiments/goal-progression/authorizations/isolation-v0.1-20261205.json",
+  "preflight": {
+    "source_prepare_run": 47418048890,
+    "offline_tests_passed": 26,
+    "source_prepare_paid_job": "skipped",
+    "execution_authorization": "matching_sole_file_addition_on_reviewed_source"
+  },
+  "artifact": {
+    "id": 15884069138,
+    "name": "progression-isolation-v01-live-47418268351-1",
+    "bytes": 36173,
+    "sha256": "4f619b214eda08d99ed6dccc953631c5f01d775dbe16712731503d357aae53bd",
+    "archive_download_url": "https://api.github.com/repos/Unjuno/hiergoal-lab/actions/artifacts/15884069138/zip",
+    "original_expires_at": "2027-03-04T20:24:29Z",
+    "preserved_copy": "evidence.zip"
+  },
+  "original_members": {
+    "audit.json": {
+      "sha256": "ad081edb37dd0ab9aa20891203df6bfe1549dc2b6613a99995f0b0ee012cd6a9",
+      "bytes": 276
+    },
+    "journal.jsonl": {
+      "sha256": "60742d9e00023d36cafe108afb9f55a2056e7d4f410cb16105f60d7e764a8379",
+      "bytes": 430434
+    },
+    "execution.json": {
+      "sha256": "fd4d9dd9fa71a5fa62dd8349f743abe268deb5cf4978472f744510a39336693f",
+      "bytes": 509
+    },
+    "manifest.json": {
+      "sha256": "580efe65e55b56009de6cd3db02021acfd02154fb62abeea69335d60a174f491",
+      "bytes": 81301
+    },
+    "summary.json": {
+      "sha256": "1cb67c94447a02fbb8820f35365bd66b4e169829e4e5e8add4494ad73aa9dfef",
+      "bytes": 122889
+    }
+  },
+  "api": {
+    "requests_started": 25,
+    "responses": 25,
+    "unique_response_ids": 25,
+    "models": [
+      "gpt-6-luna"
+    ],
+    "input_tokens": 44563,
+    "output_tokens": 8457,
+    "observed_total_tokens": 53020,
+    "unknown_usage_requests": 0,
+    "incomplete_responses": 0,
+    "dollar_charge": "NOT_RETRIEVED",
+    "reasoning": "low",
+    "endpoint": "https://api.openai.com/v1/responses"
+  },
+  "validation": {
+    "ci_semantic_replay": "PASS",
+    "local_semantic_replay": "PASS",
+    "raw_zip_matches_github_digest": true,
+    "original_v02_journal_semantic_replay_requests": 45,
+    "historical_outcomes_unchanged": true
+  },
+  "scope": "Internal consistency and byte preservation; not independent provider-signed attestation or proof that no unreported experiments exist."
+}

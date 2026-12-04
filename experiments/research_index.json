@@ -1,10 +1,10 @@
 {
   "schema": "hiergoal.research_index.v1",
   "as_of_date_jst": "2026-12-05",
-  "source_snapshot": "3c7768ed167318ccf83ed33bd61614344db5969b",
+  "source_snapshot": "f433e9516ac6e85a4898426c90d3ce03c0e1c426",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
-  "latest_protocol": "experiments/goal-progression/v0.2/protocol.json",
+  "latest_protocol": "experiments/goal-progression/isolation-v0.1/protocol.json",
   "general_efficacy": "NOT_ESTABLISHED",
   "new_model_requests_during_organization": 0,
   "progression_runs": [
@@ -164,5 +164,48 @@
       "topic": "literature and novelty"
     }
   ],
-  "scope": "Navigation only; no relabeling or pooling. Earlier experiments/index.json is retained unchanged as its historical snapshot."
+  "scope": "Navigation only; no relabeling or pooling. Earlier experiments/index.json is retained unchanged as its historical snapshot.",
+  "latest_main_protocol": "experiments/goal-progression/v0.2/protocol.json",
+  "followup_runs": [
+    {
+      "version": "isolation-v0.1",
+      "run_id": 47418268351,
+      "apparatus_commit": "43f916b04d43ee21566593ec6e917a94653101ff",
+      "execution_commit": "f433e9516ac6e85a4898426c90d3ce03c0e1c426",
+      "path": "experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/",
+      "summary": "experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/summary.json",
+      "receipt": "experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/receipt.json",
+      "raw_zip": "experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/evidence.zip",
+      "api_requests": 25,
+      "observed_tokens": 53020,
+      "complete": true,
+      "audit": "PASS",
+      "general_efficacy": "UNCERTAIN",
+      "mechanism": {
+        "assigned": 2,
+        "recognition_correct": 2,
+        "accepted_revisions": 1,
+        "root_outcomes": {
+          "PASS": 1,
+          "FAIL": 1
+        },
+        "plan_origin": "EXPERIMENTER_SUPPLIED",
+        "recognition_prompted": true
+      },
+      "choice": {
+        "assigned": 8,
+        "observed": 8,
+        "direct_gate_differences": 0,
+        "final_task_success": "NOT_MEASURED"
+      },
+      "continuation": {
+        "assigned": 1,
+        "additional_requests": 2,
+        "additional_tokens": 5357,
+        "status": "PASS",
+        "historical_status": "UNCERTAIN",
+        "original_paired_results_changed": false
+      }
+    }
+  ]
 }

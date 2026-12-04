@@ -4,6 +4,10 @@
 
 [Goal progression](goal-progression/README.md) はモデルが構成した中間目標の達成・移行制御と構造適応を調べる現行系列。
 [v0.1実測](goal-progression/live-v0.1/run-47380920416-attempt-1/README_ja.md)は16試行終端、[v0.2実測](goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md)は10割当中7終端・全体予算停止。H-P差は観測されたが、構造適応0件、機構試験2件は未実行。
+[切り分け追試](goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)は25実API要求・53,020tokenで全割当終了。
+所与制約への明示診断は2/2正答、構造修正1件を観測したが撤回側は8要求で未完遂。
+8件の単発提示比較と同一提案の制御再生を分離し、旧Fの中断地点は別runの追加2要求で完遂した。
+旧判定は不変で、原ZIPと再現コードを保全した。
 [研究の現在地・未解決点](../docs/research_status_ja.md)と[新しい研究索引](research_index.json)を参照。
 以下のmethod用 `index.json` は2026-11-26の歴史的スナップショットとして保持する。
 

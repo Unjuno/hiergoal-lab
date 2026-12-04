@@ -16,7 +16,18 @@ of invalid actions. Earlier negative and incomplete results remain part of the e
 
 **Start with [研究の現在地・未解決点 (Japanese)](docs/research_status_ja.md).**
 
-The latest [goal-progression v0.2 experiment](experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md) used actual
+The latest [isolation follow-up](experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)
+completed 25 actual OpenAI Responses requests with gpt-6-luna / low, using 53,020 tokens.
+Both explicitly prompted route-conflict judgments were correct. The withdrawn route
+was revised, but that trajectory failed to finish within eight requests; a feasible
+final action still existed. The stable trajectory passed. Eight one-response action-list
+probes showed variation within each condition and different batch content; they did
+not measure final success. Replaying each identical proposal with enforcement on/off
+changed none of the eight outcomes. A separate two-request continuation completed
+the historically censored F trajectory, without changing its original UNCERTAIN label.
+Raw evidence, source hashes and offline reproduction code are archived with the result.
+
+The preceding [goal-progression v0.2 experiment](experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md) used actual
 OpenAI Responses API, gpt-6-luna / low. Two matched main conditions, four methods,
 and two separately assigned mechanism trajectories. The run stopped at the global
 observed-token threshold after 45 API requests and 101,444 tokens. Replay audit
@@ -41,7 +52,7 @@ All ten assigned outcomes are retained. This result is not a general efficacy PA
 | Area | Role |
 | --- | --- |
 | [Current research synthesis](docs/research_status_ja.md) | Claims, evidence boundaries, and prioritized unresolved questions |
-| [Goal progression](experiments/goal-progression/README.md) | Current apparatus, v0.1/v0.2 live records and archive receipts |
+| [Goal progression](experiments/goal-progression/README.md) | Current apparatus, v0.1/v0.2 comparisons, isolation follow-up and raw evidence |
 | [Trajectory research](experiments/trajectory/README.md) | Finite-resource theory, synthetic control models and earlier live pilots |
 | [Natural proposal replay](experiments/natural-errors/v0.1/README_ja.md) | Retrospective evidence; generic validation is not hierarchy-specific benefit |
 | [Controlled recovery](experiments/controlled-recovery/README.md) | Historical matched repair study; not arbitrary structural adaptation |
@@ -63,8 +74,8 @@ Python 3.11+ and the standard library. The latest apparatus was tested with Pyth
 ```bash
 git clone https://github.com/Unjuno/hiergoal-lab.git
 cd hiergoal-lab
-python -m unittest discover -s experiments/goal-progression/v0.2 -p 'test_*.py' -v
-python experiments/goal-progression/v0.2/runner.py prepare --output runs/progression-v02-prepare
+python -m unittest discover -s experiments/goal-progression/isolation-v0.1 -p 'test_*.py' -v
+python experiments/goal-progression/isolation-v0.1/runner.py prepare --output runs/isolation-v01-prepare
 ```
 
 For the earlier study, use `python -m unittest discover -s tests -v` and the
@@ -76,14 +87,16 @@ commit and original artifact indicated in the archive receipt.
 
 Source manifests, raw experimental outcomes, negative results and missing assignments
 must not be edited to improve conclusions. Ordinary pushes for the current progression
-workflows perform offline validation. A paid run requires an explicit manual live
-selection with its exact prepared manifest. Existing workflows are preserved as
-historical execution paths, not permission to repeat runs. No new paid experiment
-is authorized by this repository reorganization. The next study requires a separate
-protocol and a deliberate resource decision, not retrospective changes to stopped runs.
+workflows perform offline validation. A paid run requires an explicit live selection
+with its exact prepared manifest, or the isolation workflow's validated one-time
+authorization-only commit on the reviewed source. The completed isolation execution
+was explicitly requested by the user after preflight checks. Its authorization cannot
+be reused. Existing workflows are historical execution paths, not permission to repeat
+runs. Any next study requires a separate protocol and deliberate resource decision.
 
-Original Actions artifacts have finite retention. Store original ZIPs independently
-for complete replay; Git summaries and selected trace projections are not the raw logs.
+Original Actions artifacts have finite retention. The isolation result includes its
+original ZIP; the isolation apparatus also preserves the original v0.2 journal.
+Earlier Git summaries and selected trace projections alone are not the raw logs.
 See [contribution and preservation rules](CONTRIBUTING.md). Never commit credentials.
 
 ## Project references

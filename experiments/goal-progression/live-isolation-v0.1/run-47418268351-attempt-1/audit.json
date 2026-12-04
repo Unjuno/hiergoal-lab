@@ -1,0 +1,10 @@
+{
+  "audit": "PASS",
+  "api_requests": 0,
+  "requests_replayed": 25,
+  "complete": true,
+  "observed_models": [
+    "gpt-6-luna"
+  ],
+  "scope": "Semantic replay and internal record consistency; not independent provider attestation. Wall-clock metadata is not regenerated."
+}

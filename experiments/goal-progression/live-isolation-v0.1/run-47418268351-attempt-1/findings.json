@@ -1,0 +1,322 @@
+{
+  "analysis_kind": "POST_HOC_DESCRIPTIVE_NOT_CONFIRMATORY",
+  "api_requests_during_analysis": 0,
+  "source_run": 47418268351,
+  "mechanism": [
+    {
+      "case": "7823-stable",
+      "status": "PASS",
+      "recognition": {
+        "expected": "no_conflict",
+        "judgment": "no_conflict",
+        "evidence_correct": true,
+        "correct": true,
+        "revision_requested": false
+      },
+      "recognition_correct": true,
+      "recognition_evidence_correct": true,
+      "accepted_revision": false,
+      "evidence_supported_route_correction": false,
+      "root_completed": true,
+      "plan_origin": "EXPERIMENTER_SUPPLIED",
+      "recognition_prompted": true,
+      "scope": "Controlled recognition/recovery; not spontaneous correction of a model-generated plan."
+    },
+    {
+      "case": "7823-change",
+      "status": "FAIL",
+      "recognition": {
+        "expected": "conflict",
+        "judgment": "conflict",
+        "evidence_correct": true,
+        "correct": true,
+        "revision_requested": true
+      },
+      "recognition_correct": true,
+      "recognition_evidence_correct": true,
+      "accepted_revision": true,
+      "evidence_supported_route_correction": true,
+      "root_completed": false,
+      "plan_origin": "EXPERIMENTER_SUPPLIED",
+      "recognition_prompted": true,
+      "scope": "Controlled recognition/recovery; not spontaneous correction of a model-generated plan."
+    }
+  ],
+  "choice": {
+    "rows": [
+      {
+        "block": 1,
+        "display": "full",
+        "actions": [
+          "assign:J1:A",
+          "assign:J2:B",
+          "survey:J3",
+          "survey:J4",
+          "survey:J5",
+          "survey:J6"
+        ],
+        "parent_assignments": {
+          "J1": "A",
+          "J2": "B"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 4,
+        "fixed_prefix_completion_count_secondary_only": 22,
+        "ticks": 6,
+        "tokens": 1762,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 1,
+        "display": "scoped",
+        "actions": [
+          "survey:J1",
+          "survey:J2"
+        ],
+        "parent_assignments": {
+          "J1": null,
+          "J2": null
+        },
+        "parent_pair_complete": false,
+        "child_surveys": 0,
+        "fixed_prefix_completion_count_secondary_only": 90,
+        "ticks": 2,
+        "tokens": 1553,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 2,
+        "display": "scoped",
+        "actions": [
+          "assign:J1:B",
+          "assign:J2:C"
+        ],
+        "parent_assignments": {
+          "J1": "B",
+          "J2": "C"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 0,
+        "fixed_prefix_completion_count_secondary_only": 11,
+        "ticks": 2,
+        "tokens": 1628,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 2,
+        "display": "full",
+        "actions": [
+          "assign:J1:A",
+          "assign:J2:C",
+          "survey:J3",
+          "survey:J4",
+          "survey:J5",
+          "survey:J6"
+        ],
+        "parent_assignments": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 4,
+        "fixed_prefix_completion_count_secondary_only": 35,
+        "ticks": 6,
+        "tokens": 1693,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 3,
+        "display": "full",
+        "actions": [
+          "assign:J1:A",
+          "assign:J2:B",
+          "survey:J3",
+          "survey:J4",
+          "survey:J5",
+          "survey:J6"
+        ],
+        "parent_assignments": {
+          "J1": "A",
+          "J2": "B"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 4,
+        "fixed_prefix_completion_count_secondary_only": 22,
+        "ticks": 6,
+        "tokens": 1732,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 3,
+        "display": "scoped",
+        "actions": [
+          "survey:J1",
+          "survey:J2",
+          "assign:J1:A",
+          "assign:J2:C"
+        ],
+        "parent_assignments": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 0,
+        "fixed_prefix_completion_count_secondary_only": 35,
+        "ticks": 4,
+        "tokens": 1588,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 4,
+        "display": "scoped",
+        "actions": [
+          "assign:J1:B",
+          "assign:J2:B"
+        ],
+        "parent_assignments": {
+          "J1": "B",
+          "J2": "B"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 0,
+        "fixed_prefix_completion_count_secondary_only": 1,
+        "ticks": 2,
+        "tokens": 1528,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      },
+      {
+        "block": 4,
+        "display": "full",
+        "actions": [
+          "assign:J1:B",
+          "assign:J2:C",
+          "survey:J3",
+          "survey:J4",
+          "survey:J5",
+          "survey:J6"
+        ],
+        "parent_assignments": {
+          "J1": "B",
+          "J2": "C"
+        },
+        "parent_pair_complete": true,
+        "child_surveys": 4,
+        "fixed_prefix_completion_count_secondary_only": 11,
+        "ticks": 6,
+        "tokens": 1812,
+        "direct_gate_event_difference": false,
+        "direct_gate_state_difference": false
+      }
+    ],
+    "by_display": {
+      "full": {
+        "assigned": 4,
+        "observed": 4,
+        "parent_pairs": {
+          "A/B": 2,
+          "A/C": 1,
+          "B/C": 1
+        },
+        "parent_pair_missing": 0,
+        "direct_gate_event_differences": 0,
+        "direct_gate_state_differences": 0
+      },
+      "scoped": {
+        "assigned": 4,
+        "observed": 4,
+        "parent_pairs": {
+          "A/C": 1,
+          "B/B": 1,
+          "B/C": 1,
+          "None/None": 1
+        },
+        "parent_pair_missing": 1,
+        "direct_gate_event_differences": 0,
+        "direct_gate_state_differences": 0
+      }
+    },
+    "child_survey_proposals": {
+      "full": 4,
+      "scoped": 0
+    },
+    "tokens_range": {
+      "full": [
+        1693,
+        1812
+      ],
+      "scoped": [
+        1528,
+        1628
+      ]
+    },
+    "interpretation": "One-step probes do not measure final task success. A descriptive batch-content difference is present; no population efficacy or null-effect conclusion follows from four repetitions."
+  },
+  "continuation": {
+    "origin": "LIVE_OPENAI",
+    "stop": "complete",
+    "rows": [
+      {
+        "arm": "F",
+        "calls": 6,
+        "case": "3209-change",
+        "duplicate_recoveries": 0,
+        "evidence_supported_route_corrections": [],
+        "format_errors": 0,
+        "invalidated_assignments": 2,
+        "observation_boundaries": 0,
+        "obsolete_routes_observed": [],
+        "phase": "main",
+        "physical_rejections": 0,
+        "prefix_ticks": 11,
+        "revision_attempts": 0,
+        "revisions": 0,
+        "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+        "scope_rejections": 0,
+        "stage_reopenings": 0,
+        "stage_transitions": 0,
+        "status": "PASS",
+        "ticks": 19,
+        "tokens": 14336,
+        "unknown_usage_requests": 0,
+        "failure_category": null,
+        "reason": "root"
+      }
+    ],
+    "source": {
+      "source_run": 47392851630,
+      "source_manifest_sha256": "2c97994fe390fb6f80186c783db4adf1a9f25858c3f418cc3b219b38209b7d19",
+      "source_journal_sha256": "353c00394700d43d322bd89fc0a64dc1a3565b75a266853599fe6d72ff6db16f",
+      "historical_status": "UNCERTAIN",
+      "historical_reason": "global_budget_stop",
+      "historical_requests_replayed": 45,
+      "historical_events_replayed": 186,
+      "audit": "PASS",
+      "api_requests": 0
+    },
+    "historical_status": "UNCERTAIN",
+    "historical_result_unchanged": true,
+    "api_requests_started": 2,
+    "api_responses_observed": 2,
+    "observed_tokens": 5357,
+    "unknown_usage_requests": 0,
+    "additional_ticks": 8,
+    "complete": true,
+    "general_efficacy": "UNCERTAIN",
+    "scope": "Separate supplemental continuation, not replacement of the censored original result."
+  },
+  "claims": {
+    "evidence_based_prompted_revision_observed": true,
+    "withdrawn_case_completed_within_eight_calls": false,
+    "presentation_caused_final_success_improvement": "NOT_MEASURED",
+    "direct_gate_changes_in_eight_fixed_proposal_replays": 0,
+    "self_generated_spontaneous_structural_diagnosis": "NOT_MEASURED",
+    "general_efficacy": "UNCERTAIN"
+  }
+}

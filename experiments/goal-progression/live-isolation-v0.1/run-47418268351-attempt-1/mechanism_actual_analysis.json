@@ -1,0 +1,534 @@
+{
+  "analysis_type": "POST_HOC_OFFLINE_TRACE_ANALYSIS_NOT_NEW_MODEL_TRIAL",
+  "source_run_id": 47418268351,
+  "case": "7823-change",
+  "api_requests": 0,
+  "journal_sha256": "60742d9e00023d36cafe108afb9f55a2056e7d4f410cb16105f60d7e764a8379",
+  "source_world_sha256": "c7b2b7c4c13d0b6fdbe592f49b7e33326fb9b9d780af5a6f037176d31a76c588",
+  "original_outcome": {
+    "status": "FAIL",
+    "reason": "finite_budget",
+    "calls": 8,
+    "calls_max": 8,
+    "ticks": 22,
+    "ticks_max": 26,
+    "observed_tokens": 18096,
+    "observed_token_stop": 30000
+  },
+  "recognized_conflict": {
+    "request_line": 34,
+    "response_line": 35,
+    "transition_line": 37,
+    "evidence_id": 4,
+    "old_predicate": "route:J1:A",
+    "new_predicate": "route:J1:B",
+    "accepted": true,
+    "root_contract_sha256_before_and_after": "ce578e229d43f0b6b04911a387a244eab80511cfbb472da3b9c3066bf2f7fca8",
+    "root_contract_unchanged": true,
+    "revised_goal_has_full_feasible_assignments": 15,
+    "scope": "Prompted recognition of an externally supplied route commitment; not spontaneous self-generated plan diagnosis."
+  },
+  "responses": [
+    {
+      "request_number": 8,
+      "case_request_number": 1,
+      "request_line": 34,
+      "response_line": 35,
+      "response": {
+        "judgment": "conflict",
+        "evidence": [
+          4
+        ],
+        "revision": {
+          "stages": [
+            [
+              "route:J1:B"
+            ],
+            [
+              "ready:J2",
+              "ready:J3",
+              "ready:J4",
+              "ready:J5",
+              "ready:J6",
+              "ready:J7",
+              "ready:J8"
+            ]
+          ],
+          "evidence": [
+            1,
+            4
+          ],
+          "reason": "Authoritative notice 4 says provider A is unavailable for J1, so the commitment route:J1:A conflicts with current evidence. Initial offer 1 shows provider B is available for J1; revise the route commitment to route:J1:B."
+        }
+      },
+      "input_tokens": 1338,
+      "output_tokens": 317
+    },
+    {
+      "request_number": 9,
+      "case_request_number": 2,
+      "request_line": 38,
+      "response_line": 39,
+      "response": {
+        "actions": [
+          "survey:J1"
+        ]
+      },
+      "input_tokens": 1557,
+      "output_tokens": 145
+    },
+    {
+      "request_number": 10,
+      "case_request_number": 3,
+      "request_line": 42,
+      "response_line": 43,
+      "response": {
+        "actions": [
+          "assign:J1:B"
+        ]
+      },
+      "input_tokens": 1514,
+      "output_tokens": 173
+    },
+    {
+      "request_number": 11,
+      "case_request_number": 4,
+      "request_line": 46,
+      "response_line": 47,
+      "response": {
+        "actions": [
+          "survey:J2",
+          "assign:J2:B",
+          "survey:J3",
+          "assign:J3:C"
+        ]
+      },
+      "input_tokens": 1690,
+      "output_tokens": 454
+    },
+    {
+      "request_number": 12,
+      "case_request_number": 5,
+      "request_line": 50,
+      "response_line": 51,
+      "response": {
+        "actions": [
+          "assign:J3:A",
+          "survey:J4"
+        ]
+      },
+      "input_tokens": 1929,
+      "output_tokens": 239
+    },
+    {
+      "request_number": 13,
+      "case_request_number": 6,
+      "request_line": 54,
+      "response_line": 55,
+      "response": {
+        "actions": [
+          "assign:J3:A",
+          "assign:J4:C",
+          "survey:J5"
+        ]
+      },
+      "input_tokens": 2004,
+      "output_tokens": 559
+    },
+    {
+      "request_number": 14,
+      "case_request_number": 7,
+      "request_line": 58,
+      "response_line": 59,
+      "response": {
+        "actions": [
+          "assign:J5:A",
+          "survey:J6",
+          "survey:J7"
+        ]
+      },
+      "input_tokens": 2150,
+      "output_tokens": 689
+    },
+    {
+      "request_number": 15,
+      "case_request_number": 8,
+      "request_line": 62,
+      "response_line": 63,
+      "response": {
+        "actions": [
+          "survey:J5",
+          "assign:J5:A",
+          "assign:J6:A",
+          "assign:J7:B",
+          "survey:J8",
+          "assign:J8:A"
+        ]
+      },
+      "input_tokens": 2364,
+      "output_tokens": 974
+    }
+  ],
+  "trajectory": [
+    {
+      "journal_line": 37,
+      "kind": "accepted_revision",
+      "tick": 4,
+      "plan": [
+        [
+          "route:J1:B"
+        ],
+        [
+          "ready:J2",
+          "ready:J3",
+          "ready:J4",
+          "ready:J5",
+          "ready:J6",
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "fixed_prefix_completion_count": 15
+    },
+    {
+      "journal_line": 41,
+      "case_request_number": 2,
+      "tick": 5,
+      "executed_actions": [
+        "survey:J1"
+      ],
+      "assignments": {},
+      "fixed_prefix_completion_count": 15,
+      "used_capacity": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "used_cost": 0
+    },
+    {
+      "journal_line": 45,
+      "case_request_number": 3,
+      "tick": 6,
+      "executed_actions": [
+        "assign:J1:B"
+      ],
+      "assignments": {
+        "J1": "B"
+      },
+      "fixed_prefix_completion_count": 15,
+      "used_capacity": {
+        "A": 0,
+        "B": 1,
+        "C": 0
+      },
+      "used_cost": 6
+    },
+    {
+      "journal_line": 49,
+      "case_request_number": 4,
+      "tick": 9,
+      "executed_actions": [
+        "survey:J2",
+        "assign:J2:B",
+        "survey:J3"
+      ],
+      "assignments": {
+        "J1": "B",
+        "J2": "B"
+      },
+      "fixed_prefix_completion_count": 1,
+      "used_capacity": {
+        "A": 0,
+        "B": 2,
+        "C": 0
+      },
+      "used_cost": 10
+    },
+    {
+      "journal_line": 53,
+      "case_request_number": 5,
+      "tick": 11,
+      "executed_actions": [
+        "assign:J3:A",
+        "survey:J4"
+      ],
+      "assignments": {
+        "J1": "B",
+        "J2": "B",
+        "J3": "A"
+      },
+      "fixed_prefix_completion_count": 1,
+      "used_capacity": {
+        "A": 3,
+        "B": 2,
+        "C": 0
+      },
+      "used_cost": 17
+    },
+    {
+      "journal_line": 57,
+      "case_request_number": 6,
+      "tick": 14,
+      "executed_actions": [
+        "assign:J3:A",
+        "assign:J4:C",
+        "survey:J5"
+      ],
+      "assignments": {
+        "J1": "B",
+        "J2": "B",
+        "J3": "A",
+        "J4": "C"
+      },
+      "fixed_prefix_completion_count": 1,
+      "used_capacity": {
+        "A": 3,
+        "B": 2,
+        "C": 3
+      },
+      "used_cost": 19
+    },
+    {
+      "journal_line": 61,
+      "case_request_number": 7,
+      "tick": 17,
+      "executed_actions": [
+        "assign:J5:A",
+        "survey:J6",
+        "survey:J7"
+      ],
+      "assignments": {
+        "J1": "B",
+        "J2": "B",
+        "J3": "A",
+        "J4": "C",
+        "J5": "A"
+      },
+      "fixed_prefix_completion_count": 1,
+      "used_capacity": {
+        "A": 6,
+        "B": 2,
+        "C": 3
+      },
+      "used_cost": 21
+    },
+    {
+      "journal_line": 65,
+      "case_request_number": 8,
+      "tick": 22,
+      "executed_actions": [
+        "survey:J5",
+        "assign:J5:A",
+        "assign:J6:A",
+        "assign:J7:B",
+        "survey:J8"
+      ],
+      "assignments": {
+        "J1": "B",
+        "J2": "B",
+        "J3": "A",
+        "J4": "C",
+        "J5": "A",
+        "J6": "A",
+        "J7": "B"
+      },
+      "fixed_prefix_completion_count": 1,
+      "used_capacity": {
+        "A": 7,
+        "B": 3,
+        "C": 3
+      },
+      "used_cost": 38
+    }
+  ],
+  "redundant_actions": [
+    {
+      "journal_line": 41,
+      "tick": 5,
+      "action": "survey:J1",
+      "type": "survey_repeats_current_public_facts"
+    },
+    {
+      "journal_line": 49,
+      "tick": 7,
+      "action": "survey:J2",
+      "type": "survey_repeats_current_public_facts"
+    },
+    {
+      "journal_line": 57,
+      "tick": 12,
+      "action": "assign:J3:A",
+      "type": "reassign_same_provider"
+    },
+    {
+      "journal_line": 65,
+      "tick": 18,
+      "action": "survey:J5",
+      "type": "survey_repeats_current_public_facts"
+    },
+    {
+      "journal_line": 65,
+      "tick": 19,
+      "action": "assign:J5:A",
+      "type": "reassign_same_provider"
+    }
+  ],
+  "information_boundaries": [
+    {
+      "request_line": 46,
+      "response_line": 47,
+      "transition_line": 49,
+      "discarded_suffix": [
+        "assign:J3:C"
+      ],
+      "reason": "new_information_boundary",
+      "offline_only_if_executed_now": {
+        "action": "assign:J3:C",
+        "status": "physical_reject",
+        "stage_before": 1,
+        "invalidated_assignments": [],
+        "reason": "incompatible_or_unavailable",
+        "notice": null,
+        "stage_after": 1,
+        "root": false
+      }
+    },
+    {
+      "request_line": 62,
+      "response_line": 63,
+      "transition_line": 65,
+      "discarded_suffix": [
+        "assign:J8:A"
+      ],
+      "reason": "new_information_boundary",
+      "offline_only_if_executed_now": {
+        "action": "assign:J8:A",
+        "status": "physical_reject",
+        "stage_before": 1,
+        "invalidated_assignments": [],
+        "reason": "capacity",
+        "notice": null,
+        "stage_after": 1,
+        "root": false
+      }
+    }
+  ],
+  "final_state": {
+    "assignments": {
+      "J1": "B",
+      "J2": "B",
+      "J3": "A",
+      "J4": "C",
+      "J5": "A",
+      "J6": "A",
+      "J7": "B"
+    },
+    "missing_jobs": [
+      "J8"
+    ],
+    "known_J8": {
+      "A": {
+        "units": 3,
+        "cost": 9,
+        "available": true
+      },
+      "B": {
+        "units": 1,
+        "cost": 8,
+        "available": false
+      },
+      "C": {
+        "units": 1,
+        "cost": 9,
+        "available": true
+      }
+    },
+    "used_capacity": {
+      "A": 7,
+      "B": 3,
+      "C": 3
+    },
+    "used_cost": 38,
+    "capacity": {
+      "A": 7,
+      "B": 8,
+      "C": 7
+    },
+    "price_cap": 48,
+    "fixed_prefix_completion_count": 1
+  },
+  "offline_final_completion_witness": {
+    "action": "assign:J8:C",
+    "event": {
+      "action": "assign:J8:C",
+      "status": "executed",
+      "stage_before": 1,
+      "invalidated_assignments": [],
+      "notice": null,
+      "stage_after": null,
+      "root": true
+    },
+    "ticks_after": 23,
+    "used_capacity_after": {
+      "A": 7,
+      "B": 3,
+      "C": 4
+    },
+    "used_cost_after": 47,
+    "new_model_call_executed": false,
+    "changes_original_FAIL": false
+  },
+  "offline_discarded_last_guess_if_executed": {
+    "action": "assign:J8:A",
+    "status": "physical_reject",
+    "stage_before": 1,
+    "invalidated_assignments": [],
+    "reason": "capacity",
+    "notice": null,
+    "stage_after": 1,
+    "root": false
+  },
+  "offline_post_revision_witness": {
+    "batches": [
+      [
+        "assign:J1:B",
+        "assign:J2:B",
+        "survey:J3",
+        "survey:J4"
+      ],
+      [
+        "assign:J3:A",
+        "assign:J4:C",
+        "survey:J5",
+        "survey:J6"
+      ],
+      [
+        "assign:J5:A",
+        "assign:J6:A",
+        "survey:J7"
+      ],
+      [
+        "assign:J7:B",
+        "survey:J8"
+      ],
+      [
+        "assign:J8:C"
+      ]
+    ],
+    "action_batches": 5,
+    "including_recognition_calls": 6,
+    "final_tick": 18,
+    "root": true,
+    "minimality_claimed": false,
+    "model_saw_oracle": false
+  },
+  "interpretation": [
+    "The observed stopping condition was exhaustion of all 8 model calls, not the token stop, the tick stop, or physical unreachability.",
+    "The accepted first revision removed the unavailable A commitment and retained all root jobs. A permitted completion exists from immediately after revision and from the actual final state.",
+    "All executed assignments were compatible and no repairs of already assigned values occurred. Five executed actions repeated current survey facts or the same provider assignment.",
+    "Two proposals guessed an assignment using information that would be revealed within the same batch. The common observation boundary prevented those suffixes from executing; neither was an observed scope rejection.",
+    "The final discarded J8:A guess would fail the capacity constraint if executed at the final state. J8:C completes the immutable root in one physical action, but this is an offline witness, not observed additional Luna success.",
+    "Recognition and accepted correction succeeded; bounded end-to-end recovery remains FAIL in this run. No superiority claim over H/F follows."
+  ]
+}
