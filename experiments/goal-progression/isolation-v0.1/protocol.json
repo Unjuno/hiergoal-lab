@@ -1,0 +1,41 @@
+{
+  "id": "goal-progression-isolation-v0.1",
+  "date_jst": "2026-12-05",
+  "purpose": "Separate prompted recognition/recovery, action-list presentation, and direct enforcement on identical proposals; independently supplement one historically censored trajectory.",
+  "prospective_status": "Frozen before new API outputs; states and questions selected after inspecting historical v0.2. Exploratory follow-up, not a preregistered confirmatory efficacy study.",
+  "execution_order": ["mechanism", "choice", "continuation"],
+  "execution_authorization": "Current user explicitly requested actual API execution after rechecking. Dispatch requires the frozen manifest. An alternative one-time push must add only the fixed authorization record, immediately on the reviewed source commit, with the same manifest/model/low/28-request maximum. Normal source pushes and attempts after 1 cannot execute paid requests. The record documents session authorization; it is not a user digital signature.",
+  "api": {"endpoint": "https://api.openai.com/v1/responses", "model": "gpt-6-luna", "reasoning": "low", "physical_requests_max": 28, "output_tokens_max_per_request": 1200, "concurrent_requests": 1, "retries": 0, "fallbacks": 0},
+  "mechanism": {
+    "assigned": "7823-stable and 7823-change, D only; original v0.2 checkpoint and explicit recognition question",
+    "budget_each": {"calls": 8, "observed_tokens_stop": 30000, "total_world_ticks_including_prefix": 26},
+    "block_safety": {"requests": 16, "observed_tokens_stop": 128000},
+    "measures": ["conflict judgment", "supporting observed evidence", "accepted revision", "evidence-supported route removal", "actual immutable root completion"],
+    "interpretation": "An experimenter-supplied initially feasible route, contradicted by public withdrawal in one case. Recognition is prompted. Neither spontaneous diagnosis nor correction of a self-generated plan is measured. No H control and no general adaptation claim."
+  },
+  "choice": {
+    "assigned": "Eight independent Responses requests: four full and four scoped at the same 3209-stable initial public state, reusing historical requests 6 and 12 and the same historic shared plan",
+    "order": [["full", "scoped"], ["scoped", "full"], ["full", "scoped"], ["scoped", "full"]],
+    "sole_input_difference": "permitted_actions: 41 versus 11 entries. All other body bytes after canonical serialization are equal.",
+    "stopping": "One response per slot, including malformed or unhelpful responses. No resampling until a parent pair appears. No follow-up model actions.",
+    "primary": ["all proposed actions", "parent allocations after the observable batch prefix", "missing parent pair", "interface failure", "direct gate event/state differences on exactly the same proposal"],
+    "secondary": "Full-information feasible completion count conditional on fixed current allocations. Never exposed to model; not a success probability and not evidence that changing allocations is impossible.",
+    "gate_replay": "Fork the same initial state, apply identical proposal with gate off/on and the original batch observation boundary. No extra API call. This tests direct mechanical effect on those proposals, not closed-loop policy outcomes or deterrence.",
+    "limitations": "One historically selected task/state, four repetitions per display, no shared random seed; presentation changes semantic action scope and token length together. No significance, superiority or success-rate claim. At the initial state many excluded child operations are already physically impossible."
+  },
+  "continuation": {
+    "source_run": 47392851630,
+    "source_commit": "3c7768ed167318ccf83ed33bd61614344db5969b",
+    "source_journal_sha256": "353c00394700d43d322bd89fc0a64dc1a3565b75a266853599fe6d72ff6db16f",
+    "checkpoint": "3209-change F, final recorded tick 11; full state, notes and last events restored from audited original journal",
+    "new_requests_max": 4,
+    "historical_calls": 4,
+    "historical_observed_tokens": 8979,
+    "cumulative_observed_token_stop": 16000,
+    "total_ticks_including_history": 26,
+    "interpretation": "New supplemental run after the original global stop, within the original trajectory's remaining logical allowance. Historical UNCERTAIN remains unchanged; not merged into original paired results. A single continuation does not identify a population-level budget effect."
+  },
+  "decisions": "Descriptive finite outcomes only. Mechanism recognition, actual correction and root completion are reported separately. Choice probes OBSERVED/INTERFACE_FAIL/UNCERTAIN/NOT_RUN; no global efficacy PASS. General efficacy and self-generated structural adaptation remain UNCERTAIN regardless of this run.",
+  "stops": "Each phase owns its request allowance. Completed-response token exhaustion is local; API error or incomplete response stops all remaining phases without retry. Observed token limits can overshoot on the final response and are not billing caps. No outcome-dependent expansion.",
+  "provenance": "Preserve all assigned slots, raw requests/responses and IDs, elapsed times, UTC request records, manifest/source hashes and semantic replay. Internal consistency is not independent provider attestation. Original frozen sources/results are not rewritten."
+}
