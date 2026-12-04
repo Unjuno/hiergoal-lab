@@ -1,0 +1,91 @@
+{
+  "id": "hiergoal-progression-factorial-v0.1-20261205",
+  "status": "prospective_exploratory_followup_after_v0.3",
+  "date_jst": "2026-12-05",
+  "previous_evidence": {
+    "source_commit": "c687a2a0b618af875d38f59f628d59bbb4fda37a",
+    "run_id": 47429696658,
+    "physical_requests": 119,
+    "publication_commit": "57910bab02180f82ac20d7083c3f10652ac87b92",
+    "outcome_informed_followup": true,
+    "old_results_and_sources_immutable": true
+  },
+  "api": {
+    "endpoint": "https://api.openai.com/v1/responses",
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "physical_requests_max": 141,
+    "max_output_tokens": 1200,
+    "max_request_bytes": 32000,
+    "request_timeout_seconds": 90,
+    "concurrency": 1,
+    "http_retries": 0,
+    "fallback_models": []
+  },
+  "trajectory": {
+    "logical_calls_max": 10,
+    "observed_token_stop": 30000,
+    "physical_ticks_max": 30,
+    "actions_per_response_max": 12,
+    "notes_characters_max": 500,
+    "root_status_at_calls": [4, 6, 8, 10]
+  },
+  "C": {
+    "case_count": 3,
+    "assigned_trajectories": 15,
+    "cases": [
+      {"domain": "allocation", "seed": 2026120521, "condition": "stable"},
+      {"domain": "allocation", "seed": 2026120522, "condition": "change"},
+      {"domain": "artifact", "seed": 2026120523, "condition": "change", "schema": "modern", "money": "decimal_comma", "dates": "mdy", "policy": "latest_active"}
+    ],
+    "arms": ["F", "full_off", "full_on", "scoped_off", "scoped_on"],
+    "arm_orders": [
+      ["F", "full_off", "full_on", "scoped_off", "scoped_on"],
+      ["full_on", "scoped_off", "scoped_on", "F", "full_off"],
+      ["scoped_on", "F", "full_off", "full_on", "scoped_off"]
+    ],
+    "order_design": "Fixed rotations 0, 2, 4 of five arms; partial rotation, not complete counterbalancing or randomized order.",
+    "shared_plan": "One physical request per case, charged once to each of the four planned arms. F receives only the root contract, no externally generated plan.",
+    "plan_contract_correction": "Explicitly require 2..8 nonempty stages, globally unique predicate strings, at most one route per job, and full immutable-root coverage. Clarify artifact field ready/route predicates require current inspection facts, unlike independent root acceptance. No repair or regeneration of an invalid model plan.",
+    "goal_revision": false,
+    "rendering": "All physical action names remain visible. The suggested_actions field is either all physical actions or the current H stage scope. The common instructions say suggestions are advice and any listed physical action may be submitted.",
+    "gate": "ON executes through frozen H physics; OFF through frozen P physics. Gate assignment is absent from model input. At identical public states, plans, and costs, input is byte-identical across gate settings within a rendering condition. Actual rejection feedback is retained.",
+    "controller_notice": "All action arms receive the same truthful general warning that a controller may reject operations outside the current stage scope. Do not claim there is certainly no gate.",
+    "primary_contrasts": [["full_on", "full_off"], ["scoped_on", "scoped_off"], ["scoped_off", "full_off"], ["scoped_on", "full_on"]],
+    "free_baseline_contrasts": [["full_off", "F"], ["full_on", "F"], ["scoped_off", "F"], ["scoped_on", "F"]],
+    "analysis": "Report all 15 outcomes, each paired case contrast, observed scope rejections, physical rejections, logical requests, input/output usage, and ticks. No confirmatory superiority cutoff or p-value. Three shared task blocks are not 15 independent tasks.",
+    "gate_diagnostic": "For any observed scope rejection, replay the same actual state and proposal with only the gate removed; classify direct physical legality and root effects. This offline fixed-proposal diagnostic is not a new model trajectory or a closed-loop causal effect estimate.",
+    "claim_limit": "Exploratory separation conditional on this action-display definition, fixed goal plans, shared physical validators, three tasks, and independent model draws. The generic controller notice may change behavior. This does not estimate adaptation, natural event frequency, or general superiority."
+  },
+  "stop_rules": {
+    "trajectory": ["root_success", "logical_call_limit", "observed_token_limit", "physical_tick_limit"],
+    "whole_run": ["api_error", "incomplete_api_response", "request_byte_limit", "duplicate_response_id", "request_safety_limit"],
+    "no_outcome_based_extension": true,
+    "independent_trajectory_allowances": true,
+    "no_global_token_starvation": true,
+    "observed_tokens_not_strict_billing_cap": true,
+    "current_turn_total_requests_max": 260,
+    "end_current_experiment_series_after_this_run": true
+  },
+  "price_reference": {
+    "checked_date_jst": "2026-12-05",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "standard_input_usd_per_million": 0.10,
+    "standard_output_usd_per_million": 0.50,
+    "uncached_usage_estimate_only": true,
+    "account_balance_observed": false,
+    "billing_receipt_observed": false
+  },
+  "authorization": {
+    "scope": "User expressly authorized separation experiments and API use in the current session; fresh exact-manifest one-time authorization commit required.",
+    "authorization_file": "experiments/goal-progression/authorizations/factorial-v0.1-20261205.json"
+  },
+  "evidence": {
+    "all_assignments_and_failed_plans": true,
+    "raw_requests_responses_usage": true,
+    "original_results_immutable": true,
+    "semantic_journal_replay": true,
+    "provider_signed_attestation": false,
+    "independent_research_integrity_proof": false
+  }
+}
