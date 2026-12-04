@@ -97,6 +97,7 @@ class WorldTests(unittest.TestCase):
         self.assertTrue(all(not c["pure_survey_all_possible"] and c["flat_witness_ticks"]<=26
                             for c in result["cases"]))
         self.assertTrue(all(c["mechanism_witness_ticks"]<=26 for c in result["cases"] if c["phase"]=="mechanism"))
+        self.assertLessEqual(next(c["main_impacted_witness_ticks"] for c in result["cases"] if "main_impacted_witness_ticks" in c),26)
 
 
 class RunnerTests(unittest.TestCase):

@@ -367,7 +367,9 @@ def revise(case, state, plan, arm, reply, used_evidence):
             if g not in remaining and any(
                 j in evidence[i]["jobs"] and (
                     (evidence[i]["kind"] == "notice" and evidence[i]["detail"] == {"provider": p, "available": False}) or
-                    (evidence[i]["kind"] in ("survey", "initial_offer") and not evidence[i]["detail"][p]["available"])
+                    (evidence[i]["kind"] in ("survey", "initial_offer")
+                     and state["known"].get(j) == evidence[i]["detail"]
+                     and not evidence[i]["detail"][p]["available"])
                 ) for i in ids):
                 corrected.append(g)
     except ValueError as exc:

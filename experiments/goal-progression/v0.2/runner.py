@@ -453,8 +453,21 @@ def prepare(out):
         row = {"case":case["id"],"phase":case["phase"],"feasible_before":len(before),
                "feasible_after":len(after),"conditional_availability_jobs":dynamic,
                "pure_survey_all_possible":False,"flat_witness_ticks":ticks}
+        if case["phase"]=="main" and case["notice"]:
+            # Verify feasibility after the event actually destroys completed
+            # assignments, not only along the path that avoids the withdrawal.
+            affected = world.initial(case)
+            for action in ("assign:J1:A","survey:J3","assign:J3:C"):
+                event = world.step(case,affected,None,"F",action)
+                assert event["status"]=="executed"
+            assert event["notice"] and event["notice"]["invalidated_assignments"]==["J1","J3"]
+            row["main_impacted_witness_ticks"] = witness_finish(case,affected,None,"F",a)
         if case["phase"]=="mechanism":
             s,plan = world.mechanism_checkpoint(case)
+            matched = world.initial(case)
+            for action in ("assign:J1:A","survey:J3","assign:J3:C"):
+                assert world.step(case,matched,plan,"D",action)["status"]=="executed"
+            assert matched==s
             assert s["tick"]==3 and not world.grade(case,s)
             expected = bool(case["notice"])
             assert ("route:J1:A" in world.obsolete_routes(s,plan))==expected
