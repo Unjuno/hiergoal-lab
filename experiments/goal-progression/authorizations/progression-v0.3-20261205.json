@@ -1,0 +1,10 @@
+{
+  "source_commit": "c687a2a0b618af875d38f59f628d59bbb4fda37a",
+  "expected_manifest": "5839acd007f1e12e99f60a2169997d583ac5a7eceb09bb4d0f9cc71d7934633b",
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "max_requests": 264,
+  "user_authorized": true,
+  "authorization_context": "Current user explicitly instructed: OK、じゃあ切り分けを行って、 APIを使うのも許可している。OK。で、この研究目的を達成せよ. This fresh one-time record binds that session permission to the reviewed v0.3 apparatus, after local and CI 41-test acceptance and exact manifest match. B optional/concrete self-generated commitments across two domains and A matched F/P/H/D, at most 264 direct requests, no retry/fallback. Standard prices checked; account balance and actual billing not observable. This record documents session authorization, not a user cryptographic signature.",
+  "date_jst": "2026-12-05"
+}
