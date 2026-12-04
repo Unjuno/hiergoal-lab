@@ -6,6 +6,10 @@
 Lunaの実APIを5回使用し、Eの2課題はともに成功、不正buildは0件。
 凍結規則による判定は **CEILING**。評価には進まず、中間制御の追加効果は未測定。
 
+[課題受入検査の修正](challenge-repair-v0.1/README_ja.md)では、旧6課題の更新回避経路を検出し、
+構築済みチェックポイントで実効的な更新を回避できない修正候補をオフライン検査する。
+追加のモデル実行はなく、有効性や実モデルでの識別力を確認したものではない。
+
 [v0.4の実験設計・実行手順](v0.4/README_ja.md) と
 [専用workflow](https://github.com/Unjuno/hiergoal-lab/actions/workflows/trajectory-v04.yml)。
 自然な依存関係違反が提案された同じ状態から、最終ゲートのみのEと中間ゲート付きCを比較する。
