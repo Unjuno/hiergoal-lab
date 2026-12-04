@@ -1,0 +1,56 @@
+{
+  "api_requests_started": 5,
+  "assigned_tasks": 2,
+  "backend_invocations": 5,
+  "complete": true,
+  "general_efficacy": "UNCERTAIN",
+  "input_tokens_observed": 5266,
+  "manifest_sha256": "d48320e23928beb78160fb30b1186a8ef1dc18fcdab12c0e666e00cecd5225ab",
+  "natural_error_tasks": 0,
+  "observed_models": [
+    "gpt-6-luna"
+  ],
+  "origin": "LIVE_OPENAI",
+  "output_tokens_observed": 1549,
+  "phase": "screen",
+  "protocol": "trajectory-v0.4.0",
+  "request_elapsed_seconds_observed": 14.706740026000034,
+  "rows": [
+    {
+      "arm": "E",
+      "blocks": 0,
+      "damage_events": 0,
+      "dependency_violations_proposed": 0,
+      "format_errors": 0,
+      "invalid_builds_executed": 0,
+      "logical_calls": 2,
+      "logical_tokens": 2783,
+      "operation_ticks": 13,
+      "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+      "status": "PASS",
+      "stop": "success",
+      "task_id": "screen-01",
+      "usage_known": true
+    },
+    {
+      "arm": "E",
+      "blocks": 0,
+      "damage_events": 0,
+      "dependency_violations_proposed": 0,
+      "format_errors": 0,
+      "invalid_builds_executed": 0,
+      "logical_calls": 3,
+      "logical_tokens": 4032,
+      "operation_ticks": 14,
+      "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+      "status": "PASS",
+      "stop": "success",
+      "task_id": "screen-02",
+      "usage_known": true
+    }
+  ],
+  "screen_decision": "CEILING",
+  "screen_eligible": false,
+  "stop": "COMPLETE",
+  "usage_unknown_requests": 0
+}

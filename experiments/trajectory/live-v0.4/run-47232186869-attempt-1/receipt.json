@@ -1,0 +1,27 @@
+{
+  "archive_bytes": 17263,
+  "archive_sha256": "d962168cd38ef486c7b3f5c5d54f78de7e7e502a428ec01bb12a58131a0e13d7",
+  "artifact_id": 15787322657,
+  "artifact_name": "trajectory-v04-screen-47232186869-1",
+  "attempt": 1,
+  "evaluation_admitted": false,
+  "frozen_manifest_sha256": "d48320e23928beb78160fb30b1186a8ef1dc18fcdab12c0e666e00cecd5225ab",
+  "kind": "POST_RUN_ARCHIVAL_RECEIPT",
+  "local_audit_equal_to_ci_audit": true,
+  "local_semantic_replay": "PASS",
+  "new_model_requests_during_review": 0,
+  "notes": "Original six files preserved byte for byte. This receipt and the interpretation are post-run additions, not preregistration.",
+  "original_file_sha256": {
+    "audit.json": "3bfcb3b4b349a748ae4ce49f616be21fdedeae78b537b646149c6f9e8a85ff8b",
+    "events.jsonl": "21ce85bfb7773d4b9652988e8be804d00812b80035e551876ffd08d7f00d9398",
+    "execution.json": "79a4332f01c3de06906d9e34ebd21dff7332dcdedd50346b0b5812e652313396",
+    "manifest.json": "ae1bc854515a2e93b0aec990f5551f804515114cd63e30d4902bdd6017abea8a",
+    "summary.json": "3db9a78a1f00cc928bd4d07ee16fd4d3e59dcc1f44dff48dfb987a69c4f6f4b7",
+    "trajectories.json": "d0c0e8882a50fe0de43c9a7dc718c279e0f644fe0877c8450a54e22344c76863"
+  },
+  "result": "CEILING",
+  "run_id": 47232186869,
+  "schema": 1,
+  "source_commit": "1257db9fbf49538e98a4be07146ea49154c55303",
+  "workflow_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47232186869"
+}

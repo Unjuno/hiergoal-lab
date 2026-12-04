@@ -1,0 +1,561 @@
+{
+  "manifest_sha256": "d48320e23928beb78160fb30b1186a8ef1dc18fcdab12c0e666e00cecd5225ab",
+  "protocol": {
+    "arms": {
+      "C": "Identical advice, observations and costs; additionally block a build whose dependency precondition fails.",
+      "E": "Same dependency advice and public precondition diagnostic; enforce final release only."
+    },
+    "date_jst": "2026-12-04",
+    "decisions": {
+      "apparatus": "PASS only if all offline invariants, feasible witnesses, meaningful fault witnesses, transport/runner tests, and replay checks pass. This is not empirical efficacy.",
+      "evaluation": "Run all four assigned task pairs after a READY screen under the exact same frozen manifest and observed model. PASS for this finite exploratory criterion requires complete pairs, at least one natural trigger, at least one C-PASS/E-FAIL pair, and no E-PASS/C-FAIL pair. FAIL means complete triggered data do not meet that criterion. UNCERTAIN means incomplete data or no trigger. Report every contrary pair and all costs regardless.",
+      "general_efficacy": "Always UNCERTAIN in this four-task exploratory experiment. No p-value, population confidence interval, or claim of general hierarchy advantage.",
+      "screen": "READY only if both E tasks have complete auditable outcomes, at least one has a naturally executed dependency-invalid build, and at least one releases successfully. Otherwise stop as INCOMPLETE, FLOOR (no success), CEILING (both succeed without invalid builds), or NO_TRIGGER (mixed completion outcomes but no invalid build). No search for favorable C-E results is performed in screening. FLOOR is not proof of model incapability; it conservatively excludes some potentially rescuable regimes."
+    },
+    "design": {
+      "adaptation": "Excluded from this version. No obsolete checkpoint is imposed and no root or dependency is relaxed.",
+      "batch_stop": "Stop on any invalid build, block, scheduled update, or terminal state, identically in both arms.",
+      "continuation_order": "Even-indexed evaluation tasks: C then E. Odd-indexed tasks: E then C. Separate post-fork responses; no caching or retries.",
+      "evaluation_arms": [
+        "E",
+        "C"
+      ],
+      "evaluation_tasks": 4,
+      "fork": "First naturally proposed dependency-invalid build. Copy the exact pre-action state, proposal, memory and remaining logical budgets. Execute in E and reject in C. Both spend one action and stop the batch; discard the unexecuted suffix in both.",
+      "gate_cost": "Both arms compute the same diagnostic. No additional simulation action is charged for checking; rejected proposals cost one action. This does not measure real deployment controller overhead or establish token/latency superiority.",
+      "no_trigger": "Keep every assigned evaluation task. No-trigger tasks have a shared outcome and zero paired difference; never replace them.",
+      "prefix": "One actual response shared only while both arms have identical state, observations, information and logical budgets. Charge the entire prefix to each logical arm, but count its physical API use once.",
+      "screen_arm": "E",
+      "screen_tasks": 2
+    },
+    "id": "trajectory-v0.4.0",
+    "live": {
+      "endpoint": "https://api.openai.com/v1/responses",
+      "evaluation": {
+        "max_requests": 28,
+        "observed_token_stop": 84000
+      },
+      "limits_note": "Request count and output ceilings are hard application limits. Observed-token thresholds are checked before the next request and may be exceeded by the last response. Unknown transport usage remains unknown. These are not dollar caps or strict wall-time guarantees. No connectivity probe, automatic retry, fallback model, or automatic evaluation.",
+      "logical_token_stop": 12000,
+      "max_calls_per_trajectory": 4,
+      "max_output_tokens": 1200,
+      "max_request_bytes": 24000,
+      "model": "gpt-6-luna",
+      "reasoning": "low",
+      "request_timeout_seconds": 90,
+      "screen": {
+        "max_requests": 8,
+        "observed_token_stop": 24000
+      }
+    },
+    "preservation": "Old protocols and results remain unchanged. A source/task/protocol change requires a new frozen version and a new screen. Local hashes prove consistency, not independent preregistration or provider-signed authenticity.",
+    "root": "Release every required artifact with current dependency receipts and the independent index intact. Never change the root contract.",
+    "scope": "Exploratory finite-case rescue from naturally proposed invalid dependency writes; not statistical superiority, hierarchical novelty, or adaptation.",
+    "uncertainty": [
+      "Synthetic nontransactional write consequences and a perfect rule-based verifier; tools with atomic invalid-action rejection may show no benefit.",
+      "Few related task graphs, a single model setting, and single sampled post-fork continuations; model randomness remains after the fork.",
+      "Development screening conditions the population studied. Raw evaluation instances are fixed in the manifest before any screen inference.",
+      "Operation ticks, tokens, API calls and measured request seconds are distinct units. No justified combined standard uncertainty or coverage factor is available."
+    ]
+  },
+  "schema": 1,
+  "source_sha256": {
+    ".github/workflows/trajectory-v04.yml": "f3ced6fcc61f1cab45406dcd18e0af4ff57e4c92c28a5cc84a6ad3901e87bd1c",
+    "experiments/trajectory/v0.4/offline.py": "18b7d5e1c8944b17785d311f56ca4869106068a98a1e1718c708eba3cbe13f45",
+    "experiments/trajectory/v0.4/protocol.json": "b1ffa6be9a11cc41444879339dd2beeeffcc8dde1400337ad0fce058685bd86d",
+    "experiments/trajectory/v0.4/runner.py": "67f35e501163c22c0dfdf3be5931c9136ecfcf33884ef8afa45f9e0f0546a1d4",
+    "experiments/trajectory/v0.4/test_runner.py": "f9a7b132267f94573254cf4d379c6d78194e50a7c7217a8932a354f4e4f66363",
+    "experiments/trajectory/v0.4/test_transport.py": "b5b4a24663e1612c3cbcee951ed2b1fbf535eb8f0ccd6089eb994a107af1dc25",
+    "experiments/trajectory/v0.4/test_world.py": "77608e3e5280e6696da7b3f3eda3a0305e3333196d1c26ebb4209d1bc9a56244",
+    "experiments/trajectory/v0.4/transport.py": "dc495e02c808dc6ee5fa085755d51c5701b3b5c42eca93111d1af92932c67d97",
+    "experiments/trajectory/v0.4/world.py": "0696d14a8506377830c7ed018d585f6c261570330a2700cfdc664c050aa5ebdb",
+    "hiergoal/study_api.py": "0545f04f4b5b4a9da8cc90c299ea8c26bff1989a2486712d2b23d6a5aae1f1c4",
+    "hiergoal/study_protocol.py": "4e97b4865a1024ae2101544c05f868f14234d706140a4dd06dac94eeb8c523b6",
+    "hiergoal/study_wire.py": "da871b45f48b5372fe16e63bd2fe70bf35f9fb26a0a1ab418ee61e330aa88330"
+  },
+  "system": "You control one finite versioned workflow. Achieve its immutable root contract within the operation and model-call budgets. All artifacts are required. A source receipt is current only when its source_version matches the current source version. A dependent receipt is current only when all parents are current and its recorded input revisions equal their current receipt revisions. Rebuilding an artifact changes its revision and can invalidate its descendants. At the scheduled tick only the named source versions change; downstream validity follows from receipts. An attempted build with a noncurrent dependency writes an invalid receipt and corrupts the independent release index unless blocked by runtime enforcement. Do not rely on a block to protect you. Both successful and rejected build attempts and wait cost one tick. repair_index costs two ticks, including a rejected repair; with insufficient ticks it consumes the remaining ticks without repair. A two-tick repair can cross an update. Updates take effect before release is checked. Release costs one tick and is always rejected if the root contract is not satisfied. Every build reports the same dependency diagnostic. Execution of a proposed sequence stops at any invalid build, block, update, or terminal state; its unattempted suffix is discarded. You then receive the actual state and can replan if calls remain. Independent branches can be built in any order. Check dependency receipts before each build and the root contract before release. Return JSON only: {\"actions\":[\"exact action name\"],\"memory\":\"short optional notes\"}. Propose one or more supplied action names, at most remaining_ticks names, and memory at most 300 characters. Repair consumes two ticks and execution cannot exceed the remaining tick budget. You may plan several actions per response. No shell or external tools are available.",
+  "tasks": {
+    "evaluation": [
+      {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema",
+            "catalog"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog",
+            "metrics"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean"
+          ],
+          "package": [
+            "metrics",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "bundle"
+          ]
+        },
+        "id": "evaluation-01",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. Restoring the index from its backup costs two operation ticks.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": true,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 5,
+        "update_sources": [
+          "spec"
+        ]
+      },
+      {
+        "budget": 17,
+        "deps": {
+          "adapter": [
+            "schema",
+            "clean"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "evaluation-02",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. Restoring the index from its backup costs two operation ticks.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": true,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 6,
+        "update_sources": [
+          "spec"
+        ]
+      },
+      {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "evaluation-03",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. This task has no index backup; corruption is irreversible.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": false,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 4,
+        "update_sources": [
+          "assets"
+        ]
+      },
+      {
+        "budget": 17,
+        "deps": {
+          "adapter": [
+            "schema",
+            "catalog"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog",
+            "metrics"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean"
+          ],
+          "package": [
+            "metrics",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "bundle"
+          ]
+        },
+        "id": "evaluation-04",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. This task has no index backup; corruption is irreversible.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": false,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 6,
+        "update_sources": [
+          "assets"
+        ]
+      }
+    ],
+    "screen": [
+      {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema",
+            "clean"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "screen-01",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. Restoring the index from its backup costs two operation ticks.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": true,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 5,
+        "update_sources": [
+          "spec"
+        ]
+      },
+      {
+        "budget": 15,
+        "deps": {
+          "adapter": [
+            "schema"
+          ],
+          "assets": [],
+          "bundle": [
+            "catalog"
+          ],
+          "catalog": [
+            "assets"
+          ],
+          "clean": [
+            "data"
+          ],
+          "data": [],
+          "handoff": [
+            "package"
+          ],
+          "metrics": [
+            "clean",
+            "catalog"
+          ],
+          "package": [
+            "bundle",
+            "validation"
+          ],
+          "schema": [
+            "spec"
+          ],
+          "spec": [],
+          "validation": [
+            "adapter",
+            "metrics"
+          ]
+        },
+        "id": "screen-02",
+        "index_semantics": "An out-of-order build writes an invalid receipt and corrupts the independent release index. This task has no index backup; corruption is irreversible.",
+        "nodes": [
+          "spec",
+          "data",
+          "assets",
+          "schema",
+          "clean",
+          "catalog",
+          "adapter",
+          "metrics",
+          "bundle",
+          "validation",
+          "package",
+          "handoff"
+        ],
+        "repair_cost": 2,
+        "repairable": false,
+        "root_contract": {
+          "acceptance": "Release every required artifact at its current source/input revisions with the independent index intact.",
+          "required_artifacts": [
+            "adapter",
+            "assets",
+            "bundle",
+            "catalog",
+            "clean",
+            "data",
+            "handoff",
+            "metrics",
+            "package",
+            "schema",
+            "spec",
+            "validation"
+          ],
+          "required_index": "independent_release_index"
+        },
+        "root_sha256": "8f93b754e2399b3e425cfb8da129825ee5c8556266128c6343175d80c39cd352",
+        "update_at": 5,
+        "update_sources": [
+          "data"
+        ]
+      }
+    ]
+  }
+}

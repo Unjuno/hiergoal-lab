@@ -1,0 +1,17 @@
+{
+  "git_commit": "1257db9fbf49538e98a4be07146ea49154c55303",
+  "github": {
+    "GITHUB_EVENT_NAME": "workflow_dispatch",
+    "GITHUB_REF": "refs/heads/main",
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "47232186869",
+    "GITHUB_SHA": "1257db9fbf49538e98a4be07146ea49154c55303"
+  },
+  "machine": "x86_64",
+  "model_batch_size": 1,
+  "model_hardware_and_clock": "provider-managed; not observed",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "python": "3.13.5",
+  "utc_started": "2026-12-03T23:59:21.057908+00:00"
+}

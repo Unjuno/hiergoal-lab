@@ -1,13 +1,17 @@
 # Trajectory Lab — 実行・証拠の索引
 
-## 現在の実行準備：v0.4（2026-12-04 JST）
+## 現在の結果：v0.4（2026-12-04 JST）
+
+[初回screenの実結果と元記録](live-v0.4/run-47232186869-attempt-1/README_ja.md)：
+Lunaの実APIを5回使用し、Eの2課題はともに成功、不正buildは0件。
+凍結規則による判定は **CEILING**。評価には進まず、中間制御の追加効果は未測定。
 
 [v0.4の実験設計・実行手順](v0.4/README_ja.md) と
 [専用workflow](https://github.com/Unjuno/hiergoal-lab/actions/workflows/trajectory-v04.yml)。
 自然な依存関係違反が提案された同じ状態から、最終ゲートのみのEと中間ゲート付きCを比較する。
 開発2課題・評価4組、Luna / low固定。通常pushはAPIなし。
 screen最大8要求、適格なら別の明示起動でevaluation最大28要求。
-装置検証と凍結準備は完了対象であり、新版の実モデル効果はまだ測定していない。
+装置検証・凍結準備・初回screenは完了。上記の結果と、実モデルの追加効果を区別する。
 
 以下のv0.3起動規約・凍結ファイルは旧版の記録として保持する。
 

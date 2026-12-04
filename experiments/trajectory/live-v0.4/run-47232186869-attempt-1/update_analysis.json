@@ -1,0 +1,53 @@
+{
+  "claim": "Neither scheduled update made an already-current receipt noncurrent in the observed traces. This is an observed trajectory property, not a statement that updates have no possible effect.",
+  "kind": "POST_HOC_TRACE_ANALYSIS",
+  "source": "events.jsonl",
+  "source_sha256": "21ce85bfb7773d4b9652988e8be804d00812b80035e551876ffd08d7f00d9398",
+  "updates": [
+    {
+      "action": "build:bundle",
+      "built_updated_sources_before": [],
+      "current_nodes_after": [
+        "assets",
+        "bundle",
+        "catalog",
+        "clean",
+        "data"
+      ],
+      "current_nodes_before": [
+        "assets",
+        "catalog",
+        "clean",
+        "data"
+      ],
+      "previously_current_lost": [],
+      "task_id": "screen-01",
+      "tick": 5,
+      "updated_sources": [
+        "spec"
+      ]
+    },
+    {
+      "action": "wait",
+      "built_updated_sources_before": [],
+      "current_nodes_after": [
+        "adapter",
+        "assets",
+        "schema",
+        "spec"
+      ],
+      "current_nodes_before": [
+        "adapter",
+        "assets",
+        "schema",
+        "spec"
+      ],
+      "previously_current_lost": [],
+      "task_id": "screen-02",
+      "tick": 5,
+      "updated_sources": [
+        "data"
+      ]
+    }
+  ]
+}

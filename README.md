@@ -41,9 +41,10 @@ and used four defect conditions of one CSV-ledger task. See the
 The latest runnable experiment is [Trajectory v0.4](experiments/trajectory/v0.4/README_ja.md)
 (2026-12-04 JST): two development tasks and four fixed paired evaluation tasks,
 with a shared prefix and a fork at the first naturally proposed invalid dependency
-write. Its apparatus, replay, and bounded Luna runner are prepared; this version
-has not yet called the model. Normal pushes run offline checks only. Screening
-and evaluation are separate manual phases with limits of 8 and 28 API requests.
+write. Its [first actual Luna screen](experiments/trajectory/live-v0.4/run-47232186869-attempt-1/README_ja.md)
+used 5 API requests: both E tasks passed without invalid builds. The frozen rule
+returned **CEILING**, so evaluation is not admitted and the additional effect of
+intermediate enforcement remains unmeasured. Normal pushes run offline checks only.
 The finite-case criterion is distinct from general efficacy, which remains unresolved.
 
 The next focused study is the [Controlled Recovery Pilot](docs/controlled_recovery_protocol_ja.md):
