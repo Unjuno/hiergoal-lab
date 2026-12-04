@@ -12,6 +12,17 @@ resource scheduling. It runs directly through the model API; Hermes is optional.
 Fixed and adaptive methods share an initial plan. Independent grading and trace
 replay determine outcomes.
 
+## Goal progression v0.2 — 2026-12-05 JST
+
+The [revised apparatus](experiments/goal-progression/v0.2/README_ja.md) uses
+conditional information revealed by achieved parent allocations, and separates
+model-generated stage comparisons from a controlled recognition-and-recovery
+checkpoint with an initially legitimate route. No additional paid inference has
+been launched. The [v0.1 live result](experiments/goal-progression/live-v0.1/run-47380920416-attempt-1/README_ja.md)
+remains negative for comparative superiority: all four plans were two stages,
+no structural revision occurred, and the sole H failure was an interface failure.
+The v0.2 apparatus is a new exploratory study, not evidence of superiority.
+
 ## Research direction correction — 2026-12-04 JST
 
 The current research target is **model-chosen intermediate state achievement and

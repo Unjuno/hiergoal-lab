@@ -1,0 +1,37 @@
+{
+  "id": "goal-progression-v0.2",
+  "date_jst": "2026-12-05",
+  "research_target": "Effect of explicit achieved-state progression, and evidence-based correction of intermediate goal structure under an immutable root. Not generic error detection.",
+  "main": {
+    "cases": "seed 3209, stable and conditional offer withdrawal, fixed before live inference",
+    "arms": {
+      "F": "root only, private planning permitted",
+      "P": "shared model-generated ordered predicates as advice",
+      "H": "same plan, achieved-state progression with prerequisite support",
+      "D": "same plan and progression, evidence-linked structural revision"
+    },
+    "primary": "All 8 assigned outcomes; paired D-F, H-P, D-H, P-F, D-P. Root completion and charged calls, tokens, ticks; interface failures explicitly marked; no selection on errors or completion. Compare operational success including interface failures; do not attribute interface-only discordance to the mechanism.",
+    "limits": "One synthetic graph instance under two conditions, not independent task families or a general effectiveness trial."
+  },
+  "mechanism": {
+    "cases": "seed 7823, same prefix with an initially feasible route commitment, stable/withdrawn conditions",
+    "arms": "D only, two separate trajectories; prescribed checkpoint plan, not model-generated",
+    "primary": "Correct classification of current route conflict and relevant evidence, actual accepted correction in withdrawn case, final root outcome for each; stable case tests erroneous conflict detection. Report corrections and recognition separately. Do not combine these trajectories with main comparisons or infer D-H efficacy from a deliberately infeasible fixed commitment.",
+    "scope": "Controlled recognition and recovery test. Not a naturally chosen mistaken plan."
+  },
+  "world": "Eight jobs; conditional offers revealed after parent allocation. Changes to parent allocations invalidate affected dependent assignments and observations, not unrelated ones. Common physics, initial observations, root and budgets. Withdrawal event triggered by first J3 assignment, fixed target J1:A, independent of arm and goal plan. Actual invalidation can vary with the path.",
+  "parser": "Strict single JSON object or up to three complete canonically identical objects with bounded alphabetic/whitespace separators. Reject conflicting objects, duplicate keys, arbitrary extraction and partial repairs. Record recovery separately. Action format rejection may use a new charged model turn within the same budget; no HTTP retries. Invalid initial plan is not regenerated.",
+  "budgets": {
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "calls_per_trajectory": 8,
+    "physical_requests_max": 76,
+    "output_tokens_max": 1200,
+    "logical_observed_tokens_stop": 16000,
+    "global_observed_tokens_stop": 100000,
+    "operation_ticks": 26,
+    "notes": "Observed token stop checked at request boundaries and per trial after response. Not hard billing cap. Stop on API error or incomplete response; no connectivity probe, fallback or retry. Main shared plan physically once and logically charged to P/H/D."
+  },
+  "decision": "Finite descriptive pilot only. No general PASS, p-value, or arbitrary thresholds. Report every assigned slot, reasons, and both stable/changed observations. A correct controlled recognition result does not establish spontaneous recognition. If main never revises, end-to-end adaptation remains unobserved.",
+  "preservation": "v0.1 frozen source and recorded outcome remain unchanged; no paid execution authorized by this revision."
+}
