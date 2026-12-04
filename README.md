@@ -51,6 +51,7 @@ All ten assigned outcomes are retained. This result is not a general efficacy PA
 
 | Area | Role |
 | --- | --- |
+| [Next experimental plan (Japanese draft)](docs/experiment_plan_next_ja.md) | Proposed staged research design; not a frozen protocol or authorization to run |
 | [Current research synthesis](docs/research_status_ja.md) | Claims, evidence boundaries, and prioritized unresolved questions |
 | [Goal progression](experiments/goal-progression/README.md) | Current apparatus, v0.1/v0.2 comparisons, isolation follow-up and raw evidence |
 | [Trajectory research](experiments/trajectory/README.md) | Finite-resource theory, synthetic control models and earlier live pilots |

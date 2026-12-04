@@ -9,6 +9,7 @@
 
 | 文書 | 用途 |
 |---|---|
+| [次期研究・実験計画（検討案）](experiment_plan_next_ja.md) | 未使用課題の比較、自己生成構造の適応、因果機構分離。未承認・未実施 |
 | [研究の現在地・未解決点 — 2026-12-05](research_status_ja.md) | 現行研究の成果・未解決点・全証拠の位置づけ |
 | [Goal progression結果](../experiments/goal-progression/README.md) | v0.1/v0.2実測結果と保存記録 |
 | [Controlled Recovery構築・起動状況 — 2026-11-27](recovery_pilot_status_20261127_ja.md) | 新基盤の検証、実APIの期限切れキーによる停止、証拠と再開手順 |
