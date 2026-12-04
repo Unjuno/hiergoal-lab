@@ -1,0 +1,40 @@
+{
+  "schema": "hiergoal.natural-error-frozen-manifest.v0.1",
+  "date_jst": "2026-12-04",
+  "analysis_type": "retrospective",
+  "new_model_requests": 0,
+  "files": {
+    "README_ja.md": "d7572ef1cabb0f09387e8220942895a96d1c091fd5224244e398ce01b7773807",
+    "build_corpus.py": "5ad6568d6a9e0fb2d5871dbd73920521e6f34e84049d4bf814c9e968e2c9a35c",
+    "evidence/inventory.json.gz": "1f297512fd846e8a7674637a15fd68d208c6a254508bcdf5d775255240501cd7",
+    "evidence/normal-proposals.json.gz": "fe20210c393a975b1849ab98dc472bab1e17307acefaad4bea2f14cd3d2930ce",
+    "evidence/replay.json.gz": "da98437918d1adf221c9c536c0f0136a95abee563fa88e29023ee6fa8a9332b4",
+    "mine.py": "bf67174156aceb04f4a2a512da8c30923c425951c54f62a9ce5a797166a896bd",
+    "protocol.json": "5920cc83eb87598b8ff8b5ecd39cebd52e989d36dcafbf17d2ea61f06d905114",
+    "public_checks.py": "fb9825801bba4d2501d2d12f7147e316d1e8ee2e9dd7fa7eac745997f8e94684",
+    "replay.py": "b7269c0763627b564ad7a66a92560ba628a605a97577583716f3e4a2d388dce5",
+    "results/examples.json": "248e2db55734260c20e99c9f49ccd6cb3c68e06756f35deae9b0003fd5eace6b",
+    "results/summary.json": "d46460fa23dcf277392e7ed3723b86784535e5f1bf38c9b9bdc1827b92450740",
+    "test_public_checks.py": "988dc2022962a419be90e6ae754551fdafc3e991a0897112a96054f34b1b2567",
+    "test_replay.py": "3b8667f26ebc01edb6a6603a6973ce7f729d13b54c118b174fb38057b42e9dfd",
+    "verify.py": "7bdb33ce3f7657766792be2c220ad51ea36b8f51af2b36704fcbbde054a0c085"
+  },
+  "repository_files": {
+    "hiergoal/study_protocol.py": "4e97b4865a1024ae2101544c05f868f14234d706140a4dd06dac94eeb8c523b6",
+    "hiergoal/study_tasks.py": "298022f469ac5e05d30a8f58a81406eaeaf93ae5590c36666e9fd55b0adb8e8b",
+    "hiergoal/study_api.py": "0545f04f4b5b4a9da8cc90c299ea8c26bff1989a2486712d2b23d6a5aae1f1c4",
+    "hiergoal/study_wire.py": "da871b45f48b5372fe16e63bd2fe70bf35f9fb26a0a1ab418ee61e330aa88330",
+    "hiergoal/study.py": "1626d8175427fa129f3d857c703977cb40ee4103237c56e6885501515a0cfa37",
+    "hiergoal/study_analysis.py": "7a8bda6a802b7010851b6f8db0a4269f5896d7c54e69650594121bfff3558eb9",
+    "hiergoal/study_suite.py": "7303af96b22d70f0326490b8c9d968cdd60cee87a3bfb39ce549e0bfee33852c",
+    "hiergoal/study_planning.py": "ff0ecf6e25a253561b814a23e27ece24b9d2490c2e72d2a96625b8c797bb8237",
+    "hiergoal/study_scale.py": "a5ba2ef203dc1dd42bc7d04d5c9d694a5e4fa8c4813b03acc1dac8fcd7f62714",
+    "hiergoal/study_mechanisms.py": "c49fb65c2334f2041fd2afe31f934aad35fc00748a470c630bf91701c96b0558",
+    "docs/method_study_ja.md": "75b84df97888f37d038fc7ecbc27afbab153f928b1c274028e840d2162a15206",
+    "docs/method_requirements_audit_ja.md": "9930c42336c87d7d600097baa8c2bc1341b398a90bc794c1a847b3a445c9a7ee",
+    "docs/method_reaudit_v2_4_ja.md": "2c469c077b3b7a64d542ffd965a8c5bdd5b9f65c5b05f0ef214942662de58c95",
+    "docs/method_resume_v2_5_ja.md": "dc76462157edc236b9998b8f3026c3cde7107d99e9f870a62cb75bb0eedc1ff0",
+    ".github/workflows/method-study.yml": "e7a11039f4ddbe0d3f20c184b6862eacf3a9f44fb6a246c96591c4edc8189bd6"
+  },
+  "scope": "Frozen public projection and analyzer; originals were separately fully audited before projection. No live LLM continuation is represented."
+}

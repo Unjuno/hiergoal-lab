@@ -1,0 +1,32 @@
+{
+  "schema": "hiergoal.natural-proposal-replay-protocol.v0.1",
+  "analysis_type": "retrospective",
+  "registered_before_source_inspection": false,
+  "scope": "Finite existing records; not a confirmatory experiment of hierarchy superiority",
+  "date_jst": "2026-12-04",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "original_runs": [
+    "45703053665",
+    "45732751285",
+    "45729335900"
+  ],
+  "complete_original_audits": 1188,
+  "primary_normal_trials": 594,
+  "primary_normal_proposals": 3170,
+  "all_primary_trials_retained": true,
+  "new_model_requests_allowed": 0,
+  "model_continuation_after_block": "NOT_OBSERVED",
+  "primary_classification": "Changed domain value fails its public check with direct domain prerequisites satisfied; unfinished unchanged fields, mere multiple calls, and certificate/dependency readiness are separate.",
+  "regression_classification": "Public PASS-to-FAIL after a recorded patch; not automatically harm or error.",
+  "check_scope": "Each proposal evaluated independently at its observed prestate; no sequential controller rollout.",
+  "fixed_suffix_scope": "Same remaining recorded patches on preserved prestate test feasibility of that fixed sequence only; not a new potential model trajectory or proof of unreachability.",
+  "live_ready_for_completion_superiority_claim": false,
+  "decision_thresholds": {
+    "integrity_PASS": "All frozen checksums and complete public replay equal stored outputs",
+    "existence_PASS": "At least one recorded normal flat public-domain violation",
+    "hierarchy_specific_efficacy": "UNCERTAIN without a matched public-validation control and observed controlled continuations",
+    "completion_improvement": "NOT_ESTABLISHED"
+  },
+  "stopping_rule": "Inspect the entire fixed corpus; end after verification. No repeated paid screening or model substitution."
+}

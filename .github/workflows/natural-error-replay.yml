@@ -1,0 +1,46 @@
+name: Natural error replay (offline only)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/natural-errors/v0.1/**'
+      - 'hiergoal/study*.py'
+      - '.github/workflows/natural-error-replay.yml'
+  pull_request:
+    paths:
+      - 'experiments/natural-errors/v0.1/**'
+      - 'hiergoal/study*.py'
+      - '.github/workflows/natural-error-replay.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Verify recorded proposals and scientific scope
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s experiments/natural-errors/v0.1 -p 'test_*.py' -v
+          python experiments/natural-errors/v0.1/verify.py --output "$RUNNER_TEMP/natural-error-replay"
+      - name: Preserve offline verification receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: natural-error-replay-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/natural-error-replay/
+          if-no-files-found: warn
+          retention-days: 90

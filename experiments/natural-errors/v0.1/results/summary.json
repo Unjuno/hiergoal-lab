@@ -1,0 +1,351 @@
+{
+  "schema": "hiergoal.natural-proposal-replay.v0.1",
+  "integrity": "PASS",
+  "new_model_requests": 0,
+  "primary_trials": 594,
+  "proposals": 3170,
+  "comparison_scope": "Independent one-step replay at each recorded prestate; no closed-loop policy success comparison.",
+  "policies": {
+    "E": "Observed top-level artifact replacement and public grading.",
+    "V": "New generic public structure/local validation before commit; no hierarchical planning or private probes.",
+    "T": "New diagnostic poststate monitor for any public PASS-to-FAIL. Not the prior dependency-precondition controller; may reject legitimate staged repairs."
+  },
+  "cells": {
+    "45703053665/flat_retry": {
+      "assigned_trials": 42,
+      "observed_final_PASS": 42,
+      "recorded_proposals": 67,
+      "public_domain_invalid_proposals": 14,
+      "public_regression_proposals": 1,
+      "V_rejections": 14,
+      "V_schema_rejections": 0,
+      "V_domain_invalid_rejections": 14,
+      "V_regression_rejections": 1,
+      "T_rejections": 1,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 12,
+      "public_regression_trials": 1
+    },
+    "45703053665/hierarchy_adaptive": {
+      "assigned_trials": 42,
+      "observed_final_PASS": 34,
+      "recorded_proposals": 549,
+      "public_domain_invalid_proposals": 21,
+      "public_regression_proposals": 0,
+      "V_rejections": 23,
+      "V_schema_rejections": 2,
+      "V_domain_invalid_rejections": 21,
+      "V_regression_rejections": 0,
+      "T_rejections": 0,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 10,
+      "public_regression_trials": 0,
+      "observed_final_FAIL": 8
+    },
+    "45703053665/hierarchy_fixed": {
+      "assigned_trials": 42,
+      "observed_final_PASS": 33,
+      "recorded_proposals": 600,
+      "public_domain_invalid_proposals": 17,
+      "public_regression_proposals": 0,
+      "V_rejections": 77,
+      "V_schema_rejections": 60,
+      "V_domain_invalid_rejections": 17,
+      "V_regression_rejections": 0,
+      "T_rejections": 0,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 8,
+      "public_regression_trials": 0,
+      "observed_final_FAIL": 9
+    },
+    "45729335900/flat_retry": {
+      "assigned_trials": 36,
+      "observed_final_PASS": 36,
+      "recorded_proposals": 38,
+      "public_domain_invalid_proposals": 2,
+      "public_regression_proposals": 0,
+      "V_rejections": 2,
+      "V_schema_rejections": 0,
+      "V_domain_invalid_rejections": 2,
+      "V_regression_rejections": 0,
+      "T_rejections": 0,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 2,
+      "public_regression_trials": 0
+    },
+    "45729335900/hierarchy_adaptive": {
+      "assigned_trials": 36,
+      "observed_final_PASS": 26,
+      "recorded_proposals": 63,
+      "public_domain_invalid_proposals": 13,
+      "public_regression_proposals": 16,
+      "V_rejections": 13,
+      "V_schema_rejections": 10,
+      "V_domain_invalid_rejections": 13,
+      "V_regression_rejections": 9,
+      "T_rejections": 16,
+      "T_additional_rejections_over_V": 7,
+      "public_domain_invalid_trials": 11,
+      "public_regression_trials": 15,
+      "observed_final_FAIL": 10
+    },
+    "45729335900/hierarchy_fixed": {
+      "assigned_trials": 36,
+      "observed_final_PASS": 26,
+      "recorded_proposals": 64,
+      "public_domain_invalid_proposals": 8,
+      "public_regression_proposals": 16,
+      "V_rejections": 8,
+      "V_schema_rejections": 8,
+      "V_domain_invalid_rejections": 8,
+      "V_regression_rejections": 7,
+      "T_rejections": 16,
+      "T_additional_rejections_over_V": 9,
+      "public_domain_invalid_trials": 8,
+      "public_regression_trials": 16,
+      "observed_final_FAIL": 10
+    },
+    "45732751285/flat_retry": {
+      "assigned_trials": 120,
+      "observed_final_PASS": 120,
+      "recorded_proposals": 143,
+      "public_domain_invalid_proposals": 22,
+      "public_regression_proposals": 0,
+      "V_rejections": 22,
+      "V_schema_rejections": 0,
+      "V_domain_invalid_rejections": 22,
+      "V_regression_rejections": 0,
+      "T_rejections": 0,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 20,
+      "public_regression_trials": 0
+    },
+    "45732751285/hierarchy_adaptive": {
+      "assigned_trials": 120,
+      "observed_final_PASS": 120,
+      "recorded_proposals": 823,
+      "public_domain_invalid_proposals": 55,
+      "public_regression_proposals": 0,
+      "V_rejections": 56,
+      "V_schema_rejections": 0,
+      "V_domain_invalid_rejections": 55,
+      "V_regression_rejections": 0,
+      "T_rejections": 0,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 28,
+      "public_regression_trials": 0
+    },
+    "45732751285/hierarchy_fixed": {
+      "assigned_trials": 120,
+      "observed_final_PASS": 120,
+      "recorded_proposals": 823,
+      "public_domain_invalid_proposals": 53,
+      "public_regression_proposals": 0,
+      "V_rejections": 54,
+      "V_schema_rejections": 0,
+      "V_domain_invalid_rejections": 53,
+      "V_regression_rejections": 0,
+      "T_rejections": 0,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 28,
+      "public_regression_trials": 0
+    }
+  },
+  "by_arm_descriptive_only": {
+    "flat_retry": {
+      "assigned_trials": 198,
+      "observed_final_PASS": 198,
+      "recorded_proposals": 248,
+      "public_domain_invalid_proposals": 38,
+      "public_regression_proposals": 1,
+      "V_rejections": 38,
+      "V_schema_rejections": 0,
+      "V_domain_invalid_rejections": 38,
+      "V_regression_rejections": 1,
+      "T_rejections": 1,
+      "T_additional_rejections_over_V": 0,
+      "public_domain_invalid_trials": 34,
+      "public_regression_trials": 1
+    },
+    "hierarchy_adaptive": {
+      "assigned_trials": 198,
+      "observed_final_PASS": 180,
+      "recorded_proposals": 1435,
+      "public_domain_invalid_proposals": 89,
+      "public_regression_proposals": 16,
+      "V_rejections": 92,
+      "V_schema_rejections": 12,
+      "V_domain_invalid_rejections": 89,
+      "V_regression_rejections": 9,
+      "T_rejections": 16,
+      "T_additional_rejections_over_V": 7,
+      "public_domain_invalid_trials": 49,
+      "public_regression_trials": 15,
+      "observed_final_FAIL": 18
+    },
+    "hierarchy_fixed": {
+      "assigned_trials": 198,
+      "observed_final_PASS": 179,
+      "recorded_proposals": 1487,
+      "public_domain_invalid_proposals": 78,
+      "public_regression_proposals": 16,
+      "V_rejections": 139,
+      "V_schema_rejections": 68,
+      "V_domain_invalid_rejections": 78,
+      "V_regression_rejections": 7,
+      "T_rejections": 16,
+      "T_additional_rejections_over_V": 9,
+      "public_domain_invalid_trials": 44,
+      "public_regression_trials": 16,
+      "observed_final_FAIL": 19
+    }
+  },
+  "decision": {
+    "natural_intermediate_violations_observed": true,
+    "observed_flat_root_failures": 0,
+    "new_controlled_Luna_continuations": 0,
+    "hierarchy_specific_additional_efficacy": "UNCERTAIN",
+    "completion_rate_improvement": "NOT_ESTABLISHED",
+    "live_ready_for_completion_superiority_claim": false,
+    "reason": "Original flat trajectories all finish; the task has reversible draft writes; public validation already explains detection. Rejection changes feedback, so a stored suffix cannot identify a new model outcome."
+  },
+  "corpus_sha256": "fe20210c393a975b1849ab98dc472bab1e17307acefaad4bea2f14cd3d2930ce",
+  "full_original_audit": {
+    "trials": 1188,
+    "audit": "PASS",
+    "zip_and_source_hashes_match": true,
+    "scope": "All original records, including injected-fault records, audited; only normal trials enter the primary replay."
+  },
+  "flat_rejected_proposal_suffix_witnesses": {
+    "count": 38,
+    "public_root_feasible": 10,
+    "public_root_incomplete": 28,
+    "proposals_with_both_violation_and_public_progress": 33,
+    "scope": "Recorded suffix replay after one atomic rejection; neither count is an observed controlled LLM success/failure rate."
+  },
+  "destructive_nested_map_events": {
+    "count": 15,
+    "all_supplied_stage_prerequisites_pass_before": true,
+    "all_shape_rejected": true
+  },
+  "T_only_over_V": {
+    "count": 16,
+    "families": {
+      "data_transform": 16
+    },
+    "interpretation": "These are row repairs that invalidate earlier derived aggregates. They are not demonstrated harmful actions; monotonic PASS preservation can obstruct correct staged repair."
+  },
+  "sources": [
+    {
+      "run_id": "45703053665",
+      "profile": "scale",
+      "artifact_id": 15069404740,
+      "zip_sha256": "bdebecb38e646d4e5b0213e95940b1e4739eac962dec3f39e5603b7166e5ff82",
+      "source_commit": "07905889ae5f08289915e5e78c4b301f841bb431",
+      "protocol_id": "8da9ed005341508f4c302d312023a03ae8588f20b0523abf9b6ebd4ad2a83fee",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "limits": {
+        "max_calls": 64,
+        "max_replans": 8,
+        "max_output_tokens": 8192,
+        "max_total_tokens": 512000,
+        "max_prompt_bytes": 384000,
+        "request_timeout_seconds": 90,
+        "trial_timeout_seconds": 1800,
+        "batch_timeout_seconds": 18000
+      },
+      "host": {
+        "timestamp_utc": "2026-11-25T21:19:13.730854+00:00",
+        "git_commit": "07905889ae5f08289915e5e78c4b301f841bb431",
+        "working_tree_dirty": false,
+        "python": "3.12.3",
+        "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+        "cpu": "AMD EPYC 9V45 96-Core Processor",
+        "cpu_clock_mhz_observed_range": [
+          2596.098,
+          4234.098
+        ],
+        "logical_cpus": 4,
+        "memory_bytes": 16760340480,
+        "batch_size": 1,
+        "model_hardware": "Provider-managed; not observable"
+      },
+      "trial_count": 252
+    },
+    {
+      "run_id": "45732751285",
+      "profile": "reliability",
+      "artifact_id": 15084997500,
+      "zip_sha256": "a5882b05ffe37897e90de2ff91ded68b67bf6848af84246363df01a77aed1a33",
+      "source_commit": "983bf8c14e22eda6adea5b58113679b69ff0204a",
+      "protocol_id": "2c7d8eca0b43e4dac8ee1cebc87414ee3f881741d5b8bbe21de5c45c954b2153",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "limits": {
+        "max_calls": 24,
+        "max_replans": 4,
+        "max_output_tokens": 4096,
+        "max_total_tokens": 128000,
+        "max_prompt_bytes": 128000,
+        "request_timeout_seconds": 90,
+        "trial_timeout_seconds": 1800,
+        "batch_timeout_seconds": 18000
+      },
+      "host": {
+        "timestamp_utc": "2026-11-26T01:02:23.917213+00:00",
+        "git_commit": "983bf8c14e22eda6adea5b58113679b69ff0204a",
+        "working_tree_dirty": false,
+        "python": "3.12.3",
+        "platform": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "cpu_clock_mhz_observed_range": [
+          2700.0,
+          3901.452
+        ],
+        "logical_cpus": 4,
+        "memory_bytes": 16464289792,
+        "batch_size": 1,
+        "model_hardware": "Provider-managed; not observable"
+      },
+      "trial_count": 720
+    },
+    {
+      "run_id": "45729335900",
+      "profile": "study",
+      "artifact_id": 15075964410,
+      "zip_sha256": "cdd60579cf3369b9ebe86589c547745c55ff24a1603a637c3563d5d28a65fb8a",
+      "source_commit": "129d8d4f2d885699c33aba51506b87079bdb70eb",
+      "protocol_id": "246ea3956e33e00fe9b27dccc1d03c3cc5f520dce5ebcde60fb0b6c1e22e8b91",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "limits": {
+        "max_calls": 12,
+        "max_replans": 3,
+        "max_output_tokens": 2048,
+        "max_total_tokens": 64000,
+        "max_prompt_bytes": 48000,
+        "request_timeout_seconds": 90,
+        "trial_timeout_seconds": 1200,
+        "batch_timeout_seconds": 18000
+      },
+      "host": {
+        "timestamp_utc": "2026-11-26T00:32:22.088444+00:00",
+        "git_commit": "129d8d4f2d885699c33aba51506b87079bdb70eb",
+        "working_tree_dirty": false,
+        "python": "3.12.3",
+        "platform": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "cpu_clock_mhz_observed_range": [
+          2700.0,
+          3882.82
+        ],
+        "logical_cpus": 4,
+        "memory_bytes": 16464293888,
+        "batch_size": 1,
+        "model_hardware": "Provider-managed; not observable"
+      },
+      "trial_count": 216
+    }
+  ]
+}

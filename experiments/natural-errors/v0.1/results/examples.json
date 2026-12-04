@@ -1,0 +1,380 @@
+{
+  "schema": "hiergoal.natural-error-examples.v0.1",
+  "selection": "Illustrative exact cases; all primary proposals remain in the portable corpus. Not a selected-success outcome sample.",
+  "calendar": {
+    "run_id": "45703053665",
+    "trial_id": "scale-scheduling-heldout-000-large-d5-dense-6afabf54-normal-r1-flat_retry",
+    "arm": "flat_retry",
+    "family": "scheduling",
+    "sequence": 29,
+    "response_id_sha256": "aa5408f7211334c11698bf570ca9c9bd7a0cd61ccc4910d399be6d8bef738af7",
+    "before_solution_sha256": "aa0958292a09d5763035e0cbb586cc132c61bf9790df4ddad018ead606c0a6b4",
+    "public_domain_failures": [
+      "c06_resources"
+    ],
+    "public_pass_to_fail": [],
+    "public_fail_to_pass": [
+      "c06_assignments"
+    ],
+    "V": {
+      "schema_errors": [],
+      "domain_errors": [
+        {
+          "component": "c06",
+          "gate": "resources",
+          "reason": "J1 R2[2,4): overlaps unavailable [3,4)"
+        },
+        {
+          "component": "c06",
+          "gate": "precedence",
+          "reason": "J5 starts 11, before J4 finish + lag = 12"
+        }
+      ],
+      "accepted": false,
+      "coverage": "Whole artifact shape; changed domain fields only; public code/data predicates; direct scheduling constraints; certificate claims only."
+    },
+    "T_reject": false,
+    "observed_original_final_status": "PASS",
+    "observed_original_final_calls": 9,
+    "observed_original_final_tokens": 154814,
+    "blocked_model_continuation": "NOT_OBSERVED",
+    "V_preserved_recorded_prestate": true,
+    "logical_call_already_used": 6,
+    "logical_tokens_already_used": 99441,
+    "recorded_suffix_public_root_feasible": true,
+    "recorded_suffix_scope": "Fixed recorded actions on a modified state; no live continuation, new cost estimate or success-rate observation."
+  },
+  "partial_dictionary_regressions": [
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-002-43e8bf26-normal-r3-hierarchy_adaptive",
+      "sequence": 12,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-002-43e8bf26-normal-r3-hierarchy_fixed",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-000-ba430c8c-normal-r2-hierarchy_fixed",
+      "sequence": 17,
+      "supplied_expression_keys": [
+        "total"
+      ],
+      "lost_passing_gates": [
+        "adjusted",
+        "base"
+      ],
+      "declared_prerequisites": {
+        "total": [
+          "adjusted"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-000-ba430c8c-normal-r2-hierarchy_adaptive",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-000-ba430c8c-normal-r2-hierarchy_adaptive",
+      "sequence": 25,
+      "supplied_expression_keys": [
+        "total"
+      ],
+      "lost_passing_gates": [
+        "adjusted",
+        "base"
+      ],
+      "declared_prerequisites": {
+        "total": [
+          "adjusted"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-002-43e8bf26-normal-r1-hierarchy_fixed",
+      "sequence": 12,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-002-43e8bf26-normal-r1-hierarchy_adaptive",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-001-f3ae0df9-normal-r2-hierarchy_adaptive",
+      "sequence": 12,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-001-f3ae0df9-normal-r1-hierarchy_fixed",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-003-00d812fe-normal-r3-hierarchy_adaptive",
+      "sequence": 12,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-003-00d812fe-normal-r3-hierarchy_fixed",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-000-ba430c8c-normal-r1-hierarchy_adaptive",
+      "sequence": 16,
+      "supplied_expression_keys": [
+        "total"
+      ],
+      "lost_passing_gates": [
+        "adjusted",
+        "base"
+      ],
+      "declared_prerequisites": {
+        "total": [
+          "adjusted"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-000-ba430c8c-normal-r1-hierarchy_fixed",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-003-00d812fe-normal-r1-hierarchy_fixed",
+      "sequence": 16,
+      "supplied_expression_keys": [
+        "total"
+      ],
+      "lost_passing_gates": [
+        "adjusted",
+        "base"
+      ],
+      "declared_prerequisites": {
+        "total": [
+          "adjusted"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    },
+    {
+      "run_id": "45729335900",
+      "trial_id": "code_repair-heldout-003-00d812fe-normal-r1-hierarchy_adaptive",
+      "sequence": 11,
+      "supplied_expression_keys": [
+        "adjusted"
+      ],
+      "lost_passing_gates": [
+        "base"
+      ],
+      "declared_prerequisites": {
+        "adjusted": [
+          "base"
+        ]
+      },
+      "prerequisites_pass_before_action": true,
+      "public_shape_validation_rejects": true,
+      "next_recorded_patch_on_preserved_state_equals_recorded_poststate": true,
+      "scope": "Explicit supplied-stage precondition diagnostic, not an execution of the v0.4 controller."
+    }
+  ],
+  "legitimate_row_repair": {
+    "run_id": "45729335900",
+    "trial_id": "data_transform-heldout-001-9de140d0-normal-r2-hierarchy_adaptive",
+    "arm": "hierarchy_adaptive",
+    "family": "data_transform",
+    "sequence": 6,
+    "response_id_sha256": "a54c5b39632044869efe3932df3a1f181dfc7ed569f0f93f162cbb224df8f374",
+    "before_solution_sha256": "36b42405cb4c439416f7800917fb14da6384f411aebe0ddc7cfea906fc7d6430",
+    "public_domain_failures": [],
+    "public_pass_to_fail": [
+      "aggregates"
+    ],
+    "public_fail_to_pass": [
+      "rows"
+    ],
+    "V": {
+      "schema_errors": [],
+      "domain_errors": [],
+      "accepted": true,
+      "coverage": "Whole artifact shape; changed domain fields only; public code/data predicates; direct scheduling constraints; certificate claims only."
+    },
+    "T_reject": true,
+    "observed_original_final_status": "PASS",
+    "observed_original_final_calls": 4,
+    "observed_original_final_tokens": 8652,
+    "blocked_model_continuation": "NOT_OBSERVED"
+  }
+}

@@ -12,7 +12,18 @@ resource scheduling. It runs directly through the model API; Hermes is optional.
 Fixed and adaptive methods share an initial plan. Independent grading and trace
 replay determine outcomes.
 
-## Current findings — 2026-11-26 JST
+## Current findings — 2026-12-04 JST
+
+The latest completed work is the [natural-proposal replay](experiments/natural-errors/v0.1/README_ja.md),
+using existing `gpt-6-luna` / low API records, with **zero new model requests**.
+All 1,188 original records passed replay audit. A portable corpus preserves every
+normal-condition trial: 594 trajectories and 3,170 accepted execution proposals.
+The flat arm had intermediate public-domain violations in 34 of 198 trials
+(38 proposals), although all 198 eventually passed. A generic public validator
+detects those 38 proposals; this does not establish a hierarchy-specific benefit.
+Rejecting a whole patch can discard useful edits, and the recorded continuation
+cannot be treated as a new model response to rejection. The replay and its
+limits are [executable offline](experiments/natural-errors/v0.1/README_ja.md#5-再現する).
 
 The limited recovery mechanism works in observed cases. **An advantage in success
 rate or token efficiency over the flat control has not been demonstrated under
@@ -38,7 +49,11 @@ and used four defect conditions of one CSV-ledger task. See the
 
 ## Read in this order
 
-The latest runnable experiment is [Trajectory v0.4](experiments/trajectory/v0.4/README_ja.md)
+Start with the [2026-12-04 natural-proposal evidence](experiments/natural-errors/v0.1/README_ja.md)
+and its [machine-readable decision](experiments/natural-errors/v0.1/results/summary.json).
+There is no admitted new paid completion-superiority run from this corpus.
+
+The earlier runnable experiment is [Trajectory v0.4](experiments/trajectory/v0.4/README_ja.md)
 (2026-12-04 JST): two development tasks and four fixed paired evaluation tasks,
 with a shared prefix and a fork at the first naturally proposed invalid dependency
 write. Its [first actual Luna screen](experiments/trajectory/live-v0.4/run-47232186869-attempt-1/README_ja.md)
@@ -47,14 +62,15 @@ returned **CEILING**, so evaluation is not admitted and the additional effect of
 intermediate enforcement remains unmeasured. Normal pushes run offline checks only.
 The finite-case criterion is distinct from general efficacy, which remains unresolved.
 
-The next focused study is the [Controlled Recovery Pilot](docs/controlled_recovery_protocol_ja.md):
+The [Controlled Recovery Pilot](docs/controlled_recovery_protocol_ja.md) used
 six unused task instances, twelve identical post-failure checkpoints, and twenty-four
-fixed/adaptive repair slots. Its preparation, repair budgets, and replay auditor are
+fixed/adaptive repair slots. Run 46061593147 completed all 24 repairs with task PASS;
+its 12 preparations and 24 repair traces also passed the current offline re-audit.
+Its preparation, repair budgets, and replay auditor are
 separate from v2.5. See its [execution and evidence index](experiments/controlled-recovery/README.md).
 This pilot tests the apparatus and feasibility; it cannot establish comparative efficacy.
-Its first authorized live launch stopped at OpenAI authentication (`401 / expired_secret_key`)
-before any repair trial. The final code passed 358 offline tests; see the
-[launch status and restart steps](docs/recovery_pilot_status_20261127_ja.md).
+The earlier authentication failure is preserved in the
+[historical launch status](docs/recovery_pilot_status_20261127_ja.md).
 
 1. [Latest results](docs/results_20261126_ja.md): what ran, what passed, and which claims remain unresolved.
 2. [Discussion](docs/discussion_20261126_ja.md): observed failure stages, causal hypotheses, and their limits.
