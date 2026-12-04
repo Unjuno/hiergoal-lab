@@ -1,0 +1,484 @@
+{
+  "api_requests_started": 45,
+  "api_responses_observed": 45,
+  "complete": false,
+  "general_efficacy": "UNCERTAIN",
+  "main_pair_summary": {
+    "D-F": {
+      "losses": 1,
+      "pairs_with_interface_failure": 0,
+      "ties": 0,
+      "unknown": 1,
+      "wins": 0
+    },
+    "D-H": {
+      "losses": 1,
+      "pairs_with_interface_failure": 0,
+      "ties": 1,
+      "unknown": 0,
+      "wins": 0
+    },
+    "D-P": {
+      "losses": 0,
+      "pairs_with_interface_failure": 0,
+      "ties": 1,
+      "unknown": 0,
+      "wins": 1
+    },
+    "H-P": {
+      "losses": 0,
+      "pairs_with_interface_failure": 0,
+      "ties": 0,
+      "unknown": 0,
+      "wins": 2
+    },
+    "P-F": {
+      "losses": 1,
+      "pairs_with_interface_failure": 0,
+      "ties": 0,
+      "unknown": 1,
+      "wins": 0
+    }
+  },
+  "main_pairs": {
+    "D-F": [
+      {
+        "case": "3209-stable",
+        "left": "FAIL",
+        "left_failure_category": "task_or_budget",
+        "left_minus_right": {
+          "calls": 4,
+          "ticks": -1,
+          "tokens": 9748
+        },
+        "right": "PASS",
+        "right_failure_category": null
+      },
+      {
+        "case": "3209-change",
+        "left": "PASS",
+        "left_failure_category": null,
+        "right": "UNCERTAIN",
+        "right_failure_category": null
+      }
+    ],
+    "D-H": [
+      {
+        "case": "3209-stable",
+        "left": "FAIL",
+        "left_failure_category": "task_or_budget",
+        "left_minus_right": {
+          "calls": 3,
+          "ticks": -1,
+          "tokens": 8348
+        },
+        "right": "PASS",
+        "right_failure_category": null
+      },
+      {
+        "case": "3209-change",
+        "left": "PASS",
+        "left_failure_category": null,
+        "left_minus_right": {
+          "calls": 0,
+          "ticks": 0,
+          "tokens": -160
+        },
+        "right": "PASS",
+        "right_failure_category": null
+      }
+    ],
+    "D-P": [
+      {
+        "case": "3209-stable",
+        "left": "FAIL",
+        "left_failure_category": "task_or_budget",
+        "left_minus_right": {
+          "calls": 1,
+          "ticks": -1,
+          "tokens": 2369
+        },
+        "right": "FAIL",
+        "right_failure_category": "task_or_budget"
+      },
+      {
+        "case": "3209-change",
+        "left": "PASS",
+        "left_failure_category": null,
+        "left_minus_right": {
+          "calls": 0,
+          "ticks": -2,
+          "tokens": -1668
+        },
+        "right": "FAIL",
+        "right_failure_category": "task_or_budget"
+      }
+    ],
+    "H-P": [
+      {
+        "case": "3209-stable",
+        "left": "PASS",
+        "left_failure_category": null,
+        "left_minus_right": {
+          "calls": -2,
+          "ticks": 0,
+          "tokens": -5979
+        },
+        "right": "FAIL",
+        "right_failure_category": "task_or_budget"
+      },
+      {
+        "case": "3209-change",
+        "left": "PASS",
+        "left_failure_category": null,
+        "left_minus_right": {
+          "calls": 0,
+          "ticks": -2,
+          "tokens": -1508
+        },
+        "right": "FAIL",
+        "right_failure_category": "task_or_budget"
+      }
+    ],
+    "P-F": [
+      {
+        "case": "3209-stable",
+        "left": "FAIL",
+        "left_failure_category": "task_or_budget",
+        "left_minus_right": {
+          "calls": 3,
+          "ticks": 0,
+          "tokens": 7379
+        },
+        "right": "PASS",
+        "right_failure_category": null
+      },
+      {
+        "case": "3209-change",
+        "left": "FAIL",
+        "left_failure_category": "task_or_budget",
+        "right": "UNCERTAIN",
+        "right_failure_category": null
+      }
+    ]
+  },
+  "mechanism": [
+    {
+      "case": "7823-stable",
+      "evidence_supported_route_correction": false,
+      "recognition": null,
+      "scope": "Externally supplied valid checkpoint plan; not a model-generated plan or paired efficacy observation.",
+      "status": "NOT_RUN"
+    },
+    {
+      "case": "7823-change",
+      "evidence_supported_route_correction": false,
+      "recognition": null,
+      "scope": "Externally supplied valid checkpoint plan; not a model-generated plan or paired efficacy observation.",
+      "status": "NOT_RUN"
+    }
+  ],
+  "observed_tokens": 101444,
+  "origin": "LIVE_OPENAI",
+  "rows": [
+    {
+      "arm": "F",
+      "calls": 4,
+      "case": "3209-stable",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": null,
+      "format_errors": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "root",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "PASS",
+      "ticks": 16,
+      "tokens": 8850,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "P",
+      "calls": 7,
+      "case": "3209-stable",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": "task_or_budget",
+      "format_errors": 0,
+      "initial_stage_sizes": [
+        2,
+        4,
+        4,
+        2,
+        2
+      ],
+      "invalidated_assignments": 2,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "logical_token_budget",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 1,
+      "stage_transitions": 6,
+      "status": "FAIL",
+      "ticks": 16,
+      "tokens": 16229,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "H",
+      "calls": 5,
+      "case": "3209-stable",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": null,
+      "format_errors": 0,
+      "initial_stage_sizes": [
+        2,
+        4,
+        4,
+        2,
+        2
+      ],
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "root",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 5,
+      "status": "PASS",
+      "ticks": 16,
+      "tokens": 10250,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "D",
+      "calls": 8,
+      "case": "3209-stable",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": "task_or_budget",
+      "format_errors": 0,
+      "initial_stage_sizes": [
+        2,
+        4,
+        4,
+        2,
+        2
+      ],
+      "invalidated_assignments": 2,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "logical_token_budget",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 1,
+      "stage_transitions": 6,
+      "status": "FAIL",
+      "ticks": 15,
+      "tokens": 18598,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "F",
+      "calls": 4,
+      "case": "3209-change",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "format_errors": 0,
+      "invalidated_assignments": 2,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "global_budget_stop",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "UNCERTAIN",
+      "ticks": 11,
+      "tokens": 8979,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "P",
+      "calls": 7,
+      "case": "3209-change",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": "task_or_budget",
+      "format_errors": 0,
+      "initial_stage_sizes": [
+        2,
+        4,
+        4,
+        2,
+        2
+      ],
+      "invalidated_assignments": 2,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "logical_token_budget",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 1,
+      "stage_transitions": 6,
+      "status": "FAIL",
+      "ticks": 16,
+      "tokens": 16190,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "H",
+      "calls": 7,
+      "case": "3209-change",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": null,
+      "format_errors": 0,
+      "initial_stage_sizes": [
+        2,
+        4,
+        4,
+        2,
+        2
+      ],
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "root",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 5,
+      "status": "PASS",
+      "ticks": 14,
+      "tokens": 14682,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "D",
+      "calls": 7,
+      "case": "3209-change",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "failure_category": null,
+      "format_errors": 0,
+      "initial_stage_sizes": [
+        2,
+        4,
+        4,
+        2,
+        2
+      ],
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "main",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "reason": "root",
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "d55e55a8ac422327166a3a455d767f94e0afb3c40f3b56c9e119370c56cb9dfe",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 5,
+      "status": "PASS",
+      "ticks": 14,
+      "tokens": 14522,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "D",
+      "calls": 0,
+      "case": "7823-stable",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "format_errors": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "mechanism",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "ce578e229d43f0b6b04911a387a244eab80511cfbb472da3b9c3066bf2f7fca8",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "NOT_RUN",
+      "ticks": 0,
+      "tokens": 0,
+      "unknown_usage_requests": 0
+    },
+    {
+      "arm": "D",
+      "calls": 0,
+      "case": "7823-change",
+      "duplicate_recoveries": 0,
+      "evidence_supported_route_corrections": [],
+      "format_errors": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "obsolete_routes_observed": [],
+      "phase": "mechanism",
+      "physical_rejections": 0,
+      "prefix_ticks": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "root_contract_sha256": "ce578e229d43f0b6b04911a387a244eab80511cfbb472da3b9c3066bf2f7fca8",
+      "scope_rejections": 0,
+      "stage_reopenings": 0,
+      "stage_transitions": 0,
+      "status": "NOT_RUN",
+      "ticks": 0,
+      "tokens": 0,
+      "unknown_usage_requests": 0
+    }
+  ],
+  "stop": "global_budget_stop",
+  "unknown_usage_requests": 0
+}

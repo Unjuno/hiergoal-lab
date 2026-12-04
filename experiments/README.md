@@ -1,6 +1,13 @@
 # 実験記録の索引
 
-## 最新の事後再生 — 2026-12-04
+## 現行研究系列 — 2026-12-05
+
+[Goal progression](goal-progression/README.md) はモデルが構成した中間目標の達成・移行制御と構造適応を調べる現行系列。
+[v0.1実測](goal-progression/live-v0.1/run-47380920416-attempt-1/README_ja.md)は16試行終端、[v0.2実測](goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md)は10割当中7終端・全体予算停止。H-P差は観測されたが、構造適応0件、機構試験2件は未実行。
+[研究の現在地・未解決点](../docs/research_status_ja.md)と[新しい研究索引](research_index.json)を参照。
+以下のmethod用 `index.json` は2026-11-26の歴史的スナップショットとして保持する。
+
+## 事後再生 — 2026-12-04
 
 [自然な中間提案の再生実験](natural-errors/v0.1/README_ja.md)は、既存v2.5の元ログ1,188試行を再監査し、
 通常条件594試行・3,170提案の公開成果物射影を保存した。追加モデル要求0。
@@ -13,7 +20,7 @@ flatでは途中の公開制約違反が34/198試行、38提案に存在した�
 
 2026-11-26（日本時間）時点の記録を、現行版・履歴・後継版のある記録に分けて案内する。
 **元の manifest、結果、監査判定、公開時のハッシュは変更しない。**
-研究上の現在地は [結果と解釈](../docs/results_20261126_ja.md)、機械可読な対応表は
+旧method系列の結果は [結果と解釈](../docs/results_20261126_ja.md)、当時の機械可読な対応表は
 [index.json](index.json) を参照する。索引のパスはリポジトリルート相対。
 
 ## 1. 区分と読み方
@@ -103,7 +110,7 @@ Hermes native `/goal`・`/subgoal`・Kanban への統合を実装した証拠で
 これは追加実験ではない。[保存物と限界](hermes-live/README.md)、各 `provenance.json`、
 [index.json](index.json) に元 Actions、artifact の識別子とハッシュを記録している。
 
-## 5. 研究上の現在地
+## 5. 旧method系列の研究上の位置づけ
 
 機能の動作事例と限定した反復回復は記録された。現在の比較結果は、adaptive が flat / fixed より
 有利だという主張を支持していない。現行 v2.5 の scale / reliability と旧 v2.4 の mechanism を

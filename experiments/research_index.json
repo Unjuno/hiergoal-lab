@@ -1,0 +1,168 @@
+{
+  "schema": "hiergoal.research_index.v1",
+  "as_of_date_jst": "2026-12-05",
+  "source_snapshot": "3c7768ed167318ccf83ed33bd61614344db5969b",
+  "research_status": "docs/research_status_ja.md",
+  "active_research_series": "goal-progression",
+  "latest_protocol": "experiments/goal-progression/v0.2/protocol.json",
+  "general_efficacy": "NOT_ESTABLISHED",
+  "new_model_requests_during_organization": 0,
+  "progression_runs": [
+    {
+      "version": "v0.1",
+      "path": "experiments/goal-progression/live-v0.1/run-47380920416-attempt-1/",
+      "source_commit": "69650a237a40def143ffff8ff746ee9286fad547",
+      "run_id": 47380920416,
+      "summary": "experiments/goal-progression/live-v0.1/run-47380920416-attempt-1/summary.json",
+      "receipt": "experiments/goal-progression/live-v0.1/run-47380920416-attempt-1/receipt.json",
+      "assigned": 16,
+      "terminal": 16,
+      "outcomes": {
+        "PASS": 15,
+        "FAIL": 1,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "api_requests": 43,
+      "observed_tokens": 67310,
+      "accepted_structural_revisions": 0,
+      "complete": true,
+      "audit": "PASS"
+    },
+    {
+      "version": "v0.2",
+      "path": "experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/",
+      "source_commit": "3c7768ed167318ccf83ed33bd61614344db5969b",
+      "run_id": 47392851630,
+      "summary": "experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/summary.json",
+      "receipt": "experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/receipt.json",
+      "assigned": 10,
+      "terminal": 7,
+      "outcomes": {
+        "PASS": 4,
+        "FAIL": 3,
+        "UNCERTAIN": 1,
+        "NOT_RUN": 2
+      },
+      "api_requests": 45,
+      "observed_tokens": 101444,
+      "accepted_structural_revisions": 0,
+      "complete": false,
+      "stop": "global_budget_stop",
+      "audit": "PASS",
+      "main_pair_summary": {
+        "D-F": {
+          "losses": 1,
+          "pairs_with_interface_failure": 0,
+          "ties": 0,
+          "unknown": 1,
+          "wins": 0
+        },
+        "D-H": {
+          "losses": 1,
+          "pairs_with_interface_failure": 0,
+          "ties": 1,
+          "unknown": 0,
+          "wins": 0
+        },
+        "D-P": {
+          "losses": 0,
+          "pairs_with_interface_failure": 0,
+          "ties": 1,
+          "unknown": 0,
+          "wins": 1
+        },
+        "H-P": {
+          "losses": 0,
+          "pairs_with_interface_failure": 0,
+          "ties": 0,
+          "unknown": 0,
+          "wins": 2
+        },
+        "P-F": {
+          "losses": 1,
+          "pairs_with_interface_failure": 0,
+          "ties": 0,
+          "unknown": 1,
+          "wins": 0
+        }
+      },
+      "mechanism_status": "NOT_RUN"
+    }
+  ],
+  "historical_series": [
+    {
+      "id": "method-study",
+      "index": "experiments/index.json",
+      "status": "historical_v2.5_scope"
+    },
+    {
+      "id": "controlled-recovery",
+      "index": "experiments/controlled-recovery/README.md",
+      "status": "finite_repair_evidence"
+    },
+    {
+      "id": "trajectory",
+      "index": "experiments/trajectory/README.md",
+      "status": "theory_and_earlier_mechanisms"
+    },
+    {
+      "id": "natural-errors",
+      "index": "experiments/natural-errors/v0.1/README_ja.md",
+      "status": "retrospective_generic_validation"
+    },
+    {
+      "id": "openweight-qwen",
+      "index": "experiments/trajectory/live-openweight-v0.1/README_ja.md",
+      "status": "separate_model_not_luna_evidence"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "U1",
+      "priority": "core",
+      "topic": "end-to-end advantage over F/P"
+    },
+    {
+      "id": "U2",
+      "priority": "core",
+      "topic": "recognition and correction of self-generated goal structure"
+    },
+    {
+      "id": "U3",
+      "priority": "core",
+      "topic": "isolate enforcement from advisory context and model variation"
+    },
+    {
+      "id": "U4",
+      "priority": "high",
+      "topic": "conditions of benefit and harm"
+    },
+    {
+      "id": "U5",
+      "priority": "high",
+      "topic": "resource tradeoffs"
+    },
+    {
+      "id": "U6",
+      "priority": "high",
+      "topic": "general structural adaptation beyond ordered finite predicates"
+    },
+    {
+      "id": "U7",
+      "priority": "operations",
+      "topic": "separate budgets and robust common interface"
+    },
+    {
+      "id": "U8",
+      "priority": "operations",
+      "topic": "durable raw evidence"
+    },
+    {
+      "id": "U9",
+      "priority": "research_positioning",
+      "topic": "literature and novelty"
+    }
+  ],
+  "scope": "Navigation only; no relabeling or pooling. Earlier experiments/index.json is retained unchanged as its historical snapshot."
+}

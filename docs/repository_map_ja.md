@@ -1,5 +1,7 @@
 # リポジトリ構成
 
+**2026-12-05の現行構成は[研究の現在地](research_status_ja.md)・[Goal progression索引](../experiments/goal-progression/README.md)・[研究索引](../experiments/research_index.json)を参照。** 以下の本文は旧method系列の構成記録として保持する。
+
 現在の研究対象は、Hermesを必要としない三方式の比較実験である。
 初期の外付けHermes制御器も、実験履歴と再現手順のために保持する。
 この文書は役割と読む順序を整理し、既存のコード・採点・アーカイブの配置は変更しない。

@@ -1,0 +1,181 @@
+{
+  "schema": "hiergoal.progression.trace_observations.v1",
+  "kind": "post_hoc_factual_projection",
+  "source_journal_sha256": "353c00394700d43d322bd89fc0a64dc1a3565b75a266853599fe6d72ff6db16f",
+  "line_number_base": 1,
+  "shared_plans": [
+    {
+      "case": "3209-stable",
+      "line": 5,
+      "plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4",
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J3",
+          "ready:J4",
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "tokens": 1649
+    },
+    {
+      "case": "3209-change",
+      "line": 95,
+      "plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4",
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J3",
+          "ready:J4",
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "tokens": 1779
+    }
+  ],
+  "first_parent_assignments": [
+    {
+      "case": "3209-stable",
+      "F": {
+        "J1": "A",
+        "J2": "B"
+      },
+      "P": {
+        "J1": "B",
+        "J2": "B"
+      },
+      "H": {
+        "J1": "B",
+        "J2": "C"
+      },
+      "D": {
+        "J1": "B",
+        "J2": "B"
+      }
+    },
+    {
+      "case": "3209-change",
+      "F": {
+        "J1": "A",
+        "J2": "C"
+      },
+      "P": {
+        "J1": "A",
+        "J2": "B"
+      },
+      "H": {
+        "J1": "B",
+        "J2": "C"
+      },
+      "D": {
+        "J1": "B",
+        "J2": "C"
+      }
+    }
+  ],
+  "selected_invalidation_events": [
+    {
+      "line": 38,
+      "case": "3209-stable",
+      "arm": "P",
+      "action": "clear:J2",
+      "invalidated": [
+        "J5",
+        "J6"
+      ]
+    },
+    {
+      "line": 83,
+      "case": "3209-stable",
+      "arm": "D",
+      "action": "assign:J1:A",
+      "invalidated": [
+        "J3",
+        "J4"
+      ]
+    },
+    {
+      "line": 103,
+      "case": "3209-change",
+      "arm": "P",
+      "action": "assign:J3:C",
+      "notice_withdrawal": "J1:A",
+      "invalidated": [
+        "J1",
+        "J3"
+      ]
+    },
+    {
+      "line": 131,
+      "case": "3209-change",
+      "arm": "H",
+      "action": "assign:J3:A",
+      "notice_withdrawal": "J1:A",
+      "invalidated": []
+    },
+    {
+      "line": 156,
+      "case": "3209-change",
+      "arm": "D",
+      "action": "assign:J3:A",
+      "notice_withdrawal": "J1:A",
+      "invalidated": []
+    },
+    {
+      "line": 177,
+      "case": "3209-change",
+      "arm": "F",
+      "action": "assign:J3:C",
+      "notice_withdrawal": "J1:A",
+      "invalidated": [
+        "J1",
+        "J3"
+      ]
+    }
+  ],
+  "parse_counts": {
+    "single": 45
+  },
+  "scope_rejections": 0,
+  "physical_rejections": 0,
+  "revision_attempts": 0,
+  "accepted_revisions": 0,
+  "observed_obsolete_routes": 0,
+  "diagnostic_assigned": 2,
+  "diagnostic_started": 0,
+  "interpretation": "Different first parent allocations were proposed before any scope rejection. Distinct model draws and control-specific prompt context prevent attributing the observed H-P difference specifically to hard enforcement. The change event was delivered in all four change arms; H/D chose J1:B before notice, so no assignments were invalidated by withdrawal. No counterfactual continuation is fabricated."
+}

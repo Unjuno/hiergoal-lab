@@ -1,0 +1,43 @@
+{
+  "schema": "hiergoal.progression.archive_receipt.v1",
+  "record_type": "post_run_evidence_review",
+  "review_date_jst": "2026-12-05",
+  "version": "v0.2",
+  "run_id": 47392851630,
+  "attempt": 1,
+  "job_id": 145250795144,
+  "source_commit": "3c7768ed167318ccf83ed33bd61614344db5969b",
+  "workflow_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47392851630",
+  "artifact_id": 15871966615,
+  "artifact_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47392851630/artifacts/15871966615",
+  "artifact_bytes": 27943,
+  "artifact_sha256": "8d53dd156ada7b0f0b5792f3152ef2d9b55d5dad84072fdabc57ffa6ee67443f",
+  "artifact_digest_matches_download": true,
+  "original_file_sha256": {
+    "journal.jsonl": "353c00394700d43d322bd89fc0a64dc1a3565b75a266853599fe6d72ff6db16f",
+    "manifest.json": "90808e3f5ffc24b2ac7d2abed3ddfa89978dee4084dffcbf817db00f6c5a9b8c",
+    "summary.json": "b36022b5a8381f3809c8be3907aa4fe3cb038fc61ef20bb6feee703a4a653487"
+  },
+  "manifest_canonical_sha256": "2c97994fe390fb6f80186c783db4adf1a9f25858c3f418cc3b219b38209b7d19",
+  "model_response_inventory": {
+    "requests": 45,
+    "responses": 45,
+    "unique_response_ids": 45,
+    "completed_responses": 45,
+    "model_counts": {
+      "gpt-6-luna": 45
+    },
+    "input_tokens": 86599,
+    "output_tokens": 14845,
+    "total_tokens": 101444
+  },
+  "complete": false,
+  "stop": "global_budget_stop",
+  "raw_journal_summary_equals_original_summary": true,
+  "normalized_summary_matches_ci_log": true,
+  "ci_semantic_replay": "PASS",
+  "scope": "Downloaded original ZIP inspected and hashed; CI replay PASS observed in original job logs. Local review checks raw response inventory, token totals, plan/transition observations and summary equality; not an independent new execution of the frozen runner or provider-signed authenticity audit.",
+  "raw_zip_and_journal_in_git": false,
+  "retention": "Original Actions artifacts have finite retention (workflow requested 90 days). Git stores the normalized summary, this receipt and selected factual observations; original ZIP must be retained separately for full replay.",
+  "new_model_requests": 0
+}

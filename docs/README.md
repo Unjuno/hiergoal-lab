@@ -1,15 +1,18 @@
 # ドキュメント索引
 
 この索引は、現在の結果、実験仕様、運用手順、当時の監査記録を読み分けるための入口である。
-最初に[最新結果](results_20261126_ja.md)と[考察](discussion_20261126_ja.md)を読む。
+最初に[研究の現在地・未解決点（2026-12-05）](research_status_ja.md)と[現行Goal progression系列](../experiments/goal-progression/README.md)を読む。
+以下の2026-11-26/27資料は旧method/controlled-recovery系列の歴史的記録。
 過去資料の「次に実行する」「実APIは未確認」などの記述は、その資料を作成した時点の状況を表す。
 
-## 1. 現在の結果とリポジトリ構成
+## 1. 研究の現在地と旧系列の結果
 
 | 文書 | 用途 |
 |---|---|
+| [研究の現在地・未解決点 — 2026-12-05](research_status_ja.md) | 現行研究の成果・未解決点・全証拠の位置づけ |
+| [Goal progression結果](../experiments/goal-progression/README.md) | v0.1/v0.2実測結果と保存記録 |
 | [Controlled Recovery構築・起動状況 — 2026-11-27](recovery_pilot_status_20261127_ja.md) | 新基盤の検証、実APIの期限切れキーによる停止、証拠と再開手順 |
-| [最新結果 — 2026-11-26](results_20261126_ja.md) | 実行済みのStudy・Scale・Reliability、初期Hermesの結果と主張の範囲 |
+| [旧method結果 — 2026-11-26](results_20261126_ja.md) | 実行済みのStudy・Scale・Reliability、初期Hermesの結果と主張の範囲 |
 | [考察整理 — 2026-11-26](discussion_20261126_ja.md) | 観測事実、原因候補、未検証の仮説を区別する |
 | [リポジトリ構成](repository_map_ja.md) | コード、課題、採点、テスト、workflow、保存物の対応 |
 | [実験アーカイブ索引](../experiments/README.md) | 実行ID、版、保存された証拠を探す |
@@ -28,7 +31,7 @@
 上の2文書に加え、下記のv2.4監査とv2.5修正記録も対象となる。
 対象一覧は[`study_protocol.SOURCE_FILES`](../hiergoal/study_protocol.py)に定義され、
 `.github/workflows/method-study.yml`も含む。本文中の版・実行予定・未確認事項は作成時点の記録として読み、
-現在地は[最新結果](results_20261126_ja.md)で確認する。
+現在地は[旧method結果](results_20261126_ja.md)で確認する。
 仕様を変更する際は、新しいソース指紋とmanifestを持つ実験として扱う。
 
 ## 3. 歴史的な監査・修正・実行前検証
@@ -60,7 +63,7 @@
 | [OpenCode Free ACP研究プロトコル](protocol_ja.md) | 初期の任意バックエンドと固定課題の仕様 |
 | [独立再監査 — 2026-11-18](re-audit-2026-11-18.md) | 初期実装への指摘と当時の検証状況 |
 
-初期の実Hermesの実行結果は[最新結果](results_20261126_ja.md)から辿れる。
+初期の実Hermesの実行結果は[旧method結果](results_20261126_ja.md)から辿れる。
 Hermesのnative `/goal`・Kanbanへの統合や、OpenCode経路の実証結果と同一視しない。
 
 ## 5. 結果を読むときの区別
