@@ -12,6 +12,18 @@ resource scheduling. It runs directly through the model API; Hermes is optional.
 Fixed and adaptive methods share an initial plan. Independent grading and trace
 replay determine outcomes.
 
+## Research direction correction — 2026-12-04 JST
+
+The current research target is **model-chosen intermediate state achievement and
+external progression through those goals, with evidence-linked structural adaptation
+under an immutable root**, not generic invalid-action rejection. The new
+[goal progression v0.1](experiments/goal-progression/v0.1/README_ja.md) separates
+root-only, advisory stages, fixed enforced stages and adaptive enforced stages.
+All arms share physical validation; no error-triggered screening. This is a new
+synthetic single-domain exploratory apparatus; model efficacy is not yet measured.
+The earlier negative and ceiling results below remain evidence, not superseded
+positive findings.
+
 ## Current findings — 2026-12-04 JST
 
 The latest completed work is the [natural-proposal replay](experiments/natural-errors/v0.1/README_ja.md),
