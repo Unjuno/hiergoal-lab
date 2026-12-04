@@ -1,0 +1,10 @@
+{
+  "source_commit": "84f7fdbaa00732f9caa6e4ca3a7accd4fbba6918",
+  "expected_manifest": "abf1015ae3b83f4ede33aec8b5d0159b833441d91d10d227aa92cf7ff69138cc",
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "max_requests": 141,
+  "user_authorized": true,
+  "authorization_context": "Current user explicitly instructed: OK、じゃあ切り分けを行って、 APIを使うのも許可している。OK。で、この研究目的を達成せよ. This fresh one-time record binds that session permission to the reviewed factorial-v0.1 source after local and CI 25-test acceptance, 15 budget-feasible offline witnesses, and exact manifest match (preflight run 47435551493). Three new cases compare root-only F with a 2×2 crossing of full/scoped suggested-action display and OFF/ON physical enforcement. Plans are fixed and shared; public uniqueness and artifact predicate requirements are stated. At most 141 new direct requests, no retry/fallback, in addition to 119 actual v0.3 requests, for a current-turn cap of 260. No outcome-based extension. Old sources and results remain unchanged. Account balance and billing are unobserved. This records session authorization, not a user cryptographic signature.",
+  "date_jst": "2026-12-05"
+}
