@@ -1,5 +1,7 @@
 # HierGoal 次期研究・実験計画（検討案 v0.1）
 
+> 最終追試：続く[factorial v0.1](../experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)で表示とゲートを交差させ、113実要求で全15枠を完了した。v0.3と合わせた今回の実使用は232要求。草案の未承認・未実施表示は当時の状態を表す。
+
 > 後続記録：この計画案の後、利用者の明示許可を受けて[v0.3](../experiments/goal-progression/v0.3/README_ja.md)を実装・凍結し、[実API試験](../experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)を実施した。具体化要求の別条件を追加し、最大264要求、実使用119要求。本書の草案は歴史的な設計記録として残す。
 
 2026-12-05 JST。**DRAFT / 未承認 / 実験未実施。**

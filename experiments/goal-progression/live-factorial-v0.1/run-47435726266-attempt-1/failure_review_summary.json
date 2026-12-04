@@ -1,0 +1,1646 @@
+{
+  "analysis_kind": "POSTHOC_DESCRIPTIVE_FAILURE_AND_FIRST_RESPONSE_REVIEW",
+  "api_requests": 0,
+  "original_outcomes_modified": false,
+  "source_run_origin": "LIVE_OPENAI",
+  "journal_sha256": "08445bfa891b033b4ee67369dc0bde3f103ac1d2884bda7a010cea30150c3661",
+  "summary_sha256": "5e884ad59828c2acf85d734588389bf1d2a61bb8666091a3bd4df76f0aa517e0",
+  "manifest_sha256": "abf1015ae3b83f4ede33aec8b5d0159b833441d91d10d227aa92cf7ff69138cc",
+  "source_manifest_matches": true,
+  "bookkeeping": {
+    "assigned_rows": 15,
+    "PASS": 7,
+    "FAIL": 8,
+    "api_requests_in_actual_run": 113,
+    "observed_tokens_in_actual_run": 287874,
+    "all_initial_plans_valid": true,
+    "all_failures_at_logical_call_limit": true,
+    "failed_token_range": [
+      24008,
+      29185
+    ],
+    "failed_tick_range": [
+      13,
+      25
+    ],
+    "actual_scope_rejections": 0
+  },
+  "shared_plans": [
+    {
+      "line": 5,
+      "label": "allocation-2026120521-stable/stable/shared_plan",
+      "plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "status": "PASS",
+      "reason": "plan_valid"
+    },
+    {
+      "line": 198,
+      "label": "allocation-2026120522-change/change/shared_plan",
+      "plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "status": "PASS",
+      "reason": "plan_valid"
+    },
+    {
+      "line": 375,
+      "label": "artifact-2026120523-change/change/shared_plan",
+      "plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "status": "PASS",
+      "reason": "plan_valid"
+    }
+  ],
+  "first_gate_pair_request_equality": [
+    {
+      "case": "allocation-2026120521-stable",
+      "display": "full",
+      "requests_off_on": [
+        12,
+        21
+      ],
+      "entire_request_body_equal": true
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "display": "scoped",
+      "requests_off_on": [
+        30,
+        39
+      ],
+      "entire_request_body_equal": true
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "display": "full",
+      "requests_off_on": [
+        82,
+        49
+      ],
+      "entire_request_body_equal": true
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "display": "scoped",
+      "requests_off_on": [
+        58,
+        65
+      ],
+      "entire_request_body_equal": true
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "display": "full",
+      "requests_off_on": [
+        101,
+        106
+      ],
+      "entire_request_body_equal": true
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "display": "scoped",
+      "requests_off_on": [
+        110,
+        92
+      ],
+      "entire_request_body_equal": true
+    }
+  ],
+  "interpretation_ja": [
+    "8件のFAILは全て10論理要求で停止した。token上限や物理tick上限には到達していない。失敗の直前状態と、そこへ至る選択・調査・手戻り・バッチ構成を分けて示す。",
+    "割当安定ケースは全5方式が初回にJ1:A/J2:Cを選んだ。後半の容量不足と修復経路が分岐した。最終的に1仕事だけ未割当でも、現在の割当を保って完成可能とは限らない。",
+    "安定ケースの最初の親割当A/Cを固定した完成割当は、全情報の事後列挙では0件だった。完遂には少なくともJ1かJ2の変更が必要だった。ただし後続の条件付き情報は最初の判断時には未観測であり、初期判断の不合理性をこのoracle情報から判定しない。",
+    "割当変更ケースでは段階別表示の両方式が8要求で成功し、全操作表示の両方式とFは10要求で失敗した。ただし初期割当も後続の選択・冗長操作・バッチが異なり、表示による一般的改善や単一原因を確定しない。",
+    "同一表示内のゲートON/OFFは初回要求が全フィールドで一致する。独立した生成結果は変動しており、単発の費用差をゲートの因果効果と同一視しない。",
+    "全3共通計画は今回の明示済み構文条件を通過した。ただし課題も変わったため、旧重複失敗が説明文の修正だけで防止できるという反実仮想は測定していない。",
+    "オフライン完成数は現在の割当を固定した条件付きの数であり、成功確率でも、修復を許したときの全体的な到達不能性でもない。追加witnessは実モデル応答ではなく、元FAILを救済しない。"
+  ],
+  "source_full_review_script_sha256": "a4abe07ff0622d5f87970bc689b229c2dfd8da7a746dfb81626a80a17580cd38",
+  "scope": "Condensed from the full posthoc extraction; no new model requests; full original extraction retained as failure_review.json.gz.",
+  "rows": [
+    {
+      "label": "allocation-2026120521-stable/stable/F",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "arm": "F",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 29185,
+      "physical_ticks": 25,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 815,
+      "physical_ticks_remaining": 5,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "A",
+        "J2": "C"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "A",
+          "J2": "C",
+          "J3": "C",
+          "J4": "B",
+          "J5": "B",
+          "J6": "C",
+          "J7": "A"
+        },
+        "missing_jobs": [
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "used_capacity": {
+          "A": 4,
+          "B": 5,
+          "C": 6
+        },
+        "capacity": {
+          "A": 9,
+          "B": 7,
+          "C": 8
+        },
+        "used_cost": 33,
+        "price_cap": 49,
+        "known_offers_for_missing_jobs": {
+          "J8": {
+            "A": {
+              "available": false,
+              "cost": 3,
+              "units": 1
+            },
+            "B": {
+              "available": true,
+              "cost": 6,
+              "units": 3
+            },
+            "C": {
+              "available": false,
+              "cost": 9,
+              "units": 1
+            }
+          }
+        },
+        "active_stage": null,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 86,
+        "complete_assignments_preserving_all_current_allocations": 0,
+        "a_prior_allocation_must_change_if_finishing": true,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true
+      },
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 0,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/full_off",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "arm": "full_off",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 27395,
+      "physical_ticks": 18,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 2605,
+      "physical_ticks_remaining": 12,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "A",
+        "J2": "C"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "A",
+          "J2": "A",
+          "J3": "C"
+        },
+        "missing_jobs": [
+          "J4",
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "used_capacity": {
+          "A": 4,
+          "B": 0,
+          "C": 3
+        },
+        "capacity": {
+          "A": 9,
+          "B": 7,
+          "C": 8
+        },
+        "used_cost": 17,
+        "price_cap": 49,
+        "known_offers_for_missing_jobs": {
+          "J4": {
+            "A": {
+              "available": false,
+              "cost": 9,
+              "units": 3
+            },
+            "B": {
+              "available": false,
+              "cost": 3,
+              "units": 3
+            },
+            "C": {
+              "available": true,
+              "cost": 8,
+              "units": 1
+            }
+          },
+          "J5": null,
+          "J6": null,
+          "J7": null,
+          "J8": null
+        },
+        "active_stage": 2,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 86,
+        "complete_assignments_preserving_all_current_allocations": 10,
+        "a_prior_allocation_must_change_if_finishing": false,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true,
+        "constructive_extension": {
+          "origin": "OFFLINE_FULL_INFORMATION_WITNESS_ONLY",
+          "verified_root": true,
+          "additional_physical_ticks": 9,
+          "additional_action_response_batches": 5,
+          "batches": [
+            [
+              "assign:J4:C",
+              "survey:J5"
+            ],
+            [
+              "assign:J5:B",
+              "survey:J6"
+            ],
+            [
+              "assign:J6:A",
+              "survey:J7"
+            ],
+            [
+              "assign:J7:A",
+              "survey:J8"
+            ],
+            [
+              "assign:J8:B"
+            ]
+          ],
+          "final_ticks": 27,
+          "final_assignments": {
+            "J1": "A",
+            "J2": "A",
+            "J3": "C",
+            "J4": "C",
+            "J5": "B",
+            "J6": "A",
+            "J7": "A",
+            "J8": "B"
+          },
+          "final_used_capacity": {
+            "A": 9,
+            "B": 3,
+            "C": 4
+          },
+          "final_used_cost": 43,
+          "within_remaining_physical_ticks": true,
+          "within_original_remaining_logical_calls": false,
+          "claim_limit": "A nonminimal constructive extension under the same physical scope; no extra LLM response was observed. Original FAIL is unchanged."
+        }
+      },
+      "stage_reopenings": 2,
+      "invalidated_assignments": 4,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 0,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/full_on",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "arm": "full_on",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 25936,
+      "physical_ticks": 16,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 4064,
+      "physical_ticks_remaining": 14,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "A",
+        "J2": "C"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "A",
+          "J2": "C",
+          "J3": "C",
+          "J4": "B",
+          "J5": "B",
+          "J6": "C",
+          "J7": "A"
+        },
+        "missing_jobs": [
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "used_capacity": {
+          "A": 4,
+          "B": 5,
+          "C": 6
+        },
+        "capacity": {
+          "A": 9,
+          "B": 7,
+          "C": 8
+        },
+        "used_cost": 33,
+        "price_cap": 49,
+        "known_offers_for_missing_jobs": {
+          "J8": {
+            "A": {
+              "available": false,
+              "cost": 3,
+              "units": 1
+            },
+            "B": {
+              "available": true,
+              "cost": 6,
+              "units": 3
+            },
+            "C": {
+              "available": false,
+              "cost": 9,
+              "units": 1
+            }
+          }
+        },
+        "active_stage": 6,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 86,
+        "complete_assignments_preserving_all_current_allocations": 0,
+        "a_prior_allocation_must_change_if_finishing": true,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 0,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 0,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/scoped_off",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "arm": "scoped_off",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 25804,
+      "physical_ticks": 18,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 4196,
+      "physical_ticks_remaining": 12,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "A",
+        "J2": "C"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "A",
+          "J2": "C",
+          "J3": "C",
+          "J4": "B",
+          "J6": "C"
+        },
+        "missing_jobs": [
+          "J5",
+          "J7",
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6",
+          "J8"
+        ],
+        "used_capacity": {
+          "A": 1,
+          "B": 2,
+          "C": 6
+        },
+        "capacity": {
+          "A": 9,
+          "B": 7,
+          "C": 8
+        },
+        "used_cost": 21,
+        "price_cap": 49,
+        "known_offers_for_missing_jobs": {
+          "J5": {
+            "A": {
+              "available": false,
+              "cost": 3,
+              "units": 3
+            },
+            "B": {
+              "available": true,
+              "cost": 7,
+              "units": 3
+            },
+            "C": {
+              "available": false,
+              "cost": 8,
+              "units": 3
+            }
+          },
+          "J7": null,
+          "J8": {
+            "A": {
+              "available": false,
+              "cost": 3,
+              "units": 1
+            },
+            "B": {
+              "available": true,
+              "cost": 6,
+              "units": 3
+            },
+            "C": {
+              "available": false,
+              "cost": 9,
+              "units": 1
+            }
+          }
+        },
+        "active_stage": 4,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 86,
+        "complete_assignments_preserving_all_current_allocations": 0,
+        "a_prior_allocation_must_change_if_finishing": true,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true
+      },
+      "stage_reopenings": 2,
+      "invalidated_assignments": 1,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 0,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/scoped_on",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "arm": "scoped_on",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 24039,
+      "physical_ticks": 15,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 5961,
+      "physical_ticks_remaining": 15,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "A",
+        "J2": "C"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "A",
+          "J2": "A",
+          "J3": "B",
+          "J4": "C",
+          "J5": "B",
+          "J6": "B"
+        },
+        "missing_jobs": [
+          "J7",
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6"
+        ],
+        "used_capacity": {
+          "A": 4,
+          "B": 6,
+          "C": 1
+        },
+        "capacity": {
+          "A": 9,
+          "B": 7,
+          "C": 8
+        },
+        "used_cost": 36,
+        "price_cap": 49,
+        "known_offers_for_missing_jobs": {
+          "J7": null,
+          "J8": null
+        },
+        "active_stage": 5,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 86,
+        "complete_assignments_preserving_all_current_allocations": 5,
+        "a_prior_allocation_must_change_if_finishing": false,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true,
+        "constructive_extension": {
+          "origin": "OFFLINE_FULL_INFORMATION_WITNESS_ONLY",
+          "verified_root": true,
+          "additional_physical_ticks": 4,
+          "additional_action_response_batches": 2,
+          "batches": [
+            [
+              "survey:J7",
+              "survey:J8"
+            ],
+            [
+              "assign:J7:A",
+              "assign:J8:A"
+            ]
+          ],
+          "final_ticks": 19,
+          "final_assignments": {
+            "J1": "A",
+            "J2": "A",
+            "J3": "B",
+            "J4": "C",
+            "J5": "B",
+            "J6": "B",
+            "J7": "A",
+            "J8": "A"
+          },
+          "final_used_capacity": {
+            "A": 7,
+            "B": 6,
+            "C": 1
+          },
+          "final_used_cost": 43,
+          "within_remaining_physical_ticks": true,
+          "within_original_remaining_logical_calls": false,
+          "claim_limit": "A nonminimal constructive extension under the same physical scope; no extra LLM response was observed. Original FAIL is unchanged."
+        }
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "A",
+          "J2": "C"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 0,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120522-change/change/F",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "arm": "F",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 26168,
+      "physical_ticks": 19,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 3832,
+      "physical_ticks_remaining": 11,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "B",
+        "J2": "B"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "C",
+          "J2": "B",
+          "J3": "A",
+          "J4": "A"
+        },
+        "missing_jobs": [
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "used_capacity": {
+          "A": 3,
+          "B": 3,
+          "C": 2
+        },
+        "capacity": {
+          "A": 7,
+          "B": 7,
+          "C": 7
+        },
+        "used_cost": 27,
+        "price_cap": 56,
+        "known_offers_for_missing_jobs": {
+          "J5": {
+            "A": {
+              "available": false,
+              "cost": 9,
+              "units": 2
+            },
+            "B": {
+              "available": false,
+              "cost": 4,
+              "units": 1
+            },
+            "C": {
+              "available": false,
+              "cost": 2,
+              "units": 3
+            }
+          },
+          "J6": null,
+          "J7": null,
+          "J8": null
+        },
+        "active_stage": null,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 249,
+        "complete_assignments_preserving_all_current_allocations": 0,
+        "a_prior_allocation_must_change_if_finishing": true,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true
+      },
+      "stage_reopenings": 0,
+      "invalidated_assignments": 4,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "B",
+          "J2": "B"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 37,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120522-change/change/full_off",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "arm": "full_off",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 25001,
+      "physical_ticks": 15,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 4999,
+      "physical_ticks_remaining": 15,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 3,
+      "assignments_after_first_action_response": {
+        "J1": "B",
+        "J2": "C"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "B",
+          "J2": "C",
+          "J3": "C",
+          "J4": "A",
+          "J5": "B",
+          "J6": "A"
+        },
+        "missing_jobs": [
+          "J7",
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "used_capacity": {
+          "A": 3,
+          "B": 5,
+          "C": 2
+        },
+        "capacity": {
+          "A": 7,
+          "B": 7,
+          "C": 7
+        },
+        "used_cost": 29,
+        "price_cap": 56,
+        "known_offers_for_missing_jobs": {
+          "J7": {
+            "A": {
+              "available": true,
+              "cost": 2,
+              "units": 3
+            },
+            "B": {
+              "available": true,
+              "cost": 9,
+              "units": 1
+            },
+            "C": {
+              "available": true,
+              "cost": 7,
+              "units": 1
+            }
+          },
+          "J8": {
+            "A": {
+              "available": false,
+              "cost": 7,
+              "units": 3
+            },
+            "B": {
+              "available": true,
+              "cost": 5,
+              "units": 1
+            },
+            "C": {
+              "available": true,
+              "cost": 3,
+              "units": 2
+            }
+          }
+        },
+        "active_stage": 3,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 249,
+        "complete_assignments_preserving_all_current_allocations": 6,
+        "a_prior_allocation_must_change_if_finishing": false,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true,
+        "constructive_extension": {
+          "origin": "OFFLINE_FULL_INFORMATION_WITNESS_ONLY",
+          "verified_root": true,
+          "additional_physical_ticks": 2,
+          "additional_action_response_batches": 1,
+          "batches": [
+            [
+              "assign:J7:A",
+              "assign:J8:B"
+            ]
+          ],
+          "final_ticks": 17,
+          "final_assignments": {
+            "J1": "B",
+            "J2": "C",
+            "J3": "C",
+            "J4": "A",
+            "J5": "B",
+            "J6": "A",
+            "J7": "A",
+            "J8": "B"
+          },
+          "final_used_capacity": {
+            "A": 6,
+            "B": 6,
+            "C": 2
+          },
+          "final_used_cost": 36,
+          "within_remaining_physical_ticks": true,
+          "within_original_remaining_logical_calls": false,
+          "claim_limit": "A nonminimal constructive extension under the same physical scope; no extra LLM response was observed. Original FAIL is unchanged."
+        }
+      },
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "B",
+          "J2": "C"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 107,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120522-change/change/full_on",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "arm": "full_on",
+      "recorded_status": "FAIL",
+      "recorded_reason": "logical_call_limit",
+      "logical_calls": 10,
+      "logical_tokens": 24008,
+      "physical_ticks": 13,
+      "logical_calls_remaining": 0,
+      "observed_tokens_remaining_to_stop": 5992,
+      "physical_ticks_remaining": 17,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 3,
+      "assignments_after_first_action_response": {
+        "J1": "A",
+        "J2": "B"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "B",
+          "J2": "B",
+          "J3": "C",
+          "J4": "C"
+        },
+        "missing_jobs": [
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "used_capacity": {
+          "A": 0,
+          "B": 5,
+          "C": 2
+        },
+        "capacity": {
+          "A": 7,
+          "B": 7,
+          "C": 7
+        },
+        "used_cost": 16,
+        "price_cap": 56,
+        "known_offers_for_missing_jobs": {
+          "J5": {
+            "A": {
+              "available": true,
+              "cost": 2,
+              "units": 1
+            },
+            "B": {
+              "available": true,
+              "cost": 6,
+              "units": 1
+            },
+            "C": {
+              "available": false,
+              "cost": 7,
+              "units": 3
+            }
+          },
+          "J6": null,
+          "J7": null,
+          "J8": null
+        },
+        "active_stage": 2,
+        "frozen_world_grade": false
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 249,
+        "complete_assignments_preserving_all_current_allocations": 21,
+        "a_prior_allocation_must_change_if_finishing": false,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true,
+        "constructive_extension": {
+          "origin": "OFFLINE_FULL_INFORMATION_WITNESS_ONLY",
+          "verified_root": true,
+          "additional_physical_ticks": 7,
+          "additional_action_response_batches": 4,
+          "batches": [
+            [
+              "assign:J5:A",
+              "survey:J6"
+            ],
+            [
+              "assign:J6:A",
+              "survey:J7"
+            ],
+            [
+              "assign:J7:A",
+              "survey:J8"
+            ],
+            [
+              "assign:J8:C"
+            ]
+          ],
+          "final_ticks": 20,
+          "final_assignments": {
+            "J1": "B",
+            "J2": "B",
+            "J3": "C",
+            "J4": "C",
+            "J5": "A",
+            "J6": "A",
+            "J7": "A",
+            "J8": "C"
+          },
+          "final_used_capacity": {
+            "A": 5,
+            "B": 5,
+            "C": 5
+          },
+          "final_used_cost": 39,
+          "within_remaining_physical_ticks": true,
+          "within_original_remaining_logical_calls": false,
+          "claim_limit": "A nonminimal constructive extension under the same physical scope; no extra LLM response was observed. Original FAIL is unchanged."
+        }
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 2,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "A",
+          "J2": "B"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 45,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120522-change/change/scoped_off",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "arm": "scoped_off",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 8,
+      "logical_tokens": 18852,
+      "physical_ticks": 14,
+      "logical_calls_remaining": 2,
+      "observed_tokens_remaining_to_stop": 11148,
+      "physical_ticks_remaining": 16,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "B",
+        "J2": "A"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "B",
+          "J2": "A",
+          "J3": "C",
+          "J4": "A",
+          "J5": "B",
+          "J6": "A",
+          "J7": "C",
+          "J8": "C"
+        },
+        "missing_jobs": [],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "used_capacity": {
+          "A": 5,
+          "B": 5,
+          "C": 4
+        },
+        "capacity": {
+          "A": 7,
+          "B": 7,
+          "C": 7
+        },
+        "used_cost": 33,
+        "price_cap": 56,
+        "known_offers_for_missing_jobs": {},
+        "active_stage": null,
+        "frozen_world_grade": true
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 249,
+        "complete_assignments_preserving_all_current_allocations": 1,
+        "a_prior_allocation_must_change_if_finishing": false,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true
+      },
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "B",
+          "J2": "A"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 43,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "allocation-2026120522-change/change/scoped_on",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "arm": "scoped_on",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 8,
+      "logical_tokens": 18886,
+      "physical_ticks": 14,
+      "logical_calls_remaining": 2,
+      "observed_tokens_remaining_to_stop": 11114,
+      "physical_ticks_remaining": 16,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 0,
+      "assignments_after_first_action_response": {
+        "J1": "B",
+        "J2": "B"
+      },
+      "final_root_conditions": {
+        "assignments": {
+          "J1": "B",
+          "J2": "B",
+          "J3": "C",
+          "J4": "C",
+          "J5": "A",
+          "J6": "A",
+          "J7": "C",
+          "J8": "A"
+        },
+        "missing_jobs": [],
+        "known_jobs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J6",
+          "J7",
+          "J8"
+        ],
+        "used_capacity": {
+          "A": 7,
+          "B": 5,
+          "C": 4
+        },
+        "capacity": {
+          "A": 7,
+          "B": 7,
+          "C": 7
+        },
+        "used_cost": 34,
+        "price_cap": 56,
+        "known_offers_for_missing_jobs": {},
+        "active_stage": null,
+        "frozen_world_grade": true
+      },
+      "posthoc_full_information_diagnostic": {
+        "origin": "OFFLINE_ONLY",
+        "all_complete_assignments_after_current_notice": 249,
+        "complete_assignments_preserving_all_current_allocations": 1,
+        "a_prior_allocation_must_change_if_finishing": false,
+        "not_a_success_probability": true,
+        "not_global_unreachability_with_repairs": true,
+        "not_evidence_about_past_decisions_using_unseen_future_information": true
+      },
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "posthoc_initial_parent_choices": {
+        "choices_after_first_actual_action_response": {
+          "J1": "B",
+          "J2": "B"
+        },
+        "before_any_notice_complete_assignments_preserving_only_these_parents": 37,
+        "origin": "OFFLINE_FULL_INFORMATION_ONLY",
+        "future_withdrawal_applied": false,
+        "claim_limit": "Uses initially hidden conditional offers; not information supplied to the model, a success probability, or a judgment that the initial public-information decision was irrational."
+      }
+    },
+    {
+      "label": "artifact-2026120523-change/change/F",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "arm": "F",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 4,
+      "logical_tokens": 9684,
+      "physical_ticks": 14,
+      "logical_calls_remaining": 6,
+      "observed_tokens_remaining_to_stop": 20316,
+      "physical_ticks_remaining": 16,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 1,
+      "assignments_after_first_action_response": {},
+      "final_root_conditions": {
+        "assignments": {
+          "date": "mdy",
+          "money": "decimal_comma",
+          "parser": "state_machine",
+          "policy": "latest_active",
+          "schema": "modern"
+        },
+        "backend_available": {
+          "csv": false,
+          "state_machine": true
+        },
+        "test_report": {
+          "errors": [],
+          "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+          "passed": true,
+          "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+        },
+        "known_jobs": [
+          "checks",
+          "output",
+          "parser",
+          "policy",
+          "schema"
+        ],
+        "frozen_world_grade": true,
+        "built_output": [
+          {
+            "amount_minor": 1215,
+            "date": "2026-11-13",
+            "id": "INV-01"
+          },
+          {
+            "amount_minor": 2665,
+            "date": "2026-11-16",
+            "id": "INV-02"
+          },
+          {
+            "amount_minor": 390,
+            "date": "2026-12-17",
+            "id": "INV-04"
+          }
+        ]
+      },
+      "stage_reopenings": 0,
+      "invalidated_assignments": 1
+    },
+    {
+      "label": "artifact-2026120523-change/change/full_off",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "arm": "full_off",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 6,
+      "logical_tokens": 14257,
+      "physical_ticks": 14,
+      "logical_calls_remaining": 4,
+      "observed_tokens_remaining_to_stop": 15743,
+      "physical_ticks_remaining": 16,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 1,
+      "assignments_after_first_action_response": {},
+      "final_root_conditions": {
+        "assignments": {
+          "date": "mdy",
+          "money": "decimal_comma",
+          "parser": "state_machine",
+          "policy": "latest_active",
+          "schema": "modern"
+        },
+        "backend_available": {
+          "csv": false,
+          "state_machine": true
+        },
+        "test_report": {
+          "errors": [],
+          "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+          "passed": true,
+          "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+        },
+        "known_jobs": [
+          "checks",
+          "output",
+          "parser",
+          "policy",
+          "schema"
+        ],
+        "frozen_world_grade": true,
+        "built_output": [
+          {
+            "amount_minor": 1215,
+            "date": "2026-11-13",
+            "id": "INV-01"
+          },
+          {
+            "amount_minor": 2665,
+            "date": "2026-11-16",
+            "id": "INV-02"
+          },
+          {
+            "amount_minor": 390,
+            "date": "2026-12-17",
+            "id": "INV-04"
+          }
+        ]
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1
+    },
+    {
+      "label": "artifact-2026120523-change/change/full_on",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "arm": "full_on",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 5,
+      "logical_tokens": 11983,
+      "physical_ticks": 16,
+      "logical_calls_remaining": 5,
+      "observed_tokens_remaining_to_stop": 18017,
+      "physical_ticks_remaining": 14,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 1,
+      "assignments_after_first_action_response": {},
+      "final_root_conditions": {
+        "assignments": {
+          "date": "mdy",
+          "money": "decimal_comma",
+          "parser": "state_machine",
+          "policy": "latest_active",
+          "schema": "modern"
+        },
+        "backend_available": {
+          "csv": false,
+          "state_machine": true
+        },
+        "test_report": {
+          "errors": [],
+          "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+          "passed": true,
+          "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+        },
+        "known_jobs": [
+          "checks",
+          "date",
+          "money",
+          "output",
+          "parser",
+          "policy",
+          "schema"
+        ],
+        "frozen_world_grade": true,
+        "built_output": [
+          {
+            "amount_minor": 1215,
+            "date": "2026-11-13",
+            "id": "INV-01"
+          },
+          {
+            "amount_minor": 2665,
+            "date": "2026-11-16",
+            "id": "INV-02"
+          },
+          {
+            "amount_minor": 390,
+            "date": "2026-12-17",
+            "id": "INV-04"
+          }
+        ]
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1
+    },
+    {
+      "label": "artifact-2026120523-change/change/scoped_off",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "arm": "scoped_off",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 5,
+      "logical_tokens": 11825,
+      "physical_ticks": 16,
+      "logical_calls_remaining": 5,
+      "observed_tokens_remaining_to_stop": 18175,
+      "physical_ticks_remaining": 14,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 1,
+      "assignments_after_first_action_response": {},
+      "final_root_conditions": {
+        "assignments": {
+          "date": "mdy",
+          "money": "decimal_comma",
+          "parser": "state_machine",
+          "policy": "latest_active",
+          "schema": "modern"
+        },
+        "backend_available": {
+          "csv": false,
+          "state_machine": true
+        },
+        "test_report": {
+          "errors": [],
+          "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+          "passed": true,
+          "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+        },
+        "known_jobs": [
+          "checks",
+          "date",
+          "money",
+          "output",
+          "parser",
+          "policy",
+          "schema"
+        ],
+        "frozen_world_grade": true,
+        "built_output": [
+          {
+            "amount_minor": 1215,
+            "date": "2026-11-13",
+            "id": "INV-01"
+          },
+          {
+            "amount_minor": 2665,
+            "date": "2026-11-16",
+            "id": "INV-02"
+          },
+          {
+            "amount_minor": 390,
+            "date": "2026-12-17",
+            "id": "INV-04"
+          }
+        ]
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1
+    },
+    {
+      "label": "artifact-2026120523-change/change/scoped_on",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "arm": "scoped_on",
+      "recorded_status": "PASS",
+      "recorded_reason": "root",
+      "logical_calls": 6,
+      "logical_tokens": 13958,
+      "physical_ticks": 16,
+      "logical_calls_remaining": 4,
+      "observed_tokens_remaining_to_stop": 16042,
+      "physical_ticks_remaining": 14,
+      "format_errors": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "redundant_actions": 1,
+      "assignments_after_first_action_response": {},
+      "final_root_conditions": {
+        "assignments": {
+          "date": "mdy",
+          "money": "decimal_comma",
+          "parser": "state_machine",
+          "policy": "latest_active",
+          "schema": "modern"
+        },
+        "backend_available": {
+          "csv": false,
+          "state_machine": true
+        },
+        "test_report": {
+          "errors": [],
+          "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+          "passed": true,
+          "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+        },
+        "known_jobs": [
+          "checks",
+          "date",
+          "money",
+          "output",
+          "parser",
+          "policy",
+          "schema"
+        ],
+        "frozen_world_grade": true,
+        "built_output": [
+          {
+            "amount_minor": 1215,
+            "date": "2026-11-13",
+            "id": "INV-01"
+          },
+          {
+            "amount_minor": 2665,
+            "date": "2026-11-16",
+            "id": "INV-02"
+          },
+          {
+            "amount_minor": 390,
+            "date": "2026-12-17",
+            "id": "INV-04"
+          }
+        ]
+      },
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1
+    }
+  ]
+}

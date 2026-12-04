@@ -9,9 +9,9 @@
 
 | 文書 | 用途 |
 |---|---|
-| [次期研究・実験計画（検討案）](experiment_plan_next_ja.md) | 未使用課題の比較、自己生成構造の適応、因果機構分離。未承認・未実施 |
+| [当時の次期研究・実験計画（検討案）](experiment_plan_next_ja.md) | 歴史的草案。後続のv0.3とfactorialで実装・実行。確定仕様は各凍結版を参照 |
 | [研究の現在地・未解決点 — 2026-12-05](research_status_ja.md) | 現行研究の成果・未解決点・全証拠の位置づけ |
-| [Goal progression結果](../experiments/goal-progression/README.md) | v0.1/v0.2実測結果と保存記録 |
+| [Goal progression結果](../experiments/goal-progression/README.md) | factorial、v0.3、旧v0.1/v0.2の実測結果と保存記録 |
 | [Controlled Recovery構築・起動状況 — 2026-11-27](recovery_pilot_status_20261127_ja.md) | 新基盤の検証、実APIの期限切れキーによる停止、証拠と再開手順 |
 | [旧method結果 — 2026-11-26](results_20261126_ja.md) | 実行済みのStudy・Scale・Reliability、初期Hermesの結果と主張の範囲 |
 | [考察整理 — 2026-11-26](discussion_20261126_ja.md) | 観測事実、原因候補、未検証の仮説を区別する |
@@ -78,5 +78,8 @@ Hermesのnative `/goal`・Kanbanへの統合や、OpenCode経路の実証結果�
 [リポジトリの入口へ戻る](../README.md)
 
 ## 最新の実験結果
+
+[factorial：候補表示と実行ゲートの切り分け](../experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)。
+113実API要求、全15行を完了。表示条件に沿った成功差1課題、実際のゲート拒否0、一般的優位性は未確定。
 
 [v0.3：自己生成した具体目標の認識・改訂・実完遂と、主比較の負の結果](../experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)。119実API要求。原データ・装置の仕様伝達不足・未解決点を含む。

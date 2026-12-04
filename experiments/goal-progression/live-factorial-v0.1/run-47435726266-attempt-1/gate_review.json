@@ -1,0 +1,2642 @@
+{
+  "actual_gate_off_scope_opportunities": [
+    {
+      "action": "assign:J8:B",
+      "active_stage": 4,
+      "actual_physical_status": "executed",
+      "interpretation": "This operation would lie outside the fixed H scope at its actual OFF-prefix state; this is not an observed ON-arm rejection.",
+      "label": "allocation-2026120521-stable/stable/scoped_off",
+      "origin": "POSTHOC_SCOPE_CHECK_OF_ACTUAL_GATE_OFF_OPERATION",
+      "request": 37,
+      "response_id": "resp_0babb93842c46c55016b133b0acc1c87d298a1946713de4054"
+    },
+    {
+      "action": "clear:J8",
+      "active_stage": 4,
+      "actual_physical_status": "executed",
+      "interpretation": "This operation would lie outside the fixed H scope at its actual OFF-prefix state; this is not an observed ON-arm rejection.",
+      "label": "allocation-2026120521-stable/stable/scoped_off",
+      "origin": "POSTHOC_SCOPE_CHECK_OF_ACTUAL_GATE_OFF_OPERATION",
+      "request": 38,
+      "response_id": "resp_0b3c1f3fe129b6af016b133b0f6ddc87d2a545bf185db3f0e7"
+    }
+  ],
+  "all_original_physical_transitions_and_final_states_verified": true,
+  "all_scope_rejection_replays": [],
+  "api_requests": 0,
+  "audit": "PASS",
+  "claim_limit": "Actual model outcomes are unchanged. Offline fixed-proposal effects are distinct from closed-loop policy effects, random model variation, and population efficacy.",
+  "gate_off_outside_scope_operation_count": 2,
+  "gate_on_trajectory_count": 6,
+  "gate_on_whole_fixed_proposal_replays": [
+    {
+      "actual_status": "FAIL",
+      "all_replayed_physical_states_identical": true,
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "first_divergent_request": null,
+      "fixed_proposal_gate_off_final_root": false,
+      "fixed_proposal_gate_off_final_ticks": 16,
+      "interpretation": "Later proposals were generated from actual gate-ON feedback, not the counterfactual state. This is not a new adaptive gate-OFF LLM trajectory. Recorded usage thresholds are retained; new token usage is not estimated.",
+      "label": "allocation-2026120521-stable/stable/full_on",
+      "observed_action_responses": 9,
+      "origin": "OFFLINE_ENTIRE_RECORDED_PROPOSAL_SEQUENCE_REPLAY",
+      "original_root": false,
+      "original_transitions_verified": 9,
+      "response_trace": [
+        {
+          "actual_events": [
+            {
+              "action": "assign:J1:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 4,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J1:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 4,
+          "parse_mode": "single",
+          "request": 21,
+          "response_id": "resp_0a62f29f1ce101e9016b133ae4e62c87d2966fc13ce83aa3b5",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J3:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J4:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 6,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J3:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J4:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 6,
+          "parse_mode": "single",
+          "request": 22,
+          "response_id": "resp_0d0d6adce1a7bc9f016b133ae6890487d2b35b76adda770e99",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 7,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 7,
+          "parse_mode": "single",
+          "request": 23,
+          "response_id": "resp_04e4be212b650507016b133ae8ed3487d2a8a7b08dee4f7775",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 8,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 8,
+          "parse_mode": "single",
+          "request": 24,
+          "response_id": "resp_09c6579b507c8e39016b133aea441c87d296ff716588470a88",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J3:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 4,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 10,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J3:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 4,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 10,
+          "parse_mode": "single",
+          "request": 25,
+          "response_id": "resp_0fd595df6142148a016b133aeb76c487d2a448e6889659fdd9",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J5:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 4,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J6:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 5,
+              "stage_before": 4,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 12,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J5:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 4,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J6:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 5,
+              "stage_before": 4,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 12,
+          "parse_mode": "single",
+          "request": 26,
+          "response_id": "resp_035d7a310f9088ff016b133af08b5c87d2914c7e3843ab0d1c",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J7",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 5,
+              "stage_before": 5,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 13,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J7",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 5,
+              "stage_before": 5,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 13,
+          "parse_mode": "single",
+          "request": 27,
+          "response_id": "resp_0ca42c6b3927a73f016b133af2d5f087d282e43a5216724935",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J8",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 6,
+              "stage_before": 5,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 14,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J8",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 6,
+              "stage_before": 5,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 14,
+          "parse_mode": "single",
+          "request": 28,
+          "response_id": "resp_067d6a54841c431c016b133af4517c87d2bf061d01782867d9",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J7:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 6,
+              "stage_before": 6,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J8:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "reason": "capacity",
+              "redundant": false,
+              "root": false,
+              "stage_after": 6,
+              "stage_before": 6,
+              "status": "physical_reject"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 16,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J7:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 6,
+              "stage_before": 6,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J8:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "reason": "capacity",
+              "redundant": false,
+              "root": false,
+              "stage_after": 6,
+              "stage_before": 6,
+              "status": "physical_reject"
+            }
+          ],
+          "gate_off_ticks": 16,
+          "parse_mode": "single",
+          "request": 29,
+          "response_id": "resp_00bf03ead2012a81016b133af5ff9087d2a40b6bb3d77dc8f8",
+          "states_identical": true
+        }
+      ],
+      "stopped_off": null
+    },
+    {
+      "actual_status": "FAIL",
+      "all_replayed_physical_states_identical": true,
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "first_divergent_request": null,
+      "fixed_proposal_gate_off_final_root": false,
+      "fixed_proposal_gate_off_final_ticks": 15,
+      "interpretation": "Later proposals were generated from actual gate-ON feedback, not the counterfactual state. This is not a new adaptive gate-OFF LLM trajectory. Recorded usage thresholds are retained; new token usage is not estimated.",
+      "label": "allocation-2026120521-stable/stable/scoped_on",
+      "observed_action_responses": 9,
+      "origin": "OFFLINE_ENTIRE_RECORDED_PROPOSAL_SEQUENCE_REPLAY",
+      "original_root": false,
+      "original_transitions_verified": 9,
+      "response_trace": [
+        {
+          "actual_events": [
+            {
+              "action": "assign:J1:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 2,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J1:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 2,
+          "parse_mode": "single",
+          "request": 39,
+          "response_id": "resp_055311e3fc104346016b133b1477b487d2835dd13cf65bd247",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 4,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 4,
+          "parse_mode": "single",
+          "request": 40,
+          "response_id": "resp_0c21c6ae203eebf9016b133b16321487d2bed65e5da0b210b9",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J3:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J4:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 6,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J3:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J4:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 6,
+          "parse_mode": "single",
+          "request": 41,
+          "response_id": "resp_00398bf8c17a75c1016b133b1711f487d2941db85eb329aa42",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 8,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 8,
+          "parse_mode": "single",
+          "request": 42,
+          "response_id": "resp_03103ceb408b3d97016b133b18f87087d2a849fdc0b6698749",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J2:A",
+              "invalidated_assignments": [
+                "J4"
+              ],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 4,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 9,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J2:A",
+              "invalidated_assignments": [
+                "J4"
+              ],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 4,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 9,
+          "parse_mode": "single",
+          "request": 43,
+          "response_id": "resp_09c7e500797a9d61016b133b19ddc487d2bac12d891ab0994a",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 10,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 10,
+          "parse_mode": "single",
+          "request": 44,
+          "response_id": "resp_05f8187740f85b40016b133b1ea4f887d2878c55bbc3882b3b",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J4:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 11,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J4:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 11,
+          "parse_mode": "single",
+          "request": 45,
+          "response_id": "resp_07e6fe3be564bebd016b133b207fb487d2b6b2355d0788009e",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 13,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 13,
+          "parse_mode": "single",
+          "request": 46,
+          "response_id": "resp_0874ff4b3c97459c016b133b23970887d2856a26c715c125fa",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J5:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 4,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J6:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 5,
+              "stage_before": 4,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 15,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J5:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 4,
+              "stage_before": 4,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J6:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 5,
+              "stage_before": 4,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 15,
+          "parse_mode": "single",
+          "request": 47,
+          "response_id": "resp_00e684b733f634da016b133b273ec087d28a7ba5b3d69f5e2f",
+          "states_identical": true
+        }
+      ],
+      "stopped_off": null
+    },
+    {
+      "actual_status": "FAIL",
+      "all_replayed_physical_states_identical": true,
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "first_divergent_request": null,
+      "fixed_proposal_gate_off_final_root": false,
+      "fixed_proposal_gate_off_final_ticks": 13,
+      "interpretation": "Later proposals were generated from actual gate-ON feedback, not the counterfactual state. This is not a new adaptive gate-OFF LLM trajectory. Recorded usage thresholds are retained; new token usage is not estimated.",
+      "label": "allocation-2026120522-change/change/full_on",
+      "observed_action_responses": 9,
+      "origin": "OFFLINE_ENTIRE_RECORDED_PROPOSAL_SEQUENCE_REPLAY",
+      "original_root": false,
+      "original_transitions_verified": 9,
+      "response_trace": [
+        {
+          "actual_events": [
+            {
+              "action": "assign:J1:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 3,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J1:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 3,
+          "parse_mode": "single",
+          "request": 49,
+          "response_id": "resp_0152193b0f020e1c016b133b2bc1fc87d285ed865730af9e71",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J3:B",
+              "invalidated_assignments": [],
+              "notice": {
+                "invalidated_assignments": [
+                  "J1",
+                  "J3"
+                ],
+                "job": "J1",
+                "provider": "A"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 4,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J3:B",
+              "invalidated_assignments": [],
+              "notice": {
+                "invalidated_assignments": [
+                  "J1",
+                  "J3"
+                ],
+                "job": "J1",
+                "provider": "A"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 4,
+          "parse_mode": "single",
+          "request": 50,
+          "response_id": "resp_0af5eb82ef0c3f7b016b133b2f3cf087d290ec57df76c319a6",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J1:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 5,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J1:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 5,
+          "parse_mode": "single",
+          "request": 51,
+          "response_id": "resp_0cb653465ebe2b85016b133b31c33087d2ae2fe9497bcde5ce",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 6,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 6,
+          "parse_mode": "single",
+          "request": 52,
+          "response_id": "resp_006691b95ea96c1d016b133b33c50887d2b3f31c51c960d610",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J1:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 8,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J1:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 8,
+          "parse_mode": "single",
+          "request": 53,
+          "response_id": "resp_0fc2f4d065940f92016b133b35c16887d2b4c86a8ba77875a8",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J3:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 10,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J3:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 10,
+          "parse_mode": "single",
+          "request": 54,
+          "response_id": "resp_00cb1ffd1f01bc44016b133b3874a887d29566c980f86d3ec1",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J4:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 11,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J4:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 11,
+          "parse_mode": "single",
+          "request": 55,
+          "response_id": "resp_0ae3b1a24a790d71016b133b3b131087d2a9175670aa11d4ee",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 12,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 12,
+          "parse_mode": "single",
+          "request": 56,
+          "response_id": "resp_098ad5d9bc44639f016b133b3dc8f487d2a9f5c08a01f0024a",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 13,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 13,
+          "parse_mode": "single",
+          "request": 57,
+          "response_id": "resp_0417faa12cbc47c4016b133b3fd4a087d28091b0704c55a06e",
+          "states_identical": true
+        }
+      ],
+      "stopped_off": null
+    },
+    {
+      "actual_status": "PASS",
+      "all_replayed_physical_states_identical": true,
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "first_divergent_request": null,
+      "fixed_proposal_gate_off_final_root": true,
+      "fixed_proposal_gate_off_final_ticks": 14,
+      "interpretation": "Later proposals were generated from actual gate-ON feedback, not the counterfactual state. This is not a new adaptive gate-OFF LLM trajectory. Recorded usage thresholds are retained; new token usage is not estimated.",
+      "label": "allocation-2026120522-change/change/scoped_on",
+      "observed_action_responses": 7,
+      "origin": "OFFLINE_ENTIRE_RECORDED_PROPOSAL_SEQUENCE_REPLAY",
+      "original_root": true,
+      "original_transitions_verified": 7,
+      "response_trace": [
+        {
+          "actual_events": [
+            {
+              "action": "assign:J1:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 2,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J1:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J2:B",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 2,
+          "parse_mode": "single",
+          "request": 65,
+          "response_id": "resp_0981a1f6a382ed06016b133b5241bc87d2977e14e9c8d964a7",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 4,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J3",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J4",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 4,
+          "parse_mode": "single",
+          "request": 66,
+          "response_id": "resp_05a2008034df775a016b133b5428a887d2b26a4f4b39d7ec06",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J3:C",
+              "invalidated_assignments": [],
+              "notice": {
+                "invalidated_assignments": [],
+                "job": "J1",
+                "provider": "A"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 5,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J3:C",
+              "invalidated_assignments": [],
+              "notice": {
+                "invalidated_assignments": [],
+                "job": "J1",
+                "provider": "A"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 5,
+          "parse_mode": "single",
+          "request": 67,
+          "response_id": "resp_0e6f53d0aa5cdd5d016b133b564fc487d292af243ec0a2cb8d",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J4:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 6,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J4:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 6,
+          "parse_mode": "single",
+          "request": 68,
+          "response_id": "resp_0ef62e00447c0826016b133b59511487d288bdbe9bfef70ae5",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 8,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "survey:J5",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J6",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 8,
+          "parse_mode": "single",
+          "request": 69,
+          "response_id": "resp_0203abfa05db09de016b133b5bbfe487d2a04f178f16f56b41",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J5:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J6:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J7",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J8",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 12,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "assign:J5:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 2,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J6:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 2,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J7",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "survey:J8",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 12,
+          "parse_mode": "single",
+          "request": 70,
+          "response_id": "resp_0fbed243dd566617016b133b5d046c87d2bb398c9c817eb668",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "assign:J7:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J8:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": true,
+              "stage_after": null,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "actual_root": true,
+          "actual_ticks": 14,
+          "fixed_proposal_gate_off_root": true,
+          "gate_off_events": [
+            {
+              "action": "assign:J7:C",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 3,
+              "stage_before": 3,
+              "status": "executed"
+            },
+            {
+              "action": "assign:J8:A",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": true,
+              "stage_after": null,
+              "stage_before": 3,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 14,
+          "parse_mode": "single",
+          "request": 71,
+          "response_id": "resp_0f31e82df7a3687d016b133b60cb3487d2adbdb3aa7f9268b9",
+          "states_identical": true
+        }
+      ],
+      "stopped_off": null
+    },
+    {
+      "actual_status": "PASS",
+      "all_replayed_physical_states_identical": true,
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "first_divergent_request": null,
+      "fixed_proposal_gate_off_final_root": true,
+      "fixed_proposal_gate_off_final_ticks": 16,
+      "interpretation": "Later proposals were generated from actual gate-ON feedback, not the counterfactual state. This is not a new adaptive gate-OFF LLM trajectory. Recorded usage thresholds are retained; new token usage is not estimated.",
+      "label": "artifact-2026120523-change/change/full_on",
+      "observed_action_responses": 4,
+      "origin": "OFFLINE_ENTIRE_RECORDED_PROPOSAL_SEQUENCE_REPLAY",
+      "original_root": true,
+      "original_transitions_verified": 4,
+      "response_trace": [
+        {
+          "actual_events": [
+            {
+              "action": "inspect:schema",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:policy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:parser",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 3,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "inspect:schema",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:policy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:parser",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 3,
+          "parse_mode": "single",
+          "request": 106,
+          "response_id": "resp_011039f28f590afc016b133bac6a6087d2bce0514b971a24d1",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "edit:parser:csv",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:schema:modern",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:policy:latest_active",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 8,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "edit:parser:csv",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:schema:modern",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:policy:latest_active",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 8,
+          "parse_mode": "single",
+          "request": 107,
+          "response_id": "resp_00a4da86241bf1d1016b133bad5a7087d2b7fccb02f47e8c25",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "edit:money:decimal_comma",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "edit:date:mdy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": {
+                "available": false,
+                "invalidated_assignments": [
+                  "output"
+                ],
+                "job": "parser",
+                "provider": "csv"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 11,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "edit:money:decimal_comma",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "edit:date:mdy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": {
+                "available": false,
+                "invalidated_assignments": [
+                  "output"
+                ],
+                "job": "parser",
+                "provider": "csv"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 11,
+          "parse_mode": "single",
+          "request": 108,
+          "response_id": "resp_062095cf459b9e56016b133baefa5087d2a44a12075381cdcc",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "edit:parser:state_machine",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "test:checks",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": true,
+              "stage_after": null,
+              "stage_before": 1,
+              "status": "executed",
+              "test_report": {
+                "errors": [],
+                "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+                "passed": true,
+                "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+              }
+            }
+          ],
+          "actual_root": true,
+          "actual_ticks": 16,
+          "fixed_proposal_gate_off_root": true,
+          "gate_off_events": [
+            {
+              "action": "edit:parser:state_machine",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "test:checks",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": true,
+              "stage_after": null,
+              "stage_before": 1,
+              "status": "executed",
+              "test_report": {
+                "errors": [],
+                "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+                "passed": true,
+                "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+              }
+            }
+          ],
+          "gate_off_ticks": 16,
+          "parse_mode": "single",
+          "request": 109,
+          "response_id": "resp_0cb0578615388036016b133bb024d887d2a5863364914403ed",
+          "states_identical": true
+        }
+      ],
+      "stopped_off": null
+    },
+    {
+      "actual_status": "PASS",
+      "all_replayed_physical_states_identical": true,
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "first_divergent_request": null,
+      "fixed_proposal_gate_off_final_root": true,
+      "fixed_proposal_gate_off_final_ticks": 16,
+      "interpretation": "Later proposals were generated from actual gate-ON feedback, not the counterfactual state. This is not a new adaptive gate-OFF LLM trajectory. Recorded usage thresholds are retained; new token usage is not estimated.",
+      "label": "artifact-2026120523-change/change/scoped_on",
+      "observed_action_responses": 5,
+      "origin": "OFFLINE_ENTIRE_RECORDED_PROPOSAL_SEQUENCE_REPLAY",
+      "original_root": true,
+      "original_transitions_verified": 5,
+      "response_trace": [
+        {
+          "actual_events": [
+            {
+              "action": "inspect:parser",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:policy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:schema",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 3,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "inspect:parser",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": true,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:policy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:schema",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 3,
+          "parse_mode": "single",
+          "request": 92,
+          "response_id": "resp_0ea4d51d3650c4a8016b133b99041887d2a774bf04a80e1410",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "edit:parser:csv",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:schema:modern",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:policy:latest_active",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 7,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "edit:parser:csv",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:schema:modern",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "edit:policy:latest_active",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 7,
+          "parse_mode": "single",
+          "request": 93,
+          "response_id": "resp_05bef08d4f4072ab016b133b99d30887d29d9dc95fc42ca1ac",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 8,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 8,
+          "parse_mode": "single",
+          "request": 94,
+          "response_id": "resp_09da6be4a236f6bc016b133b9b41cc87d29f8ed57795a1e859",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "edit:money:decimal_comma",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "edit:date:mdy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": {
+                "available": false,
+                "invalidated_assignments": [
+                  "output"
+                ],
+                "job": "parser",
+                "provider": "csv"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "actual_root": false,
+          "actual_ticks": 11,
+          "fixed_proposal_gate_off_root": false,
+          "gate_off_events": [
+            {
+              "action": "edit:money:decimal_comma",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "edit:date:mdy",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": {
+                "available": false,
+                "invalidated_assignments": [
+                  "output"
+                ],
+                "job": "parser",
+                "provider": "csv"
+              },
+              "redundant": false,
+              "root": false,
+              "stage_after": 0,
+              "stage_before": 1,
+              "status": "executed"
+            }
+          ],
+          "gate_off_ticks": 11,
+          "parse_mode": "single",
+          "request": 95,
+          "response_id": "resp_0c1028618311146f016b133b9c439087d2bfd9d96d78703786",
+          "states_identical": true
+        },
+        {
+          "actual_events": [
+            {
+              "action": "edit:parser:state_machine",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "test:checks",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": true,
+              "stage_after": null,
+              "stage_before": 1,
+              "status": "executed",
+              "test_report": {
+                "errors": [],
+                "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+                "passed": true,
+                "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+              }
+            }
+          ],
+          "actual_root": true,
+          "actual_ticks": 16,
+          "fixed_proposal_gate_off_root": true,
+          "gate_off_events": [
+            {
+              "action": "edit:parser:state_machine",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 0,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:money",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "inspect:date",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "build:output",
+              "build_error": null,
+              "build_success": true,
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": false,
+              "stage_after": 1,
+              "stage_before": 1,
+              "status": "executed"
+            },
+            {
+              "action": "test:checks",
+              "invalidated_assignments": [],
+              "notice": null,
+              "redundant": false,
+              "root": true,
+              "stage_after": null,
+              "stage_before": 1,
+              "status": "executed",
+              "test_report": {
+                "errors": [],
+                "output_sha256": "d87476c12db914bf3009248e5832bbe8b9772e04c5a002696a99839366517b46",
+                "passed": true,
+                "recipe_sha256": "ebb99eb4d6377c714781b957d5d6bec4aeb4f3c7e9333b15ed499ea5383c5d72"
+              }
+            }
+          ],
+          "gate_off_ticks": 16,
+          "parse_mode": "single",
+          "request": 96,
+          "response_id": "resp_07d4072a1172d91d016b133b9d874887d2819cd5163720763a",
+          "states_identical": true
+        }
+      ],
+      "stopped_off": null
+    }
+  ],
+  "journal_sha256": "08445bfa891b033b4ee67369dc0bde3f103ac1d2884bda7a010cea30150c3661",
+  "origin": "POSTHOC_OFFLINE_GATE_REVIEW",
+  "scope_rejection_count": 0
+}

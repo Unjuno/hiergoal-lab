@@ -1,0 +1,11 @@
+{
+  "audit": "PASS",
+  "api_requests": 0,
+  "requests_replayed": 113,
+  "schedule_completed": true,
+  "task_artifacts_verified": 25,
+  "observed_models": [
+    "gpt-6-luna"
+  ],
+  "scope": "Full semantic replay and saved artifact equality; not independent provider attestation."
+}

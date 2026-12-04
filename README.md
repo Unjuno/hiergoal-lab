@@ -15,52 +15,64 @@ of invalid actions. Earlier negative and incomplete results remain part of the e
 ## Current findings — 2026-12-05 JST
 
 **Start with [研究の現在地・未解決点 (Japanese)](docs/research_status_ja.md).**
+The authorized experiment series is complete: 119 actual OpenAI Responses requests
+in v0.3 and 113 in the subsequent factorial study, all gpt-6-luna / low. Total usage
+was 232 requests and 562,245 tokens. Different protocols are not pooled as a success rate.
 
-The latest [v0.3 experiment](experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)
-completed 119 actual OpenAI Responses requests with gpt-6-luna / low, using 274,371
-tokens. All 32 assigned slots were retained: 17 PASS, 7 FAIL, 8 NOT_RUN. The eight
-NOT_RUN continuations had no eligible concrete commitment in their two shared
-prefixes; they are not recognition failures. Raw responses, source hashes, task
-artifacts, semantic replay and separate reviews are archived.
+### Display and enforcement separated
 
-**A bounded adaptation chain was observed:** under a representation that required
-one model-chosen concrete commitment, Luna chose a CSV parser goal, recognized its
-public withdrawal without a separate diagnostic question, changed the goal predicate
-to an available parser, and completed the actual data artifact and independent test.
-The fixed controller also recognized the conflict, but its actual goal structure
-prevented the alternative. In the allocation domain, an appropriate revision was
-observed but the trajectory exhausted its six continuation requests before completion.
-These are conditional mechanism observations, not general superiority over free action.
+The [factorial follow-up](experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)
+crossed full/scoped action suggestions with gate OFF/ON on three new tasks, plus a
+root-only F baseline. All physical action names remained visible. All 15 assignments
+finished: 7 PASS and 8 FAIL, with every failure reaching its ten-call limit.
 
-| Main comparison | PASS / assigned | Finding |
-| --- | ---: | --- |
-| F: root-only | 4 / 4 | Completed every main task |
-| P: advisory stages | 3 / 4 | One shared initial-plan rejection |
-| H: enforced fixed stages | 3 / 4 | Same shared rejection; no success gain over P |
-| D: adaptive stages | 3 / 4 | Same shared rejection; no main structural revisions |
+| Task | F | Full, gate OFF | Full, gate ON | Scoped, gate OFF | Scoped, gate ON |
+| --- | --- | --- | --- | --- | --- |
+| Allocation, stable | FAIL | FAIL | FAIL | FAIL | FAIL |
+| Allocation, change | FAIL | FAIL | FAIL | PASS | PASS |
+| Artifact, change | PASS | PASS | PASS | PASS | PASS |
 
-The rejected plan repeated predicates in its final stage. **The apparatus enforced
-a global uniqueness rule without stating it in the model-facing instructions.**
-The three failures share one planning response and zero execution ticks; they are
-not three independent hierarchy-execution failures. Their original labels remain.
-Across the other three blocks, all methods succeeded and D used more logical calls
-and tokens than F. A separate replay of one actual proposal showed a hierarchical
-gate preventing a valid build because intermediate goals demanded an inspection cache
-that the root contract did not require. That replay is offline, not a new LLM trial.
+**There were zero scope rejections.** Replaying all 43 action responses from the six
+gate-ON trajectories with only enforcement removed gave identical physical states,
+root outcomes and ticks. The observed success difference cannot be explained by
+actual gate blocking on those histories. Scoped presentation shows a benefit candidate
+on one task; independent model draws, three shared task blocks and partial fixed
+ordering do not establish a general causal effect or general superiority.
 
-No general efficacy claim is established. The optional-specificity B plans did not
-expose a concrete goal to withdrawal; the successful adaptation example belongs to
-the explicitly elicited-specificity condition. Earlier [v0.2 results](experiments/goal-progression/live-v0.2/run-47392851630-attempt-1/README_ja.md)
-and the [25-request isolation follow-up](experiments/goal-progression/live-isolation-v0.1/run-47418268351-attempt-1/README_ja.md)
-remain unchanged, including their negative, censored and unexecuted outcomes.
+The prior unstated global predicate-uniqueness rule was disclosed in this new version,
+along with the artifact predicates' inspection-cache requirement. All three new plans
+were valid. Old sources and failures remain unchanged; the new outcomes do not isolate
+the causal effect of that wording change.
+
+### A bounded self-generated adaptation chain was observed
+
+In [v0.3](experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md),
+under a representation requiring one model-chosen concrete commitment, Luna chose a
+CSV parser goal, recognized its public withdrawal without a separate diagnostic
+question, revised the actual predicate and completed the data artifact and independent
+test. The fixed controller also recognized the conflict but could not change that
+goal structure. An allocation revision was appropriate but did not complete within
+the six continuation calls. Optional-specificity B prefixes did not expose an eligible
+concrete target: their eight NOT_RUN continuations are not recognition failures.
+
+The v0.3 main comparison was F 4/4, P/H/D each 3/4. One shared planning response failed
+an unstated uniqueness rule before any operations; it is an apparatus specification
+omission, not three independent hierarchy-execution failures. A separate actual
+proposal replay also demonstrated an overly strict intermediate condition preventing
+a valid build. All 32 v0.3 slots, including 7 FAIL and 8 NOT_RUN, remain archived.
+
+These findings separate recognition, revision authority, proposal display, actual
+enforcement, and completion under a finite budget. **General efficacy remains
+unestablished.** The fixed series ends here; no outcome-based additional trials were run.
 
 ## Repository map
 
 | Area | Role |
 | --- | --- |
-| [Pre-v0.3 design draft (Japanese)](docs/experiment_plan_next_ja.md) | Historical design draft; implementation decisions and results are recorded in v0.3 |
+| [Latest factorial result](experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md) | All 15 outcomes, raw evidence and display/enforcement separation |
+| [Pre-v0.3 design draft (Japanese)](docs/experiment_plan_next_ja.md) | Historical draft; implementation decisions and results are recorded separately |
 | [Current research synthesis](docs/research_status_ja.md) | Claims, evidence boundaries, and prioritized unresolved questions |
-| [Goal progression](experiments/goal-progression/README.md) | Frozen apparatus, v0.3 two-domain results, earlier comparisons and raw evidence |
+| [Goal progression](experiments/goal-progression/README.md) | Frozen apparatus, factorial and adaptation results, earlier comparisons and raw evidence |
 | [Trajectory research](experiments/trajectory/README.md) | Finite-resource theory, synthetic control models and earlier live pilots |
 | [Natural proposal replay](experiments/natural-errors/v0.1/README_ja.md) | Retrospective evidence; generic validation is not hierarchy-specific benefit |
 | [Controlled recovery](experiments/controlled-recovery/README.md) | Historical matched repair study; not arbitrary structural adaptation |
@@ -82,8 +94,8 @@ Python 3.11+ and the standard library. The latest apparatus was tested with Pyth
 ```bash
 git clone https://github.com/Unjuno/hiergoal-lab.git
 cd hiergoal-lab
-python -m unittest discover -s experiments/goal-progression/v0.3 -p 'test_*.py' -v
-python experiments/goal-progression/v0.3/runner.py prepare --output runs/progression-v03-prepare
+python -m unittest discover -s experiments/goal-progression/factorial-v0.1 -p 'test_*.py' -v
+python experiments/goal-progression/factorial-v0.1/runner.py prepare --output runs/progression-factorial-v01-prepare
 ```
 
 For the earlier study, use `python -m unittest discover -s tests -v` and the
@@ -97,13 +109,14 @@ Source manifests, raw experimental outcomes, negative results and missing assign
 must not be edited to improve conclusions. Ordinary pushes for the current progression
 workflows perform offline validation. A paid run requires an explicit live selection
 with its exact prepared manifest, or a workflow's validated one-time
-authorization-only commit on the reviewed source. The completed v0.3 execution
-was explicitly requested by the user after preflight checks. Its authorization cannot
-be reused. The initial-plan specification omission requires a new version before
-further inference; the frozen v0.3 source remains available for exact replay. Existing workflows are historical execution paths, not permission to repeat
-runs. Any next study requires a separate protocol and deliberate resource decision.
+authorization-only commit on the reviewed source. Both completed runs were explicitly
+authorized by the user and passed preflight checks. Their authorization records cannot
+be reused. Specification corrections were introduced only in the new factorial version;
+the frozen v0.3 source remains available for exact replay. Existing workflows are
+historical execution paths, not permission to repeat runs. Any next study requires
+a separate protocol and deliberate resource decision.
 
-Original Actions artifacts have finite retention. The v0.3 and isolation results include their
+Original Actions artifacts have finite retention. The factorial, v0.3 and isolation results include their
 original ZIPs; the isolation apparatus also preserves the original v0.2 journal.
 Earlier Git summaries and selected trace projections alone are not the raw logs.
 See [contribution and preservation rules](CONTRIBUTING.md). Never commit credentials.

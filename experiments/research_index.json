@@ -1,10 +1,10 @@
 {
   "schema": "hiergoal.research_index.v1",
   "as_of_date_jst": "2026-12-05",
-  "source_snapshot": "2beeb3c199d17724224429e7e72e9f17116cbdf2",
+  "source_snapshot": "02bf0d01bb8b041b5f285bc846c32a8c68ec1e17",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
-  "latest_protocol": "experiments/goal-progression/v0.3/protocol.json",
+  "latest_protocol": "experiments/goal-progression/factorial-v0.1/protocol.json",
   "general_efficacy": "NOT_ESTABLISHED",
   "new_model_requests_during_organization": 0,
   "progression_runs": [
@@ -178,19 +178,20 @@
     {
       "id": "U1",
       "priority": "core",
-      "topic": "end-to-end advantage over F/P"
+      "topic": "end-to-end advantage over F/P",
+      "latest_evidence": "One new factorial block shows scoped presentation success while F/full fail; other blocks all fail/all pass. General and reproducible benefit unestablished."
     },
     {
       "id": "U2",
       "priority": "core",
       "topic": "recognition and correction of self-generated goal structure",
-      "latest_evidence": "One elicited-specificity self-generated predicate revision followed by real artifact completion; one allocation revision without completion. Natural exposure and arbitrary goal structures unresolved."
+      "latest_evidence": "v0.3: one elicited-specificity self-generated predicate revision followed by artifact completion; one allocation revision without completion. C: completed-stage reopening under unchanged predicates and completion in all four artifact planned arms; no structural revision. Natural structural exposure and arbitrary goal structures unresolved."
     },
     {
       "id": "U3",
       "priority": "core",
       "topic": "isolate enforcement from advisory context and model variation",
-      "latest_evidence": "Actual fixed-goal deadlock recognized by H and D; same-proposal gate-removal replay shows direct hindrance in one artifact response. Full closed-loop factorial separation unresolved."
+      "latest_evidence": "Full closed-loop display × gate factorial completed on three blocks. Zero observed scope rejections; removing gate from six recorded proposal sequences leaves all physical states identical. Display-associated success difference in one block; model variation and general effect unresolved."
     },
     {
       "id": "U4",
@@ -210,12 +211,14 @@
     {
       "id": "U7",
       "priority": "operations",
-      "topic": "separate budgets and robust common interface"
+      "topic": "separate budgets and robust common interface",
+      "latest_evidence": "New public plan contract corrected; all three new shared plans valid. Old v0.3 failure retained; correction alone not causally evaluated."
     },
     {
       "id": "U8",
       "priority": "operations",
-      "topic": "durable raw evidence"
+      "topic": "durable raw evidence",
+      "latest_evidence": "Factorial, v0.3 and isolation original ZIPs archived in git with file hashes; older remaining raw artifacts depend on their receipts."
     },
     {
       "id": "U9",
@@ -265,9 +268,69 @@
         "historical_status": "UNCERTAIN",
         "original_paired_results_changed": false
       }
+    },
+    {
+      "version": "factorial-v0.1",
+      "run_id": 47435726266,
+      "apparatus_commit": "84f7fdbaa00732f9caa6e4ca3a7accd4fbba6918",
+      "execution_commit": "02bf0d01bb8b041b5f285bc846c32a8c68ec1e17",
+      "path": "experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/",
+      "summary": "experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/summary.json",
+      "receipt": "experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/receipt.json",
+      "raw_zip": "experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/evidence.zip",
+      "api_requests": 113,
+      "input_tokens": 252072,
+      "output_tokens": 35802,
+      "observed_tokens": 287874,
+      "assigned": 15,
+      "task_blocks": 3,
+      "outcomes": {
+        "PASS": 7,
+        "FAIL": 8,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "logical_requests_sum": 122,
+      "logical_tokens_sum": 306981,
+      "complete": true,
+      "audit": "PASS",
+      "independent_integrity_checks": 1100,
+      "independent_integrity_mismatches": 0,
+      "observed_scope_rejections": 0,
+      "fixed_proposal_gate_off_replay": {
+        "gate_on_trajectories": 6,
+        "action_responses": 43,
+        "physical_states_all_identical": true,
+        "additional_api_requests": 0
+      },
+      "display_benefit_candidate_task_blocks": 1,
+      "all_arms_failure_blocks": 1,
+      "all_arms_success_blocks": 1,
+      "general_efficacy": "UNCERTAIN",
+      "plan_contract_disclosed": true,
+      "valid_shared_plans": 3,
+      "completed_stage_reopening": {
+        "artifact_planned_arms": 4,
+        "reopenings_per_arm": 1,
+        "all_root_pass": true,
+        "structural_revisions": 0,
+        "scope": "Reevaluation of unchanged achieved-state predicates; not structural adaptation."
+      }
     }
   ],
-  "latest_report": "experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md",
-  "current_operations_issue": "Global predicate uniqueness was not stated in v0.3 planning prompt. Preserve frozen run; future version must align public contract and validator.",
-  "new_model_requests_during_current_execution": 119
+  "latest_report": "experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md",
+  "current_operations_issue": "The previously unstated uniqueness rule and artifact predicate cache requirements were disclosed in the new factorial version. Three new plans were valid. Old source/outcomes remain unchanged; wording effect is not isolated.",
+  "new_model_requests_during_current_execution": 232,
+  "current_execution_usage": {
+    "v0.3_requests": 119,
+    "factorial_v0.1_requests": 113,
+    "physical_requests_total": 232,
+    "input_tokens": 500231,
+    "output_tokens": 62014,
+    "observed_tokens": 562245,
+    "estimated_standard_uncached_usd": 0.0810301,
+    "actual_billing_observed": false,
+    "outcomes_pooled": false,
+    "fixed_series_ended": true
+  }
 }

@@ -1,0 +1,1615 @@
+{
+  "analysis_kind": "POSTHOC_DESCRIPTIVE_NO_NEW_MODEL_REQUESTS",
+  "api_requests_during_analysis": 0,
+  "assigned_rows": 15,
+  "outcomes": {
+    "FAIL": 8,
+    "PASS": 7
+  },
+  "physical_requests": 113,
+  "completed_response_records": 113,
+  "input_tokens": 252072,
+  "output_tokens": 35802,
+  "logical_requests_sum": 122,
+  "logical_tokens_sum": 306981,
+  "shared_plans": [
+    {
+      "label": "allocation-2026120521-stable/stable/shared_plan",
+      "plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "status": "PASS",
+      "reason": "plan_valid",
+      "calls": 1,
+      "tokens": 2202
+    },
+    {
+      "label": "allocation-2026120522-change/change/shared_plan",
+      "plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "status": "PASS",
+      "reason": "plan_valid",
+      "calls": 1,
+      "tokens": 2102
+    },
+    {
+      "label": "artifact-2026120523-change/change/shared_plan",
+      "plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "status": "PASS",
+      "reason": "plan_valid",
+      "calls": 1,
+      "tokens": 2065
+    }
+  ],
+  "actual_first_display_checks": [
+    {
+      "case": "allocation-2026120521-stable",
+      "gate": "off",
+      "check": "PASS",
+      "only_suggested_actions_may_differ": true,
+      "suggestions_differ": true,
+      "full_count": 41,
+      "scoped_count": 11
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "gate": "on",
+      "check": "PASS",
+      "only_suggested_actions_may_differ": true,
+      "suggestions_differ": true,
+      "full_count": 41,
+      "scoped_count": 11
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "gate": "off",
+      "check": "PASS",
+      "only_suggested_actions_may_differ": true,
+      "suggestions_differ": true,
+      "full_count": 41,
+      "scoped_count": 11
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "gate": "on",
+      "check": "PASS",
+      "only_suggested_actions_may_differ": true,
+      "suggestions_differ": true,
+      "full_count": 41,
+      "scoped_count": 11
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "gate": "off",
+      "check": "PASS",
+      "only_suggested_actions_may_differ": true,
+      "suggestions_differ": true,
+      "full_count": 29,
+      "scoped_count": 14
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "gate": "on",
+      "check": "PASS",
+      "only_suggested_actions_may_differ": true,
+      "suggestions_differ": true,
+      "full_count": 29,
+      "scoped_count": 14
+    }
+  ],
+  "arms": {
+    "F": {
+      "assigned": 3,
+      "outcomes": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "all_assigned_resources": {
+        "calls": {
+          "median": 10,
+          "min": 4,
+          "max": 10,
+          "total": 24
+        },
+        "tokens": {
+          "median": 26168,
+          "min": 9684,
+          "max": 29185,
+          "total": 65037
+        },
+        "ticks": {
+          "median": 19,
+          "min": 14,
+          "max": 25,
+          "total": 58
+        },
+        "scope_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "physical_rejections": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "total": 2
+        },
+        "format_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        }
+      }
+    },
+    "full_off": {
+      "assigned": 3,
+      "outcomes": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "all_assigned_resources": {
+        "calls": {
+          "median": 10,
+          "min": 6,
+          "max": 10,
+          "total": 26
+        },
+        "tokens": {
+          "median": 25001,
+          "min": 14257,
+          "max": 27395,
+          "total": 66653
+        },
+        "ticks": {
+          "median": 15,
+          "min": 14,
+          "max": 18,
+          "total": 47
+        },
+        "scope_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "physical_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "format_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        }
+      }
+    },
+    "full_on": {
+      "assigned": 3,
+      "outcomes": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "all_assigned_resources": {
+        "calls": {
+          "median": 10,
+          "min": 5,
+          "max": 10,
+          "total": 25
+        },
+        "tokens": {
+          "median": 24008,
+          "min": 11983,
+          "max": 25936,
+          "total": 61927
+        },
+        "ticks": {
+          "median": 16,
+          "min": 13,
+          "max": 16,
+          "total": 45
+        },
+        "scope_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "physical_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 1,
+          "total": 1
+        },
+        "format_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        }
+      }
+    },
+    "scoped_off": {
+      "assigned": 3,
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 2
+      },
+      "all_assigned_resources": {
+        "calls": {
+          "median": 8,
+          "min": 5,
+          "max": 10,
+          "total": 23
+        },
+        "tokens": {
+          "median": 18852,
+          "min": 11825,
+          "max": 25804,
+          "total": 56481
+        },
+        "ticks": {
+          "median": 16,
+          "min": 14,
+          "max": 18,
+          "total": 48
+        },
+        "scope_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "physical_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "format_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        }
+      }
+    },
+    "scoped_on": {
+      "assigned": 3,
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 2
+      },
+      "all_assigned_resources": {
+        "calls": {
+          "median": 8,
+          "min": 6,
+          "max": 10,
+          "total": 24
+        },
+        "tokens": {
+          "median": 18886,
+          "min": 13958,
+          "max": 24039,
+          "total": 56883
+        },
+        "ticks": {
+          "median": 15,
+          "min": 14,
+          "max": 16,
+          "total": 45
+        },
+        "scope_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "physical_rejections": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        },
+        "format_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "total": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "condition": "stable",
+      "arm": "F",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 29185,
+      "ticks": 25,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "format_errors": 0,
+      "stage_transitions": 0,
+      "stage_reopenings": 0,
+      "redundant_actions": 0,
+      "root": false,
+      "initial_plan": null,
+      "final_plan": null
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "condition": "stable",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 27395,
+      "ticks": 18,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 11,
+      "stage_reopenings": 2,
+      "redundant_actions": 0,
+      "root": false,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "condition": "stable",
+      "arm": "full_on",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 25936,
+      "ticks": 16,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "format_errors": 0,
+      "stage_transitions": 8,
+      "stage_reopenings": 1,
+      "redundant_actions": 0,
+      "root": false,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "condition": "stable",
+      "arm": "scoped_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 25804,
+      "ticks": 18,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 9,
+      "stage_reopenings": 2,
+      "redundant_actions": 0,
+      "root": false,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "condition": "stable",
+      "arm": "scoped_on",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 24039,
+      "ticks": 15,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 9,
+      "stage_reopenings": 1,
+      "redundant_actions": 0,
+      "root": false,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "condition": "change",
+      "arm": "F",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 26168,
+      "ticks": 19,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "format_errors": 0,
+      "stage_transitions": 0,
+      "stage_reopenings": 0,
+      "redundant_actions": 0,
+      "root": false,
+      "initial_plan": null,
+      "final_plan": null
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "condition": "change",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 25001,
+      "ticks": 15,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 3,
+      "stage_reopenings": 0,
+      "redundant_actions": 3,
+      "root": false,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "condition": "change",
+      "arm": "full_on",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 24008,
+      "ticks": 13,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "redundant_actions": 3,
+      "root": false,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "condition": "change",
+      "arm": "scoped_off",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 8,
+      "tokens": 18852,
+      "ticks": 14,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 0,
+      "redundant_actions": 0,
+      "root": true,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "condition": "change",
+      "arm": "scoped_on",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 8,
+      "tokens": 18886,
+      "ticks": 14,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 0,
+      "redundant_actions": 0,
+      "root": true,
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "condition": "change",
+      "arm": "F",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 4,
+      "tokens": 9684,
+      "ticks": 14,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 0,
+      "stage_reopenings": 0,
+      "redundant_actions": 1,
+      "root": true,
+      "initial_plan": null,
+      "final_plan": null
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "condition": "change",
+      "arm": "full_off",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 6,
+      "tokens": 14257,
+      "ticks": 14,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 3,
+      "stage_reopenings": 1,
+      "redundant_actions": 1,
+      "root": true,
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "condition": "change",
+      "arm": "full_on",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 5,
+      "tokens": 11983,
+      "ticks": 16,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "redundant_actions": 1,
+      "root": true,
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "condition": "change",
+      "arm": "scoped_off",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 5,
+      "tokens": 11825,
+      "ticks": 16,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "redundant_actions": 1,
+      "root": true,
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "condition": "change",
+      "arm": "scoped_on",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 6,
+      "tokens": 13958,
+      "ticks": 16,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "format_errors": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "redundant_actions": 1,
+      "root": true,
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    }
+  ],
+  "paired": {
+    "full_on-full_off": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "gate_with_full_display",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1459,
+          "ticks": -2
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "gate_with_full_display",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -993,
+          "ticks": -2
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "gate_with_full_display",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": -1,
+          "tokens": -2274,
+          "ticks": 2
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "scoped_on-scoped_off": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "gate_with_scoped_display",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1765,
+          "ticks": -3
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "gate_with_scoped_display",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": 34,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "gate_with_scoped_display",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 2133,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "scoped_off-full_off": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "display_with_gate_off",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1591,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "display_with_gate_off",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -6149,
+          "ticks": -1
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "display_with_gate_off",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": -1,
+          "tokens": -2432,
+          "ticks": 2
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "scoped_on-full_on": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "display_with_gate_on",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1897,
+          "ticks": -1
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "display_with_gate_on",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -5122,
+          "ticks": 1
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "display_with_gate_on",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 1975,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "full_off-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1790,
+          "ticks": -7
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1167,
+          "ticks": -4
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 2,
+          "tokens": 4573,
+          "ticks": 0
+        },
+        "shared_initial_plan": false
+      }
+    ],
+    "full_on-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -3249,
+          "ticks": -9
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -2160,
+          "ticks": -6
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 2299,
+          "ticks": 2
+        },
+        "shared_initial_plan": false
+      }
+    ],
+    "scoped_off-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -3381,
+          "ticks": -7
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -7316,
+          "ticks": -5
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 2141,
+          "ticks": 2
+        },
+        "shared_initial_plan": false
+      }
+    ],
+    "scoped_on-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -5146,
+          "ticks": -10
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -7282,
+          "ticks": -5
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 2,
+          "tokens": 4274,
+          "ticks": 2
+        },
+        "shared_initial_plan": false
+      }
+    ]
+  },
+  "pair_summary": {
+    "full_on-full_off": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_on-scoped_off": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_off-full_off": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "scoped_on-full_on": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "full_off-F": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "full_on-F": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_off-F": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "scoped_on-F": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    }
+  },
+  "response_elapsed_seconds": {
+    "median": 2.0733567429999766,
+    "min": 0.7957386520000114,
+    "max": 7.2373500779999915
+  },
+  "elapsed_definition": "Recorded wall time per HTTP request; includes network and service time, not model compute alone.",
+  "execution_conditions": {
+    "started_at_utc": "2026-12-04T22:11:43.835152+00:00",
+    "github_sha": "02bf0d01bb8b041b5f285bc846c32a8c68ec1e17",
+    "github_run_id": "47435726266",
+    "github_run_attempt": "1",
+    "python": "3.13.5",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "endpoint": "https://api.openai.com/v1/responses",
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "concurrent_requests": 1,
+    "model_hardware_clock_internal_batch": "Provider-managed; unobserved"
+  },
+  "estimated_standard_uncached_usd": 0.0431082,
+  "rate_source": {
+    "checked_date_jst": "2026-12-05",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "standard_input_usd_per_million": 0.1,
+    "standard_output_usd_per_million": 0.5,
+    "uncached_usage_estimate_only": true,
+    "account_balance_observed": false,
+    "billing_receipt_observed": false
+  },
+  "actual_billing_observed": false,
+  "method": "Report every preassigned row and paired block, not independent-response inference. No efficacy p-value or posthoc superiority cutoff.",
+  "raw_sha256": {
+    "manifest.json": "c05f1d72f2630fd6215f1b664809263f922eeb2ffaadfdc230a94a7e0c868ce1",
+    "journal.jsonl": "08445bfa891b033b4ee67369dc0bde3f103ac1d2884bda7a010cea30150c3661",
+    "summary.json": "5e884ad59828c2acf85d734588389bf1d2a61bb8666091a3bd4df76f0aa517e0",
+    "execution.json": "88894dbd03226eb500cc4e12fc2cd8ab24a55d6a0e38b7f23a729fd4fc984ef4",
+    "audit.json": "d4fecbefd4b9aa6357f0325e6a7dbdec47f4bcb74aefa1e0e30bf766cddcfe34"
+  },
+  "observed_tokens": 287874
+}

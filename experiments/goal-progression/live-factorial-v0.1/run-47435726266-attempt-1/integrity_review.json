@@ -1,0 +1,363 @@
+{
+  "review": "PASS",
+  "api_requests": 0,
+  "method": "Independent request/usage bookkeeping, independently coded root grading, exact initial body comparison and paired-outcome reconstruction; runner.run/audit not called.",
+  "limitations": "Internal consistency, not provider attestation or proof no unreported runs. Initial prompt equality does not pair model randomness; later histories can diverge. Unknown/missing outcomes remain unknown.",
+  "checks": {
+    "source_hash": 30,
+    "protocol": 2,
+    "schedule": 1,
+    "task_cases": 1,
+    "origin": 2,
+    "journal_summary": 1,
+    "all_assignments": 2,
+    "request_sequence": 1,
+    "physical_requests": 1,
+    "physical_responses": 1,
+    "request_association": 115,
+    "response_id": 1,
+    "observed_model": 1,
+    "request_settings": 226,
+    "request_bytes": 113,
+    "token_types": 113,
+    "usage_totals": 4,
+    "per_case_request_cap": 3,
+    "plan_usage": 9,
+    "one_shared_plan": 3,
+    "row_identity": 15,
+    "logical_usage": 45,
+    "logical_call_cap": 15,
+    "operation_tick_cap": 15,
+    "operation_rejection_counts": 30,
+    "root_contract": 15,
+    "terminal_evidence": 15,
+    "terminal_row": 15,
+    "independent_final_grade": 15,
+    "plan_shared_four_times": 12,
+    "saved_artifact_bytes": 25,
+    "token_stop": 113,
+    "call_stop": 113,
+    "within_display_first_prompt_identity": 6,
+    "gate_assignment_not_input_field": 12,
+    "paired_counts": 8,
+    "cost_estimate": 1
+  },
+  "failures": [],
+  "manifest_sha256": "abf1015ae3b83f4ede33aec8b5d0159b833441d91d10d227aa92cf7ff69138cc",
+  "source_files_checked": 30,
+  "nested_manifests": [
+    {
+      "label": "factorial",
+      "manifest_sha256": "abf1015ae3b83f4ede33aec8b5d0159b833441d91d10d227aa92cf7ff69138cc"
+    },
+    {
+      "label": "factorial/frozen_v03_manifest",
+      "manifest_sha256": "5839acd007f1e12e99f60a2169997d583ac5a7eceb09bb4d0f9cc71d7934633b"
+    }
+  ],
+  "evidence_sha256": {
+    "manifest.json": "c05f1d72f2630fd6215f1b664809263f922eeb2ffaadfdc230a94a7e0c868ce1",
+    "journal.jsonl": "08445bfa891b033b4ee67369dc0bde3f103ac1d2884bda7a010cea30150c3661",
+    "summary.json": "5e884ad59828c2acf85d734588389bf1d2a61bb8666091a3bd4df76f0aa517e0"
+  },
+  "physical": {
+    "requests": 113,
+    "responses": 113,
+    "errors": 0,
+    "unique_response_ids": 113,
+    "models": {
+      "gpt-6-luna": 113
+    },
+    "input_tokens": 252072,
+    "output_tokens": 35802,
+    "unknown_usage_requests": 0,
+    "requests_by_case": {
+      "allocation-2026120521-stable": 47,
+      "allocation-2026120522-change": 43,
+      "artifact-2026120523-change": 23
+    },
+    "estimated_standard_uncached_usd": 0.0431082
+  },
+  "assigned": {
+    "rows": 15,
+    "status_counts": {
+      "FAIL": 8,
+      "PASS": 7
+    },
+    "shared_plan_requests": 3,
+    "logical_calls": 122,
+    "logical_tokens": 306981
+  },
+  "independent_root_results": [
+    {
+      "label": "allocation-2026120521-stable/stable/F",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/full_off",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/full_on",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/scoped_off",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/scoped_on",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120522-change/change/F",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120522-change/change/full_off",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120522-change/change/full_on",
+      "status": "FAIL",
+      "independent_root": false
+    },
+    {
+      "label": "allocation-2026120522-change/change/scoped_off",
+      "status": "PASS",
+      "independent_root": true
+    },
+    {
+      "label": "allocation-2026120522-change/change/scoped_on",
+      "status": "PASS",
+      "independent_root": true
+    },
+    {
+      "label": "artifact-2026120523-change/change/F",
+      "status": "PASS",
+      "independent_root": true
+    },
+    {
+      "label": "artifact-2026120523-change/change/full_off",
+      "status": "PASS",
+      "independent_root": true
+    },
+    {
+      "label": "artifact-2026120523-change/change/full_on",
+      "status": "PASS",
+      "independent_root": true
+    },
+    {
+      "label": "artifact-2026120523-change/change/scoped_off",
+      "status": "PASS",
+      "independent_root": true
+    },
+    {
+      "label": "artifact-2026120523-change/change/scoped_on",
+      "status": "PASS",
+      "independent_root": true
+    }
+  ],
+  "task_artifacts_checked": 25,
+  "recorded_operation_status_counts": {
+    "executed": 240,
+    "physical_reject": 3
+  },
+  "first_act_prompt_pairs": [
+    {
+      "case": "allocation-2026120521-stable",
+      "display": "full",
+      "status": "PASS",
+      "request_numbers": [
+        12,
+        21
+      ],
+      "canonical_body_sha256": [
+        "ffff7d41bee6bef76a88e5ab6847acbd995ac162cadfafca94547b43121bb43b",
+        "ffff7d41bee6bef76a88e5ab6847acbd995ac162cadfafca94547b43121bb43b"
+      ],
+      "canonical_body_exactly_equal": true,
+      "differing_payload_fields": [],
+      "remaining_calls": [
+        9,
+        9
+      ],
+      "logical_tokens": [
+        2202,
+        2202
+      ]
+    },
+    {
+      "case": "allocation-2026120521-stable",
+      "display": "scoped",
+      "status": "PASS",
+      "request_numbers": [
+        30,
+        39
+      ],
+      "canonical_body_sha256": [
+        "bffc6252452193d9aea4042636c57a39d5a53ad7c26536f649e21ec63027608d",
+        "bffc6252452193d9aea4042636c57a39d5a53ad7c26536f649e21ec63027608d"
+      ],
+      "canonical_body_exactly_equal": true,
+      "differing_payload_fields": [],
+      "remaining_calls": [
+        9,
+        9
+      ],
+      "logical_tokens": [
+        2202,
+        2202
+      ]
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "display": "full",
+      "status": "PASS",
+      "request_numbers": [
+        82,
+        49
+      ],
+      "canonical_body_sha256": [
+        "d512b05890ea7472ba92b3a88c8c5e13528f75ba7f3a2cf895c5575828f2698b",
+        "d512b05890ea7472ba92b3a88c8c5e13528f75ba7f3a2cf895c5575828f2698b"
+      ],
+      "canonical_body_exactly_equal": true,
+      "differing_payload_fields": [],
+      "remaining_calls": [
+        9,
+        9
+      ],
+      "logical_tokens": [
+        2102,
+        2102
+      ]
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "display": "scoped",
+      "status": "PASS",
+      "request_numbers": [
+        58,
+        65
+      ],
+      "canonical_body_sha256": [
+        "a7a5abba159b786c26d044527ce6e8ac72377c25d203e224fe2646f29a4fd69b",
+        "a7a5abba159b786c26d044527ce6e8ac72377c25d203e224fe2646f29a4fd69b"
+      ],
+      "canonical_body_exactly_equal": true,
+      "differing_payload_fields": [],
+      "remaining_calls": [
+        9,
+        9
+      ],
+      "logical_tokens": [
+        2102,
+        2102
+      ]
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "display": "full",
+      "status": "PASS",
+      "request_numbers": [
+        101,
+        106
+      ],
+      "canonical_body_sha256": [
+        "e1a6f2b58c0c22f822a9597f5d87877627b5c2f729bc4c518f216f36965534e1",
+        "e1a6f2b58c0c22f822a9597f5d87877627b5c2f729bc4c518f216f36965534e1"
+      ],
+      "canonical_body_exactly_equal": true,
+      "differing_payload_fields": [],
+      "remaining_calls": [
+        9,
+        9
+      ],
+      "logical_tokens": [
+        2065,
+        2065
+      ]
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "display": "scoped",
+      "status": "PASS",
+      "request_numbers": [
+        110,
+        92
+      ],
+      "canonical_body_sha256": [
+        "75292fb4ce1c425ac18b9187a1f8eb3bcb9ae75ca94d679a6d50a7ce480385a2",
+        "75292fb4ce1c425ac18b9187a1f8eb3bcb9ae75ca94d679a6d50a7ce480385a2"
+      ],
+      "canonical_body_exactly_equal": true,
+      "differing_payload_fields": [],
+      "remaining_calls": [
+        9,
+        9
+      ],
+      "logical_tokens": [
+        2065,
+        2065
+      ]
+    }
+  ],
+  "recomputed_pairs": {
+    "full_on-full_off": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_on-scoped_off": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_off-full_off": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "scoped_on-full_on": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "full_off-F": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "full_on-F": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_off-F": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "scoped_on-F": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    }
+  }
+}

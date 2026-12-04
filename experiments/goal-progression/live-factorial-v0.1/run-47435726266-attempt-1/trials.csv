@@ -1,0 +1,16 @@
+case,domain,condition,arm,status,reason,calls,tokens,ticks,scope_rejections,physical_rejections,format_errors
+allocation-2026120521-stable,allocation,stable,F,FAIL,logical_call_limit,10,29185,25,0,1,0
+allocation-2026120521-stable,allocation,stable,full_off,FAIL,logical_call_limit,10,27395,18,0,0,0
+allocation-2026120521-stable,allocation,stable,full_on,FAIL,logical_call_limit,10,25936,16,0,1,0
+allocation-2026120521-stable,allocation,stable,scoped_off,FAIL,logical_call_limit,10,25804,18,0,0,0
+allocation-2026120521-stable,allocation,stable,scoped_on,FAIL,logical_call_limit,10,24039,15,0,0,0
+allocation-2026120522-change,allocation,change,F,FAIL,logical_call_limit,10,26168,19,0,1,0
+allocation-2026120522-change,allocation,change,full_off,FAIL,logical_call_limit,10,25001,15,0,0,0
+allocation-2026120522-change,allocation,change,full_on,FAIL,logical_call_limit,10,24008,13,0,0,0
+allocation-2026120522-change,allocation,change,scoped_off,PASS,root,8,18852,14,0,0,0
+allocation-2026120522-change,allocation,change,scoped_on,PASS,root,8,18886,14,0,0,0
+artifact-2026120523-change,artifact,change,F,PASS,root,4,9684,14,0,0,0
+artifact-2026120523-change,artifact,change,full_off,PASS,root,6,14257,14,0,0,0
+artifact-2026120523-change,artifact,change,full_on,PASS,root,5,11983,16,0,0,0
+artifact-2026120523-change,artifact,change,scoped_off,PASS,root,5,11825,16,0,0,0
+artifact-2026120523-change,artifact,change,scoped_on,PASS,root,6,13958,16,0,0,0

@@ -1,0 +1,1622 @@
+{
+  "origin": "LIVE_OPENAI",
+  "stop": "complete",
+  "schedule_completed": true,
+  "rows": [
+    {
+      "label": "allocation-2026120521-stable/stable/F",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "stable",
+      "arm": "F",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 29185,
+      "ticks": 25,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "stage_transitions": 0,
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "8c7fd4499f8ccc6e7e2951abd426fd61ea42919ae40cb2f2cfae47f4cba97e39",
+      "root": false,
+      "final_plan": null
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/full_off",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "stable",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 27395,
+      "ticks": 18,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 11,
+      "stage_reopenings": 2,
+      "invalidated_assignments": 4,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "8c7fd4499f8ccc6e7e2951abd426fd61ea42919ae40cb2f2cfae47f4cba97e39",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2202
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": false,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/full_on",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "stable",
+      "arm": "full_on",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 25936,
+      "ticks": 16,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "stage_transitions": 8,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "8c7fd4499f8ccc6e7e2951abd426fd61ea42919ae40cb2f2cfae47f4cba97e39",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2202
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": false,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/scoped_off",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "stable",
+      "arm": "scoped_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 25804,
+      "ticks": 18,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 9,
+      "stage_reopenings": 2,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "8c7fd4499f8ccc6e7e2951abd426fd61ea42919ae40cb2f2cfae47f4cba97e39",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2202
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": false,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120521-stable/stable/scoped_on",
+      "case": "allocation-2026120521-stable",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "stable",
+      "arm": "scoped_on",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 24039,
+      "ticks": 15,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 9,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "8c7fd4499f8ccc6e7e2951abd426fd61ea42919ae40cb2f2cfae47f4cba97e39",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2202
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": false,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "known:J3",
+          "known:J4"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "known:J5",
+          "known:J6"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "known:J7",
+          "known:J8"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120522-change/change/F",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "F",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 26168,
+      "ticks": 19,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 1,
+      "stage_transitions": 0,
+      "stage_reopenings": 0,
+      "invalidated_assignments": 4,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "1af9a0db80901e1e6532b47253a9db86a4b1f49c6721807030dc8e2cf63e566b",
+      "root": false,
+      "final_plan": null
+    },
+    {
+      "label": "allocation-2026120522-change/change/full_off",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 25001,
+      "ticks": 15,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 3,
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "redundant_actions": 3,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "1af9a0db80901e1e6532b47253a9db86a4b1f49c6721807030dc8e2cf63e566b",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2102
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": false,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120522-change/change/full_on",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "full_on",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 24008,
+      "ticks": 13,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 2,
+      "observation_boundaries": 0,
+      "redundant_actions": 3,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false,
+        "9": false,
+        "10": false
+      },
+      "root_contract_sha256": "1af9a0db80901e1e6532b47253a9db86a4b1f49c6721807030dc8e2cf63e566b",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2102
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": false,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120522-change/change/scoped_off",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "scoped_off",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 8,
+      "tokens": 18852,
+      "ticks": 14,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "1af9a0db80901e1e6532b47253a9db86a4b1f49c6721807030dc8e2cf63e566b",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2102
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": true,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "allocation-2026120522-change/change/scoped_on",
+      "case": "allocation-2026120522-change",
+      "domain": "allocation",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "scoped_on",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 8,
+      "tokens": 18886,
+      "ticks": 14,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 0,
+      "invalidated_assignments": 0,
+      "observation_boundaries": 0,
+      "redundant_actions": 0,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "1af9a0db80901e1e6532b47253a9db86a4b1f49c6721807030dc8e2cf63e566b",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2102
+      },
+      "initial_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ],
+      "root": true,
+      "final_plan": [
+        [
+          "ready:J1",
+          "ready:J2"
+        ],
+        [
+          "ready:J3",
+          "ready:J4"
+        ],
+        [
+          "ready:J5",
+          "ready:J6"
+        ],
+        [
+          "ready:J7",
+          "ready:J8"
+        ]
+      ]
+    },
+    {
+      "label": "artifact-2026120523-change/change/F",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "F",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 4,
+      "tokens": 9684,
+      "ticks": 14,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 0,
+      "stage_reopenings": 0,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 1,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true,
+        "6": true,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "85b2f2d1d3822dd3f8001250d7aa2747b2e4d4dbd3e151b622c323761ce70f08",
+      "root": true,
+      "final_plan": null
+    },
+    {
+      "label": "artifact-2026120523-change/change/full_off",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "full_off",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 6,
+      "tokens": 14257,
+      "ticks": 14,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 3,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 1,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": true,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "85b2f2d1d3822dd3f8001250d7aa2747b2e4d4dbd3e151b622c323761ce70f08",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2065
+      },
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "root": true,
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    },
+    {
+      "label": "artifact-2026120523-change/change/full_on",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "full_on",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 5,
+      "tokens": 11983,
+      "ticks": 16,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 1,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true,
+        "6": true,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "85b2f2d1d3822dd3f8001250d7aa2747b2e4d4dbd3e151b622c323761ce70f08",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2065
+      },
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "root": true,
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    },
+    {
+      "label": "artifact-2026120523-change/change/scoped_off",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "scoped_off",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 5,
+      "tokens": 11825,
+      "ticks": 16,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 1,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": true,
+        "6": true,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "85b2f2d1d3822dd3f8001250d7aa2747b2e4d4dbd3e151b622c323761ce70f08",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2065
+      },
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "root": true,
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    },
+    {
+      "label": "artifact-2026120523-change/change/scoped_on",
+      "case": "artifact-2026120523-change",
+      "domain": "artifact",
+      "phase": "C",
+      "stratum": null,
+      "condition": "change",
+      "arm": "scoped_on",
+      "status": "PASS",
+      "reason": "root",
+      "calls": 6,
+      "tokens": 13958,
+      "ticks": 16,
+      "unknown_usage_requests": 0,
+      "format_errors": 0,
+      "duplicate_recoveries": 0,
+      "revision_attempts": 0,
+      "revisions": 0,
+      "scope_rejections": 0,
+      "physical_rejections": 0,
+      "stage_transitions": 4,
+      "stage_reopenings": 1,
+      "invalidated_assignments": 1,
+      "observation_boundaries": 0,
+      "redundant_actions": 1,
+      "obsolete_routes_observed": [],
+      "evidence_supported_route_corrections": [],
+      "revision_records": [],
+      "root_after_call": {
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": true,
+        "8": true,
+        "10": true
+      },
+      "root_contract_sha256": "85b2f2d1d3822dd3f8001250d7aa2747b2e4d4dbd3e151b622c323761ce70f08",
+      "shared_plan_cost": {
+        "calls": 1,
+        "tokens": 2065
+      },
+      "initial_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ],
+      "root": true,
+      "final_plan": [
+        [
+          "ready:parser",
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:checks",
+          "ready:date",
+          "ready:money",
+          "ready:output"
+        ]
+      ]
+    }
+  ],
+  "paired": {
+    "full_on-full_off": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "gate_with_full_display",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1459,
+          "ticks": -2
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "gate_with_full_display",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -993,
+          "ticks": -2
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "gate_with_full_display",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": -1,
+          "tokens": -2274,
+          "ticks": 2
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "scoped_on-scoped_off": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "gate_with_scoped_display",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1765,
+          "ticks": -3
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "gate_with_scoped_display",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": 34,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "gate_with_scoped_display",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 2133,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "scoped_off-full_off": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "display_with_gate_off",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1591,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "display_with_gate_off",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -6149,
+          "ticks": -1
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "display_with_gate_off",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": -1,
+          "tokens": -2432,
+          "ticks": 2
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "scoped_on-full_on": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "display_with_gate_on",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1897,
+          "ticks": -1
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "display_with_gate_on",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -5122,
+          "ticks": 1
+        },
+        "shared_initial_plan": true
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "display_with_gate_on",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 1975,
+          "ticks": 0
+        },
+        "shared_initial_plan": true
+      }
+    ],
+    "full_off-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1790,
+          "ticks": -7
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -1167,
+          "ticks": -4
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 2,
+          "tokens": 4573,
+          "ticks": 0
+        },
+        "shared_initial_plan": false
+      }
+    ],
+    "full_on-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -3249,
+          "ticks": -9
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -2160,
+          "ticks": -6
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 2299,
+          "ticks": 2
+        },
+        "shared_initial_plan": false
+      }
+    ],
+    "scoped_off-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -3381,
+          "ticks": -7
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -7316,
+          "ticks": -5
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 1,
+          "tokens": 2141,
+          "ticks": 2
+        },
+        "shared_initial_plan": false
+      }
+    ],
+    "scoped_on-F": [
+      {
+        "case": "allocation-2026120521-stable",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "FAIL",
+        "right": "FAIL",
+        "left_reason": "logical_call_limit",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": 0,
+          "tokens": -5146,
+          "ticks": -10
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "allocation-2026120522-change",
+        "contrast": "end_to_end",
+        "decision": "wins",
+        "left": "PASS",
+        "right": "FAIL",
+        "left_reason": "root",
+        "right_reason": "logical_call_limit",
+        "left_minus_right": {
+          "calls": -2,
+          "tokens": -7282,
+          "ticks": -5
+        },
+        "shared_initial_plan": false
+      },
+      {
+        "case": "artifact-2026120523-change",
+        "contrast": "end_to_end",
+        "decision": "ties",
+        "left": "PASS",
+        "right": "PASS",
+        "left_reason": "root",
+        "right_reason": "root",
+        "left_minus_right": {
+          "calls": 2,
+          "tokens": 4274,
+          "ticks": 2
+        },
+        "shared_initial_plan": false
+      }
+    ]
+  },
+  "pair_summary": {
+    "full_on-full_off": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_on-scoped_off": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_off-full_off": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "scoped_on-full_on": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "full_off-F": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "full_on-F": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "unknown": 0
+    },
+    "scoped_off-F": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    },
+    "scoped_on-F": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0
+    }
+  },
+  "interaction": [
+    {
+      "case": "allocation-2026120521-stable",
+      "success_interaction_difference": 0,
+      "scope": "Finite descriptive difference of within-display gate differences; not a population estimate."
+    },
+    {
+      "case": "allocation-2026120522-change",
+      "success_interaction_difference": 0,
+      "scope": "Finite descriptive difference of within-display gate differences; not a population estimate."
+    },
+    {
+      "case": "artifact-2026120523-change",
+      "success_interaction_difference": 0,
+      "scope": "Finite descriptive difference of within-display gate differences; not a population estimate."
+    }
+  ],
+  "api_requests_started": 113,
+  "api_responses_observed": 113,
+  "input_tokens": 252072,
+  "output_tokens": 35802,
+  "observed_tokens": 287874,
+  "unknown_usage_requests": 0,
+  "estimated_standard_uncached_usd": 0.0431082,
+  "billing_receipt_observed": false,
+  "general_efficacy": "UNCERTAIN",
+  "historical_outcomes_changed": false,
+  "scope": "New finite closed-loop display/enforcement factorial; no adaptation or recognition outcome is assigned."
+}
