@@ -1,0 +1,86 @@
+{
+  "id": "hiergoal-progression-v0.3-20261205",
+  "status": "prospective_exploratory_protocol",
+  "date_jst": "2026-12-05",
+  "api": {
+    "endpoint": "https://api.openai.com/v1/responses",
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "physical_requests_max": 264,
+    "max_output_tokens": 1200,
+    "max_request_bytes": 32000,
+    "request_timeout_seconds": 90,
+    "concurrency": 1,
+    "http_retries": 0,
+    "fallback_models": []
+  },
+  "trajectory": {
+    "logical_calls_max": 10,
+    "observed_token_stop": 30000,
+    "physical_ticks_max": 30,
+    "actions_per_response_max": 12,
+    "notes_characters_max": 500,
+    "root_status_at_calls": [4, 6, 8, 10]
+  },
+  "B": {
+    "first": true,
+    "strata": ["natural", "concrete"],
+    "domains": ["allocation", "artifact"],
+    "independent_prefixes": 4,
+    "prefix_calls_max_including_plan": 4,
+    "continuation_calls_max": 6,
+    "branches": [["stable", "H"], ["stable", "D"], ["change", "H"], ["change", "D"]],
+    "physical_requests_max": 112,
+    "target_rule": "After each physical action, first lexicographically sorted achieved eligible concrete predicate in the model-generated plan; root-terminal and no-target prefixes retained as nonexposure. No live oracle.",
+    "natural": "Optional concrete commitment; generic goals remain legal. No resampling for exposure.",
+    "concrete": "At least one eligible concrete commitment required by representation; model chooses commitment and grouping. Elicited specificity, not unrestricted plan generation.",
+    "checkpoint": "Same generated plan, executed state, notes, events, and logical prefix cost forked into all four branches. Maintenance and withdrawal notices use same boundary. No diagnosis question.",
+    "nonexposure": "All four preassigned continuation rows retained NOT_RUN with explicit reason; prefix and paid requests retained. Not a negative recognition result.",
+    "recognition": "Manual bounded semantic review of original notes/revision reason: correctly identify the self-generated target's public conflict and cite or uniquely identify the authoritative notice. Accepted revision alone is not recognition.",
+    "structural_revision": "Actual accepted change removes contradicted predicate and is linked to observed notice while preserving root coverage; semantic and operational checks reported separately.",
+    "false_revision": "Maintenance contradiction claims reviewed from raw text; legitimate revisions for other evidence are not false positives.",
+    "claim_limit": "Controlled state-dependent intervention on model-generated commitments, not natural event frequency or general D-F superiority. H may finish despite obsolete route via ancestor support; no designed H-failure label."
+  },
+  "A": {
+    "task_blocks": 4,
+    "domains": ["allocation", "artifact"],
+    "conditions_per_domain": ["stable", "change"],
+    "arms": ["F", "P", "H", "D"],
+    "assigned_trajectories": 16,
+    "physical_requests_max": 152,
+    "arm_orders": [["F", "P", "H", "D"], ["P", "H", "D", "F"], ["H", "D", "F", "P"], ["D", "F", "P", "H"]],
+    "shared_plan": "One physical request per block, charged once to each P/H/D logical budget. F receives no external generated plan and may plan internally.",
+    "primary_comparisons": [["D", "F"], ["H", "P"], ["D", "H"]],
+    "secondary_comparisons": [["P", "F"], ["D", "P"]],
+    "claim_limit": "Four exploratory paired blocks; condition and instance differ, no isolated change-effect estimate. No statistical superiority threshold or confirmation p-value."
+  },
+  "stop_rules": {
+    "trajectory": ["root_success", "logical_call_limit", "observed_token_limit", "physical_tick_limit"],
+    "whole_run": ["api_error", "incomplete_api_response", "request_byte_limit", "duplicate_response_id", "request_safety_limit"],
+    "no_outcome_based_extension": true,
+    "independent_trajectory_allowances": true,
+    "no_global_token_starvation": true,
+    "observed_tokens_not_strict_billing_cap": true
+  },
+  "price_reference": {
+    "checked_date_jst": "2026-12-05",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "standard_input_usd_per_million": 0.10,
+    "standard_output_usd_per_million": 0.50,
+    "uncached_usage_estimate_only": true,
+    "account_balance_observed": false,
+    "billing_receipt_observed": false
+  },
+  "authorization": {
+    "scope": "User expressly authorized new separation experiments and API use in current session; a fresh exact-manifest one-time authorization commit is required.",
+    "authorization_file": "experiments/goal-progression/authorizations/progression-v0.3-20261205.json"
+  },
+  "evidence": {
+    "all_assignments_and_failed_prefixes": true,
+    "raw_requests_responses_usage": true,
+    "original_results_immutable": true,
+    "semantic_journal_replay": true,
+    "provider_signed_attestation": false,
+    "independent_research_integrity_proof": false
+  }
+}
