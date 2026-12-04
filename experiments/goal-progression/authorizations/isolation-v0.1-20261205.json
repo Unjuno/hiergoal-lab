@@ -1,0 +1,10 @@
+{
+  "source_commit": "43f916b04d43ee21566593ec6e917a94653101ff",
+  "expected_manifest": "3b05d6be7cd2839f38a7f57b0609b3c222f7af1e165f2b274ef07cfab2e66023",
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "max_requests": 28,
+  "user_authorized": true,
+  "authorization_context": "The user explicitly requested actual OpenAI API experiments using the isolation apparatus after one pre-execution recheck, and authorized use of expiring API credit. Pre-execution independent review, 26 offline tests, historical 45-response replay, and matching CI manifest succeeded. Run only this frozen 28-request maximum study; no outcome-dependent expansion or automatic retry. This record documents session authorization and is not a user digital signature.",
+  "date_jst": "2026-12-05"
+}
