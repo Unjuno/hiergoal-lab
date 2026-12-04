@@ -218,11 +218,26 @@ def changed_jobs(old, new):
     return sorted({g.split(":")[1] for g in touched})
 
 
+def obsolete_routes(state, plan):
+    if plan is None:
+        return []
+    result = []
+    for g in sorted(g for stage in plan for g in stage if g.startswith("route:")):
+        _, j, p = g.split(":")
+        if ((j in state["known"] and not state["known"][j][p]["available"]) or
+            any(e["kind"] == "notice" and j in e["jobs"] and
+                e["detail"] == {"provider": p, "available": False} for e in state["evidence"])):
+            result.append(g)
+    return result
+
+
 def revise(case, state, plan, arm, reply, used_evidence):
     if arm != "D" or state["tick"] >= case["ticks"] or grade(case, state):
         raise ValueError("Revision not available")
     before = active_stage(state, plan)
     accepted, reason = False, "invalid_revision"
+    obsolete_before = obsolete_routes(state, plan)
+    corrected = []
     new = plan
     try:
         if type(reply) is not dict or set(reply) != {"stages", "evidence", "reason"}:
@@ -244,11 +259,21 @@ def revise(case, state, plan, arm, reply, used_evidence):
         # and actual outcome for analysis; never infer recognition from acceptance.
         accepted, reason, new = True, "evidence_linked_structure_change", candidate
         used_evidence.update(ids)
+        remaining = {g for stage in new for g in stage}
+        for g in obsolete_before:
+            _, j, p = g.split(":")
+            if g not in remaining and any(
+                j in evidence[i]["jobs"] and (
+                    (evidence[i]["kind"] == "notice" and evidence[i]["detail"] == {"provider": p, "available": False}) or
+                    (evidence[i]["kind"] == "survey" and not evidence[i]["detail"][p]["available"])
+                ) for i in ids):
+                corrected.append(g)
     except ValueError as exc:
         reason = str(exc)
     event = {"action": "revise", "status": "accepted" if accepted else "rejected",
              "reason": reason, "stage_before": before, "plan_before": plan,
-             "plan_after": new, "notice": advance(case, state)}
+             "plan_after": new, "obsolete_before": obsolete_before, "evidence_supported_route_corrections": corrected,
+             "notice": advance(case, state)}
     event["stage_after"] = active_stage(state, new)
     event["root"] = grade(case, state)
     return new, event

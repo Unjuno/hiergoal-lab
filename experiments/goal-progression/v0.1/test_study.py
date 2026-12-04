@@ -80,6 +80,7 @@ class ProgressionTest(unittest.TestCase):
             {"stages": [[f"ready:{k}" for k in case["jobs"]]], "evidence": [notice],
              "reason": "The optional provider is unavailable; coordinate all remaining jobs."}, set())
         self.assertEqual(event["status"], "accepted")
+        self.assertEqual(event["evidence_supported_route_corrections"], [f"route:{j}:{p}"])
         a = next(world.feasible_assignments(case, True))
         for k in case["jobs"]:
             if k not in s["known"]:
@@ -127,6 +128,42 @@ class ProgressionTest(unittest.TestCase):
         self.assertEqual(result["api_requests_started"], 88)
         self.assertTrue(all(r["status"] == "FAIL" and r["calls"] == 6 for r in result["rows"]))
         self.assertEqual(len(result["pairs"]["H-P"]), 4)
+        self.assertEqual(result["pair_summary"]["H-P"], {"wins": 0, "losses": 0, "ties": 4, "unknown": 0})
+        # Replay the entire scripted record (not a live result), then reject tampering.
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            runner.write_json(out / "manifest.json", runner.manifest())
+            runner.write_json(out / "summary.json", result)
+            (out / "journal.jsonl").write_text("\n".join(runner.canonical(e) for e in events) + "\n")
+            self.assertEqual(runner.audit(out)["audit"], "PASS")
+            events[0]["body"]["input"] += "changed"
+            (out / "journal.jsonl").write_text("\n".join(runner.canonical(e) for e in events) + "\n")
+            with self.assertRaisesRegex(ValueError, "replay mismatch"):
+                runner.audit(out)
+
+    def test_incomplete_plan_usage_is_not_erased(self):
+        def fake(request):
+            return {"text": "", "input_tokens": 123, "output_tokens": 1000,
+                    "status": "incomplete", "model": "SCRIPTED_TEST_ONLY"}
+        events = []
+        result = runner.run(fake, events.append)
+        self.assertFalse(result["complete"])
+        self.assertEqual(result["observed_tokens"], 1123)
+        rows = [r for r in result["rows"] if r["case"] == self.case["id"] and r["arm"] != "F"]
+        self.assertTrue(all(r["status"] == "UNCERTAIN" and r["tokens"] == 1123 and r["calls"] == 1 for r in rows))
+        self.assertEqual(result["pair_summary"]["H-P"]["unknown"], 4)
+
+    def test_invalid_initial_plan_is_counted_without_resampling(self):
+        def fake(request):
+            import json
+            value = {"stages": [["ready:J1"]]} if "Choose your own ordered decomposition" in request["instructions"] else {"actions": ["wait"]}
+            return {"text": json.dumps(value), "input_tokens": 10, "output_tokens": 5,
+                    "status": "completed", "model": "SCRIPTED_TEST_ONLY"}
+        result = runner.run(fake, lambda event: None)
+        self.assertEqual(result["api_requests_started"], 28)
+        rows = [r for r in result["rows"] if r["arm"] != "F"]
+        self.assertTrue(all(r["status"] == "FAIL" and r["calls"] == 1 and r["tokens"] == 15 for r in rows))
 
 
 if __name__ == "__main__":

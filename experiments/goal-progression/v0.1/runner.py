@@ -110,7 +110,9 @@ def run(backend, emit):
     cases = world.cases()
     rows = [{"case": c["id"], "arm": arm, "status": "NOT_RUN", "calls": 0, "tokens": 0,
              "ticks": 0, "revisions": 0, "scope_rejections": 0, "physical_rejections": 0,
-             "stage_transitions": 0, "stage_reopenings": 0} for c in cases for arm in world.ARMS]
+             "stage_transitions": 0, "stage_reopenings": 0, "revision_attempts": 0,
+             "obsolete_routes_observed": [], "evidence_supported_route_corrections": [],
+             "unknown_usage_requests": 0} for c in cases for arm in world.ARMS]
     table = {(r["case"], r["arm"]): r for r in rows}
     ledger = Ledger(backend, emit)
     stop = "complete"
@@ -119,7 +121,16 @@ def run(backend, emit):
             # One initial plan shared by P/H/D and charged to each; F can plan privately
             # as part of its own action proposals. No selection or re-generation.
             payload = world.observation(case, world.initial(case), None, "F")
-            value, plan_tokens = ledger.call("plan", payload, [case["id"], "shared"])
+            before_use = (ledger.requests, ledger.tokens, ledger.unknown)
+            try:
+                value, plan_tokens = ledger.call("plan", payload, [case["id"], "shared"])
+            except Halt as exc:
+                if ledger.requests > before_use[0]:
+                    for arm in ("P", "H", "D"):
+                        table[case["id"], arm].update(status="UNCERTAIN", reason=str(exc),
+                            calls=ledger.requests-before_use[0], tokens=ledger.tokens-before_use[1],
+                            unknown_usage_requests=ledger.unknown-before_use[2])
+                raise
             plan = None
             try:
                 if type(value) is not dict or set(value) != {"stages"}:
@@ -128,16 +139,18 @@ def run(backend, emit):
             except ValueError:
                 pass
             emit({"kind": "shared_plan", "case": case["id"], "plan": plan, "tokens": plan_tokens})
+            for arm in ("P", "H", "D"):
+                row = table[case["id"], arm]
+                row.update(calls=1, tokens=plan_tokens)
+                if plan is None:
+                    row.update(status="FAIL", reason="invalid_initial_plan")
+                    emit({"kind": "case_end", "row": copy.deepcopy(row)})
             order = world.ARMS[ci:] + world.ARMS[:ci]
             for arm in order:
                 row = table[case["id"], arm]
+                if row["status"] == "FAIL":
+                    continue
                 row["status"] = "UNCERTAIN"
-                if arm != "F":
-                    row.update(calls=1, tokens=plan_tokens)
-                    if plan is None:
-                        row.update(status="FAIL", reason="invalid_initial_plan")
-                        emit({"kind": "case_end", "row": copy.deepcopy(row)})
-                        continue
                 current = None if arm == "F" else copy.deepcopy(plan)
                 state = world.initial(case)
                 used_evidence, notes = set(), ""
@@ -148,7 +161,15 @@ def run(backend, emit):
                     obs.update(remaining_calls=MAX_CALLS-row["calls"],
                                observed_logical_tokens=row["tokens"], logical_token_stop=LOGICAL_TOKEN_STOP,
                                notes=notes, last_events=last, used_revision_evidence=sorted(used_evidence))
-                    value, used = ledger.call("act", obs, [case["id"], arm])
+                    before_use = (ledger.requests, ledger.tokens, ledger.unknown)
+                    try:
+                        value, used = ledger.call("act", obs, [case["id"], arm])
+                    except Halt as exc:
+                        row["calls"] += ledger.requests-before_use[0]
+                        row["tokens"] += ledger.tokens-before_use[1]
+                        row["unknown_usage_requests"] += ledger.unknown-before_use[2]
+                        row["reason"] = str(exc)
+                        raise
                     row["calls"] += 1
                     row["tokens"] += used
                     if row["tokens"] > LOGICAL_TOKEN_STOP:
@@ -170,7 +191,9 @@ def run(backend, emit):
                             row["reason"] = "revision_not_available"
                             break
                         current, event = world.revise(case, state, current, arm, value["revision"], used_evidence)
+                        row["revision_attempts"] += 1
                         row["revisions"] += int(event["status"] == "accepted")
+                        row["evidence_supported_route_corrections"].extend(event["evidence_supported_route_corrections"])
                         last.append(event)
                     else:
                         actions = value["actions"]
@@ -192,6 +215,7 @@ def run(backend, emit):
                         row["scope_rejections"] += int(event["status"] == "scope_reject")
                         row["physical_rejections"] += int(event["status"] == "physical_reject")
                     row["ticks"] = state["tick"]
+                    row["obsolete_routes_observed"] = sorted(set(row["obsolete_routes_observed"]) | set(world.obsolete_routes(state, current)))
                     emit({"kind": "transition", "case": case["id"], "arm": arm, "events": copy.deepcopy(last),
                           "public_state": world.observation(case, state, current, arm), "row": copy.deepcopy(row)})
                 success = world.grade(case, state)
@@ -205,7 +229,21 @@ def run(backend, emit):
     for left, right in (("H", "P"), ("D", "H"), ("D", "F"), ("D", "P"), ("P", "F")):
         paired[f"{left}-{right}"] = [{"case": c["id"], "left": table[c["id"],left]["status"],
                                     "right": table[c["id"],right]["status"]} for c in cases]
-    result = {"stop": stop, "rows": rows, "pairs": paired, "api_requests_started": ledger.requests,
+    pair_summary = {}
+    for label, pairs in paired.items():
+        left, right = label.split("-")
+        counts = {"wins": 0, "losses": 0, "ties": 0, "unknown": 0}
+        for entry in pairs:
+            a, b = entry["left"], entry["right"]
+            if a not in ("PASS", "FAIL") or b not in ("PASS", "FAIL"):
+                counts["unknown"] += 1
+                continue
+            counts["ties" if a == b else ("wins" if a == "PASS" else "losses")] += 1
+            l, r = table[entry["case"], left], table[entry["case"], right]
+            entry["left_minus_right"] = {k: l[k]-r[k] for k in ("calls", "tokens", "ticks")}
+        pair_summary[label] = counts
+    result = {"stop": stop, "rows": rows, "pairs": paired, "pair_summary": pair_summary,
+              "api_requests_started": ledger.requests,
               "api_responses_observed": ledger.responses, "observed_tokens": ledger.tokens,
               "unknown_usage_requests": ledger.unknown,
               "complete": all(r["status"] in ("PASS", "FAIL") for r in rows),
