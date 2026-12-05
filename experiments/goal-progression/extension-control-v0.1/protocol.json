@@ -1,0 +1,22 @@
+{
+  "id": "extension-control-v0.1",
+  "date_jst": "2026-12-06",
+  "status": "posthoc archival diagnosis and prospectively fixed conditional continuation pilot",
+  "historical": {
+    "archive_sha256": "d311a854ab6a935f77e0acf8ce3e7bbf8bdad1727f904f19ac05096f0e9dcc82",
+    "original_run": 47470777537,
+    "scope": "All 128 allocation blocks, all 384 original trajectories, initial and post-response boundaries. No old labels changed. Actual solution counts use authoritative current tables offline only; public relaxation drops unknown costs/units/availability restrictions."
+  },
+  "selection": "All 128 original F journals considered. Earliest public-zero boundary per F path; eligibility remaining original calls>=4 and no future withdrawal (stable or notice already observed). Inventory all. First six eligible indices stable and first six change, before new inference. Do not select on old terminal outcome, true hidden solution count, or later model responses. No replacement.",
+  "arms": {
+    "F": "root-only, no public certificate",
+    "C": "same root and public observation plus optimistic extension diagnostic",
+    "P": "C plus state-achieved recovery milestone when public extension count zero; advice to postpone new commitments; no gate",
+    "H": "exact P observation and instruction; block physically legal new assignments until public extension count positive; allow all other physical actions subject to common validation; reopen on zero"
+  },
+  "scope": "At static checkpoint an extension preserving all current commitments is impossible when public relaxation is empty. Changing/clearing at least one current commitment is necessary in any eventual completion. This does not prove an immediate change is optimal: a new exploratory commitment might reveal valuable information. Public positive does not imply true feasibility. Controller is not a self-generated arbitrary hierarchy.",
+  "budget": "Original cumulative 10 calls, 30000 observed tokens, 30 ticks, charge all archived prefix cost equally. No new plan calls. Maximum exact 260 anticipated, hard cap 336. Single client, frozen transport/rate pacing, gpt-6-luna low max output1200. Same common observation and physical validator, actual rejected actions cost 1 tick. No retries/resampling/substitution. Infrastructure stop retains assigned rows.",
+  "offline_acceptance": "All 12 selected checkpoints have constructed physically valid H witnesses fitting remaining action calls/ticks; at least 4 have a physically legal new assignment initially blocked by H. Oracle witnesses not available to model/controller. If not met, retain preparation and do not launch. No selection on new model failures. Witness search restricted clear-mismatches-then-build; absence not proof impossible.",
+  "report": "All 48 continuation slots, matched C-F, P-C, H-P, H-F wins/losses/ties/unknown, root completion, stage recovery and reentry, physically legal blocks, additional calls/tokens/ticks. No population p-value or general efficacy PASS; 12 blocks cost-limited exploratory. Same H/P prompt before first actual block. Host certificate computation cost not equated to model tokens. Never label historical failed suffix as success. No outcome-dependent extension.",
+  "authorization": "New explicit source-bound authorization after successful offline prepare required. Ordinary source push no live."
+}
