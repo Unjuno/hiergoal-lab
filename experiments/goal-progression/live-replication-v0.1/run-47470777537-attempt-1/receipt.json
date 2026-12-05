@@ -1,0 +1,87 @@
+{
+  "schema": "hiergoal.replication.archive_receipt.v1",
+  "archive_date_jst": "2026-12-05",
+  "repository": "Unjuno/hiergoal-lab",
+  "run_id": 47470777537,
+  "run_attempt": 1,
+  "run_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47470777537",
+  "artifact_id": 15914230843,
+  "source_commit": "130008499c337fb71baa932352fbb74a50d878f0",
+  "execution_commit": "acdfceea07389f2692e2077b5a82f24941a965c4",
+  "manifest_sha256": "e86fe37f498a1e447a9503b4d77a7648e57c20d20a3b2873b0e013e528c91a6c",
+  "original_evidence": {
+    "path": "evidence.zip",
+    "bytes": 3169376,
+    "sha256": "d311a854ab6a935f77e0acf8ce3e7bbf8bdad1727f904f19ac05096f0e9dcc82",
+    "download_matches_published_github_artifact_digest": true,
+    "original_zip_modified": false,
+    "contains": [
+      "manifest.json",
+      "assignments.json",
+      "execution.json",
+      "scheduler.jsonl",
+      "summary.json",
+      "audit.json",
+      "all_160_case_journals_summaries_and_470_task_artifacts"
+    ]
+  },
+  "original_exact_copies": {
+    "summary.json": "ada76a1aa45032ce5df8663aec7d2564fa6f0ae9301cae143a5c0a8ed2055071",
+    "execution.json": "f61595742c8664765750b541ba4cb6e61762ea87eb98725bc2e695e678d90310",
+    "audit.json": "eb2392a2bc287476cacfadce8823f2b9052c8be86ef05e529f3255a92daf8210"
+  },
+  "derived_analysis_and_figures": "Separate from original evidence; no relabeling, resampling, model calls or frozen-source edits. mechanism review is post hoc descriptive. Statistical review checks the frozen analysis without importing it.",
+  "study_primary_decision": "FAIL",
+  "integrity_review": "PASS",
+  "assigned_outcomes": {
+    "PASS": 358,
+    "FAIL": 122,
+    "UNCERTAIN": 0,
+    "NOT_RUN": 0
+  },
+  "api_requests_during_analysis": 0,
+  "physical_usage": {
+    "requests": 3646,
+    "responses": 3646,
+    "input_tokens": 7918359,
+    "output_tokens": 1040412,
+    "total_tokens": 8958771,
+    "unknown_usage_requests": 0,
+    "observed_models": [
+      "gpt-6-luna"
+    ],
+    "unique_response_ids": 3646
+  },
+  "logical_usage": {
+    "calls": 3806,
+    "tokens": 9297928,
+    "shared_plans": 160
+  },
+  "billing_estimate": {
+    "usd": 1.3120419,
+    "basis": "Standard uncached input USD0.10 and output USD0.50 per million observed tokens; not billed cost or credit balance.",
+    "official_reference": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "actual_billing_observed": false
+  },
+  "limitations": [
+    "Second implementations by the same research assistant; not independent third-party attestation.",
+    "No provider signatures or guarantee that no unreported experiment exists.",
+    "API identifiers do not pin provider weights, hardware, or sampling; saved-response replay is deterministic but a new API run need not be.",
+    "Statistical coverage assumes the prespecified block sampling model; external validity and service drift are not covered by the numerical interval."
+  ],
+  "file_inventory": "archive_manifest.json",
+  "ci_logs_gzip_preserve_original_bytes": {
+    "live_job.log.gz": {
+      "uncompressed_bytes": 98038,
+      "uncompressed_sha256": "ae8a08cf63d69b21edfe6a6bd1505647decc18785c55999c6908d93d7260a613"
+    },
+    "source_preflight_job.log.gz": {
+      "uncompressed_bytes": 26807,
+      "uncompressed_sha256": "6e4f5d54f5ad0f98b735c02c0adf97339f4414230d6b53c759b1a149908089d9"
+    },
+    "prepare_job.log.gz": {
+      "uncompressed_bytes": 26923,
+      "uncompressed_sha256": "ee723519659c3b0db9f360aebbf42e0ec9757eb6281aab67834e2781129ca193"
+    }
+  }
+}

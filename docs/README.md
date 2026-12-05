@@ -1,7 +1,16 @@
 # ドキュメント索引
 
 この索引は、現在の結果、実験仕様、運用手順、当時の監査記録を読み分けるための入口である。
-最初に[研究の現在地・未解決点（2026-12-05）](research_status_ja.md)と[現行Goal progression系列](../experiments/goal-progression/README.md)を読む。
+最初に[研究報告](research_report_ja.md)、[研究の現在地・未解決点（2026-12-05）](research_status_ja.md)、[Goal progression系列](../experiments/goal-progression/README.md)を読む。
+完了した最終[replication・run 47470777537](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)は、
+**3,646実API要求・8,958,771 token、480割当（358 PASS・122 FAIL）、研究FAIL・整合性監査PASS**。
+主解析のallocationはF 107/128、full_off 83/128、scoped_off 77/128。
+scoped−fullの差の区間は[−23.09, +11.99]ポイント、scoped−Fは[−40.52, −7.96]ポイントで、
+凍結した標本抽出の仮定の下で同時被覆率は95%以上。後者は区間全体が負で、一般的優位性を支持しない。
+再現は凍結したreplicationの`prepare`と保存応答の`audit`で行い、API要求0。
+[コマンド](../experiments/goal-progression/README.md#api要求0での再現)と
+[原ZIP・receipt・図を含む保存先](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/)を参照。
+
 以下の2026-11-26/27資料は旧method/controlled-recovery系列の歴史的記録。
 過去資料の「次に実行する」「実APIは未確認」などの記述は、その資料を作成した時点の状況を表す。
 
@@ -9,9 +18,11 @@
 
 | 文書 | 用途 |
 |---|---|
+| [完了した最終replication](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md) | 160課題・480割当の結果、研究FAIL、再生・整合性PASS、原証拠と図 |
 | [当時の次期研究・実験計画（検討案）](experiment_plan_next_ja.md) | 歴史的草案。後続のv0.3とfactorialで実装・実行。確定仕様は各凍結版を参照 |
+| [統合研究報告](research_report_ja.md) | 自己生成目標の改訂、表示と実行ゲート、有限予算での比較を証拠に沿って統合 |
 | [研究の現在地・未解決点 — 2026-12-05](research_status_ja.md) | 現行研究の成果・未解決点・全証拠の位置づけ |
-| [Goal progression結果](../experiments/goal-progression/README.md) | factorial、v0.3、旧v0.1/v0.2の実測結果と保存記録 |
+| [Goal progression結果](../experiments/goal-progression/README.md) | 最終replication、factorial、v0.3、旧v0.1/v0.2の実測結果と保存記録 |
 | [Controlled Recovery構築・起動状況 — 2026-11-27](recovery_pilot_status_20261127_ja.md) | 新基盤の検証、実APIの期限切れキーによる停止、証拠と再開手順 |
 | [旧method結果 — 2026-11-26](results_20261126_ja.md) | 実行済みのStudy・Scale・Reliability、初期Hermesの結果と主張の範囲 |
 | [考察整理 — 2026-11-26](discussion_20261126_ja.md) | 観測事実、原因候補、未検証の仮説を区別する |
@@ -23,6 +34,7 @@
 
 | 文書 | 内容 | 読む際の注意 |
 |---|---|---|
+| [凍結replicationプロトコル](../experiments/goal-progression/replication-v0.1/README_ja.md) | 3条件・主解析128課題・記述的32課題、予算・対応解析・停止規則 | 実行済みの事前仕様。結論は結果と研究報告を参照 |
 | [Controlled Recovery Pilot](controlled_recovery_protocol_ja.md) | 同じ故障後状態から固定指示と一度の再計画を比較する24試行 | 新しい独立プロトコル。6固有課題の装置パイロットで、有効性の確証は行わない |
 | [比較実験プロトコル](method_study_ja.md) | 三方式、課題族、予算、故障、採点、解析、コマンド | プロトコル指紋対象。当時の本文を保持 |
 | [9要件の検証可能性監査](method_requirements_audit_ja.md) | R1〜R9の証拠と判定範囲 | プロトコル指紋対象。当時の本文を保持 |
@@ -77,9 +89,15 @@ Hermesのnative `/goal`・Kanbanへの統合や、OpenCode経路の実証結果�
 
 [リポジトリの入口へ戻る](../README.md)
 
-## 最新の実験結果
+## 最新の結果と先行系列
 
-[factorial：候補表示と実行ゲートの切り分け](../experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)。
+[replication：固定計画の助言表示を比較した最終実験](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)。
+3,646実API要求で全480行が完了し、事前の+15ポイント改善基準はFAIL。元の失敗・raw evidenceを保持する。
+
+[先行factorial：候補表示と実行ゲートの切り分け](../experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)。
 113実API要求、全15行を完了。表示条件に沿った成功差1課題、実際のゲート拒否0、一般的優位性は未確定。
 
 [v0.3：自己生成した具体目標の認識・改訂・実完遂と、主比較の負の結果](../experiments/goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)。119実API要求。原データ・装置の仕様伝達不足・未解決点を含む。
+
+v0.3とfactorialの232要求・562,245 tokenは既に終了した先行承認系列。
+replicationはユーザーの新たな許可による別の事前固定実験であり、成功率を版間で合算しない。

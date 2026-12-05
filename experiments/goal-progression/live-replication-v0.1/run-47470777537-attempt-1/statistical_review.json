@@ -1,0 +1,983 @@
+{
+  "review_type": "separate_internal_statistical_recalculation_not_external_attestation",
+  "source": "/workspace/scratch/0bb325c79ae1/evidence/progression-replication-v01-live-47470777537-1/summary.json",
+  "source_sha256": "ada76a1aa45032ce5df8663aec7d2564fa6f0ae9301cae143a5c0a8ed2055071",
+  "method": "Count pairs directly from rows; compute CP endpoints with scipy.stats.beta.ppf and exact positive-direction p-values with scipy.stats.binomtest. Do not import frozen analysis.py.",
+  "python_version": "3.12.16",
+  "scipy_version": "1.17.0",
+  "runtime_conditions_from_protocol": {
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "max_output_tokens": 1200,
+    "logical_calls_per_trajectory": 10,
+    "observed_token_stop": 30000,
+    "physical_tick_limit": 30,
+    "hierarchical_gate": "OFF_all_arms",
+    "goal_revision": false,
+    "concurrent_case_processes_max": 4,
+    "provider_hardware_clock_internal_batch": "unobserved"
+  },
+  "primary_decision": "FAIL",
+  "domains": {
+    "allocation": {
+      "task_blocks": 128,
+      "arms": {
+        "F": {
+          "assigned": 128,
+          "PASS": 107,
+          "FAIL": 21,
+          "success_rate": 0.8359375,
+          "reason_counts": {
+            "root": 107,
+            "logical_call_limit": 21
+          },
+          "all_assigned_resources": {
+            "calls": {
+              "sum": 984,
+              "median": 8.0,
+              "min": 4,
+              "max": 10
+            },
+            "tokens": {
+              "sum": 2473894,
+              "median": 19339.0,
+              "min": 9947,
+              "max": 29102
+            },
+            "ticks": {
+              "sum": 1983,
+              "median": 14.0,
+              "min": 13,
+              "max": 23
+            }
+          }
+        },
+        "full_off": {
+          "assigned": 128,
+          "PASS": 83,
+          "FAIL": 45,
+          "success_rate": 0.6484375,
+          "reason_counts": {
+            "logical_call_limit": 44,
+            "root": 83,
+            "incomplete_model_response": 1
+          },
+          "all_assigned_resources": {
+            "calls": {
+              "sum": 1131,
+              "median": 10.0,
+              "min": 5,
+              "max": 10
+            },
+            "tokens": {
+              "sum": 2806517,
+              "median": 23355.0,
+              "min": 12162,
+              "max": 27445
+            },
+            "ticks": {
+              "sum": 1943,
+              "median": 14.0,
+              "min": 12,
+              "max": 23
+            }
+          }
+        },
+        "scoped_off": {
+          "assigned": 128,
+          "PASS": 77,
+          "FAIL": 51,
+          "success_rate": 0.6015625,
+          "reason_counts": {
+            "logical_call_limit": 51,
+            "root": 77
+          },
+          "all_assigned_resources": {
+            "calls": {
+              "sum": 1174,
+              "median": 10.0,
+              "min": 6,
+              "max": 10
+            },
+            "tokens": {
+              "sum": 2796841,
+              "median": 22830.5,
+              "min": 14083,
+              "max": 26041
+            },
+            "ticks": {
+              "sum": 1874,
+              "median": 14.0,
+              "min": 11,
+              "max": 19
+            }
+          }
+        }
+      },
+      "condition_descriptive_only": {
+        "change": {
+          "F": {
+            "assigned": 59,
+            "PASS": 44
+          },
+          "full_off": {
+            "assigned": 59,
+            "PASS": 31
+          },
+          "scoped_off": {
+            "assigned": 59,
+            "PASS": 26
+          }
+        },
+        "stable": {
+          "F": {
+            "assigned": 69,
+            "PASS": 63
+          },
+          "full_off": {
+            "assigned": 69,
+            "PASS": 52
+          },
+          "scoped_off": {
+            "assigned": 69,
+            "PASS": 51
+          }
+        }
+      }
+    },
+    "artifact": {
+      "task_blocks": 32,
+      "arms": {
+        "F": {
+          "assigned": 32,
+          "PASS": 32,
+          "FAIL": 0,
+          "success_rate": 1.0,
+          "reason_counts": {
+            "root": 32
+          },
+          "all_assigned_resources": {
+            "calls": {
+              "sum": 135,
+              "median": 4.0,
+              "min": 3,
+              "max": 7
+            },
+            "tokens": {
+              "sum": 321684,
+              "median": 9691.5,
+              "min": 6883,
+              "max": 17783
+            },
+            "ticks": {
+              "sum": 432,
+              "median": 13.0,
+              "min": 11,
+              "max": 17
+            }
+          }
+        },
+        "full_off": {
+          "assigned": 32,
+          "PASS": 30,
+          "FAIL": 2,
+          "success_rate": 0.9375,
+          "reason_counts": {
+            "root": 30,
+            "physical_tick_limit": 2
+          },
+          "all_assigned_resources": {
+            "calls": {
+              "sum": 186,
+              "median": 5.0,
+              "min": 4,
+              "max": 10
+            },
+            "tokens": {
+              "sum": 445246,
+              "median": 12202.5,
+              "min": 9034,
+              "max": 25016
+            },
+            "ticks": {
+              "sum": 471,
+              "median": 12.5,
+              "min": 12,
+              "max": 30
+            }
+          }
+        },
+        "scoped_off": {
+          "assigned": 32,
+          "PASS": 29,
+          "FAIL": 3,
+          "success_rate": 0.90625,
+          "reason_counts": {
+            "root": 29,
+            "logical_call_limit": 3
+          },
+          "all_assigned_resources": {
+            "calls": {
+              "sum": 196,
+              "median": 6.0,
+              "min": 4,
+              "max": 10
+            },
+            "tokens": {
+              "sum": 453746,
+              "median": 13561.5,
+              "min": 8457,
+              "max": 24252
+            },
+            "ticks": {
+              "sum": 460,
+              "median": 13.0,
+              "min": 11,
+              "max": 27
+            }
+          }
+        }
+      },
+      "condition_descriptive_only": {
+        "change": {
+          "F": {
+            "assigned": 16,
+            "PASS": 16
+          },
+          "full_off": {
+            "assigned": 16,
+            "PASS": 14
+          },
+          "scoped_off": {
+            "assigned": 16,
+            "PASS": 13
+          }
+        },
+        "stable": {
+          "F": {
+            "assigned": 16,
+            "PASS": 16
+          },
+          "full_off": {
+            "assigned": 16,
+            "PASS": 16
+          },
+          "scoped_off": {
+            "assigned": 16,
+            "PASS": 16
+          }
+        }
+      }
+    }
+  },
+  "primary_comparisons": {
+    "scoped_off-full_off": {
+      "n": 128,
+      "wins": 20,
+      "losses": 26,
+      "both_PASS": 57,
+      "both_FAIL": 25,
+      "risk_difference": -0.046875,
+      "difference_percentage_points": -4.6875,
+      "discordance_interval_scipy_beta": [
+        0.2561817433317398,
+        0.47274773347451315
+      ],
+      "conditional_win_interval_scipy_beta": [
+        0.2558007335851239,
+        0.6268392250977377
+      ],
+      "risk_difference_interval": [
+        -0.23088929942754297,
+        0.11992591236123817
+      ],
+      "interval_percentage_points": [
+        -23.088929942754298,
+        11.992591236123818
+      ],
+      "one_sided_p_scipy_binomtest": 0.8490021934051697,
+      "observed_gain_at_least_15pp": false,
+      "true_gain_at_least_15pp_lower_bound_support": false,
+      "15pp_gain_excluded_by_upper_bound": true,
+      "positive_difference_excluded_by_upper_bound": false,
+      "frozen_rule_decision_independent": "FAIL"
+    },
+    "scoped_off-F": {
+      "n": 128,
+      "wins": 6,
+      "losses": 36,
+      "both_PASS": 71,
+      "both_FAIL": 15,
+      "risk_difference": -0.234375,
+      "difference_percentage_points": -23.4375,
+      "discordance_interval_scipy_beta": [
+        0.22827412723232252,
+        0.44042897967622396
+      ],
+      "conditional_win_interval_scipy_beta": [
+        0.040027430061340435,
+        0.3257562394275307
+      ],
+      "risk_difference_interval": [
+        -0.4051704993142688,
+        -0.0795506847407164
+      ],
+      "interval_percentage_points": [
+        -40.51704993142688,
+        -7.95506847407164
+      ],
+      "one_sided_p_scipy_binomtest": 0.9999997783147592,
+      "observed_gain_at_least_15pp": false,
+      "true_gain_at_least_15pp_lower_bound_support": false,
+      "15pp_gain_excluded_by_upper_bound": true,
+      "positive_difference_excluded_by_upper_bound": true,
+      "frozen_rule_decision_independent": "FAIL"
+    }
+  },
+  "all_row_statuses": {
+    "PASS": 358,
+    "FAIL": 122
+  },
+  "all_row_reasons": {
+    "root": 358,
+    "logical_call_limit": 119,
+    "incomplete_model_response": 1,
+    "physical_tick_limit": 2
+  },
+  "incomplete_response_rows": [
+    {
+      "case": "allocation-187333288-stable-r082",
+      "domain": "allocation",
+      "condition": "stable",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "incomplete_model_response",
+      "calls": 10,
+      "tokens": 26488,
+      "ticks": 13,
+      "incomplete_model_responses": 1
+    }
+  ],
+  "physical_usage_as_reported_not_recomputed_from_raw_responses": {
+    "api_requests_started": 3646,
+    "api_responses_observed": 3646,
+    "input_tokens": 7918359,
+    "output_tokens": 1040412,
+    "observed_tokens": 8958771,
+    "unknown_usage_requests": 0,
+    "observed_models": [
+      "gpt-6-luna"
+    ],
+    "response_ids_unique": true,
+    "global_request_numbers_contiguous": true
+  },
+  "all_assigned_logical_calls": 3806,
+  "all_assigned_logical_tokens": 9297928,
+  "confidence_interpretation": {
+    "per_parameter_interval_coverage_at_least": 0.9875,
+    "per_comparison_risk_difference_coverage_at_least": 0.975,
+    "two_comparison_simultaneous_coverage_at_least": 0.95,
+    "model_assumptions": "IID allocation task/model-sampling blocks; paired arms within blocks; frozen generator/prompt/budget/execution policy. No independence between comparisons or CP intervals is assumed for union bounds.",
+    "uncertainty_not_covered": "Model drift and response dependence, pseudorandom task sampling, one fixed graph family, prompt changes from exploratory factorial, limited action vocabulary, and external validity."
+  },
+  "scientific_conclusions_ja": [
+    "事前固定した主判定はFAIL。単に正方向の検定が有意でないためではなく、両比較の保守的上限が+15ポイント未満だからである。",
+    "scoped対fullは観測差が負だが区間が0をまたぐ。小さな正の効果、負の効果、差なしを区別できず、同等性を示していない。",
+    "scoped対Fは保守的区間全体が負であり、固定された推論範囲と標本モデルの下でscoped方式の達成確率が低いという方向を支持する。正方向のp値を逆方向検定のp値に読み替えてはいない。",
+    "どちらの事前比較も観測+15ポイント基準を満たさず、真の+15ポイント以上を下限で支持する比較もない。",
+    "安定・変更とartifactは記述用であり、追加の確証的検定はしていない。いずれにもscopedの集計成功数がfullまたはFを上回る狭い条件はない。個別課題のscoped勝利は集団全体の便益に置き換えない。",
+    "処置は助言リストの内容と長さ、入力tokenと文脈量を含む助言表示方式全体。特定の階層推論認知機構を分離した効果ではない。対Fには外部計画の生成・提示費用を含む。全ゲートOFF・改訂なしなので、拒否や適応の有効性を直接検定していない。",
+    "過去の具体化要求下での構造改訂と実成果物完成の一例は、この負の方式比較によって消えない。しかし、その機構の存在から自由方式への追加便益を主張できない。",
+    "旧factorialの1課題の差は、この新しい課題分布・正しい助言表示プロンプトへの追試拡張では一般的な正方向の便益として再現しなかった。プロンプトは同一でないため、旧観測が誤りだったという結論ではない。"
+  ],
+  "validation_checks": [
+    {
+      "check": "unique_case_arm_rows",
+      "actual": 480,
+      "expected": 480,
+      "pass": true
+    },
+    {
+      "check": "all_assigned_trajectories",
+      "actual": 480,
+      "expected": 480,
+      "pass": true
+    },
+    {
+      "check": "all_rows_terminal",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "schedule_completed",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "allocation_case_count",
+      "actual": 128,
+      "expected": 128,
+      "pass": true
+    },
+    {
+      "check": "allocation_row_count",
+      "actual": 384,
+      "expected": 384,
+      "pass": true
+    },
+    {
+      "check": "allocation_complete_assignment",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "allocation_F_counts",
+      "actual": {
+        "PASS": 107,
+        "FAIL": 21
+      },
+      "expected": {
+        "PASS": 107,
+        "FAIL": 21
+      },
+      "pass": true
+    },
+    {
+      "check": "allocation_F_resources",
+      "actual": {
+        "calls": {
+          "sum": 984,
+          "median": 8.0,
+          "min": 4,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 2473894,
+          "median": 19339.0,
+          "min": 9947,
+          "max": 29102
+        },
+        "ticks": {
+          "sum": 1983,
+          "median": 14.0,
+          "min": 13,
+          "max": 23
+        }
+      },
+      "expected": {
+        "calls": {
+          "sum": 984,
+          "median": 8.0,
+          "min": 4,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 2473894,
+          "median": 19339.0,
+          "min": 9947,
+          "max": 29102
+        },
+        "ticks": {
+          "sum": 1983,
+          "median": 14.0,
+          "min": 13,
+          "max": 23
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "allocation_full_off_counts",
+      "actual": {
+        "FAIL": 45,
+        "PASS": 83
+      },
+      "expected": {
+        "FAIL": 45,
+        "PASS": 83
+      },
+      "pass": true
+    },
+    {
+      "check": "allocation_full_off_resources",
+      "actual": {
+        "calls": {
+          "sum": 1131,
+          "median": 10.0,
+          "min": 5,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 2806517,
+          "median": 23355.0,
+          "min": 12162,
+          "max": 27445
+        },
+        "ticks": {
+          "sum": 1943,
+          "median": 14.0,
+          "min": 12,
+          "max": 23
+        }
+      },
+      "expected": {
+        "calls": {
+          "sum": 1131,
+          "median": 10.0,
+          "min": 5,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 2806517,
+          "median": 23355.0,
+          "min": 12162,
+          "max": 27445
+        },
+        "ticks": {
+          "sum": 1943,
+          "median": 14.0,
+          "min": 12,
+          "max": 23
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "allocation_scoped_off_counts",
+      "actual": {
+        "FAIL": 51,
+        "PASS": 77
+      },
+      "expected": {
+        "FAIL": 51,
+        "PASS": 77
+      },
+      "pass": true
+    },
+    {
+      "check": "allocation_scoped_off_resources",
+      "actual": {
+        "calls": {
+          "sum": 1174,
+          "median": 10.0,
+          "min": 6,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 2796841,
+          "median": 22830.5,
+          "min": 14083,
+          "max": 26041
+        },
+        "ticks": {
+          "sum": 1874,
+          "median": 14.0,
+          "min": 11,
+          "max": 19
+        }
+      },
+      "expected": {
+        "calls": {
+          "sum": 1174,
+          "median": 10.0,
+          "min": 6,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 2796841,
+          "median": 22830.5,
+          "min": 14083,
+          "max": 26041
+        },
+        "ticks": {
+          "sum": 1874,
+          "median": 14.0,
+          "min": 11,
+          "max": 19
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_case_count",
+      "actual": 32,
+      "expected": 32,
+      "pass": true
+    },
+    {
+      "check": "artifact_row_count",
+      "actual": 96,
+      "expected": 96,
+      "pass": true
+    },
+    {
+      "check": "artifact_complete_assignment",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "artifact_F_counts",
+      "actual": {
+        "PASS": 32
+      },
+      "expected": {
+        "PASS": 32
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_F_resources",
+      "actual": {
+        "calls": {
+          "sum": 135,
+          "median": 4.0,
+          "min": 3,
+          "max": 7
+        },
+        "tokens": {
+          "sum": 321684,
+          "median": 9691.5,
+          "min": 6883,
+          "max": 17783
+        },
+        "ticks": {
+          "sum": 432,
+          "median": 13.0,
+          "min": 11,
+          "max": 17
+        }
+      },
+      "expected": {
+        "calls": {
+          "sum": 135,
+          "median": 4.0,
+          "min": 3,
+          "max": 7
+        },
+        "tokens": {
+          "sum": 321684,
+          "median": 9691.5,
+          "min": 6883,
+          "max": 17783
+        },
+        "ticks": {
+          "sum": 432,
+          "median": 13.0,
+          "min": 11,
+          "max": 17
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_full_off_counts",
+      "actual": {
+        "PASS": 30,
+        "FAIL": 2
+      },
+      "expected": {
+        "PASS": 30,
+        "FAIL": 2
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_full_off_resources",
+      "actual": {
+        "calls": {
+          "sum": 186,
+          "median": 5.0,
+          "min": 4,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 445246,
+          "median": 12202.5,
+          "min": 9034,
+          "max": 25016
+        },
+        "ticks": {
+          "sum": 471,
+          "median": 12.5,
+          "min": 12,
+          "max": 30
+        }
+      },
+      "expected": {
+        "calls": {
+          "sum": 186,
+          "median": 5.0,
+          "min": 4,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 445246,
+          "median": 12202.5,
+          "min": 9034,
+          "max": 25016
+        },
+        "ticks": {
+          "sum": 471,
+          "median": 12.5,
+          "min": 12,
+          "max": 30
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_scoped_off_counts",
+      "actual": {
+        "PASS": 29,
+        "FAIL": 3
+      },
+      "expected": {
+        "PASS": 29,
+        "FAIL": 3
+      },
+      "pass": true
+    },
+    {
+      "check": "artifact_scoped_off_resources",
+      "actual": {
+        "calls": {
+          "sum": 196,
+          "median": 6.0,
+          "min": 4,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 453746,
+          "median": 13561.5,
+          "min": 8457,
+          "max": 24252
+        },
+        "ticks": {
+          "sum": 460,
+          "median": 13.0,
+          "min": 11,
+          "max": 27
+        }
+      },
+      "expected": {
+        "calls": {
+          "sum": 196,
+          "median": 6.0,
+          "min": 4,
+          "max": 10
+        },
+        "tokens": {
+          "sum": 453746,
+          "median": 13561.5,
+          "min": 8457,
+          "max": 24252
+        },
+        "ticks": {
+          "sum": 460,
+          "median": 13.0,
+          "min": 11,
+          "max": 27
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_wins",
+      "actual": 20,
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_losses",
+      "actual": 26,
+      "expected": 26,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_ties",
+      "actual": 82,
+      "expected": 82,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_decision",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_risk_difference",
+      "independent": -0.046875,
+      "frozen_summary": -0.046875,
+      "absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_one_sided_p",
+      "independent": 0.8490021934051697,
+      "frozen_summary": 0.8490021934051806,
+      "absolute_error": 1.0880185641326534e-14,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_interval_lower",
+      "independent": -0.23088929942754297,
+      "frozen_summary": -0.23088929942754352,
+      "absolute_error": 5.551115123125783e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_interval_upper",
+      "independent": 0.11992591236123817,
+      "frozen_summary": 0.11992591236123862,
+      "absolute_error": 4.440892098500626e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_q_lower",
+      "independent": 0.2561817433317398,
+      "frozen_summary": 0.25618174333173926,
+      "absolute_error": 5.551115123125783e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_q_upper",
+      "independent": 0.47274773347451315,
+      "frozen_summary": 0.47274773347451365,
+      "absolute_error": 4.996003610813204e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_theta_lower",
+      "independent": 0.2558007335851239,
+      "frozen_summary": 0.25580073358512356,
+      "absolute_error": 3.3306690738754696e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-full_off_theta_upper",
+      "independent": 0.6268392250977377,
+      "frozen_summary": 0.626839225097738,
+      "absolute_error": 3.3306690738754696e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_wins",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_losses",
+      "actual": 36,
+      "expected": 36,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_ties",
+      "actual": 86,
+      "expected": 86,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_decision",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_risk_difference",
+      "independent": -0.234375,
+      "frozen_summary": -0.234375,
+      "absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_one_sided_p",
+      "independent": 0.9999997783147592,
+      "frozen_summary": 0.9999997783147605,
+      "absolute_error": 1.3322676295501878e-15,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_interval_lower",
+      "independent": -0.4051704993142688,
+      "frozen_summary": -0.40517049931426924,
+      "absolute_error": 4.440892098500626e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_interval_upper",
+      "independent": -0.0795506847407164,
+      "frozen_summary": -0.0795506847407164,
+      "absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_q_lower",
+      "independent": 0.22827412723232252,
+      "frozen_summary": 0.22827412723232227,
+      "absolute_error": 2.498001805406602e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_q_upper",
+      "independent": 0.44042897967622396,
+      "frozen_summary": 0.44042897967622446,
+      "absolute_error": 4.996003610813204e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_theta_lower",
+      "independent": 0.040027430061340435,
+      "frozen_summary": 0.040027430061340456,
+      "absolute_error": 2.0816681711721685e-17,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "scoped_off-F_theta_upper",
+      "independent": 0.3257562394275307,
+      "frozen_summary": 0.3257562394275305,
+      "absolute_error": 1.6653345369377348e-16,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    {
+      "check": "primary_decision",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "pass": true
+    },
+    {
+      "check": "reported_token_addition",
+      "actual": 8958771,
+      "expected": 8958771,
+      "pass": true
+    }
+  ],
+  "check_count": 48,
+  "mismatch_count": 0,
+  "maximum_numeric_absolute_error": 1.0880185641326534e-14,
+  "api_requests_during_review": 0,
+  "frozen_files_modified": false,
+  "final_report_modified": false
+}

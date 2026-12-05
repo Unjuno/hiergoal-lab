@@ -14,12 +14,46 @@ of invalid actions. Earlier negative and incomplete results remain part of the e
 
 ## Current findings — 2026-12-05 JST
 
-**Start with [研究の現在地・未解決点 (Japanese)](docs/research_status_ja.md).**
-The authorized experiment series is complete: 119 actual OpenAI Responses requests
-in v0.3 and 113 in the subsequent factorial study, all gpt-6-luna / low. Total usage
-was 232 requests and 562,245 tokens. Different protocols are not pooled as a success rate.
+**Start with the [research report (Japanese)](docs/research_report_ja.md) and
+[current findings and unresolved questions](docs/research_status_ja.md).**
+The final prospective [replication, run 47470777537](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md),
+completed **3,646 actual OpenAI Responses requests and 8,958,771 tokens**, using
+gpt-6-luna / low. All **160 task blocks and 480 assignments** were retained:
+**358 task PASS and 122 task FAIL**. The prespecified **study decision is FAIL**;
+semantic replay and the independent implementation of integrity checks both **PASS**.
+Integrity checks establish recorded consistency, not external or provider attestation.
 
-### Display and enforcement separated
+| Task family | Free baseline F | Full advice, gate OFF | Scoped advice, gate OFF |
+| --- | ---: | ---: | ---: |
+| Allocation, primary | 107/128 | 83/128 | 77/128 |
+| Artifact, descriptive | 32/32 | 30/32 | 29/32 |
+
+| Primary contrast | Observed success difference | Conservative confidence interval |
+| --- | ---: | ---: |
+| Scoped − full advice | −4.69 percentage points | [−23.09, +11.99] percentage points |
+| Scoped − F | −23.44 percentage points | [−40.52, −7.96] percentage points |
+
+The two intervals have **at least 95% joint coverage** under the frozen sampling
+assumptions. Both upper bounds are below the prespecified +15-point practical
+improvement threshold. Scoped advice also performed worse than F throughout its
+interval in this allocation setting. This does not establish a general benefit or
+general harm from hierarchical methods. The F comparison includes the cost of the
+shared planning call; the full/scoped comparison shares that cost and the same plan.
+
+All 160 full/scoped initial request pairs differed only in `suggested_actions`.
+There were zero scope rejections and zero goal revisions. The archive preserves the
+[summary](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/summary.json),
+[receipt](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/receipt.json),
+[original evidence ZIP](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/evidence.zip),
+and [figures](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/results.svg).
+The frozen apparatus, prompts, model, finite budgets and task generator define the
+scope of these findings.
+
+### Earlier exploration: display and enforcement separated
+
+The previous, separately authorized v0.3 and factorial series used 119 + 113 = 232
+actual requests and 562,245 tokens. That series was closed before the user's renewed
+authorization for the replication above. Different protocols are not pooled as a success rate.
 
 The [factorial follow-up](experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)
 crossed full/scoped action suggestions with gate OFF/ON on three new tasks, plus a
@@ -35,9 +69,9 @@ finished: 7 PASS and 8 FAIL, with every failure reaching its ten-call limit.
 **There were zero scope rejections.** Replaying all 43 action responses from the six
 gate-ON trajectories with only enforcement removed gave identical physical states,
 root outcomes and ticks. The observed success difference cannot be explained by
-actual gate blocking on those histories. Scoped presentation shows a benefit candidate
-on one task; independent model draws, three shared task blocks and partial fixed
-ordering do not establish a general causal effect or general superiority.
+actual gate blocking on those histories. The benefit candidate on one task motivated
+the larger replication; it did not reproduce as the prespecified practical benefit.
+The original three shared task blocks and partial fixed ordering remain exploratory evidence.
 
 The prior unstated global predicate-uniqueness rule was disclosed in this new version,
 along with the artifact predicates' inspection-cache requirement. All three new plans
@@ -61,18 +95,22 @@ omission, not three independent hierarchy-execution failures. A separate actual
 proposal replay also demonstrated an overly strict intermediate condition preventing
 a valid build. All 32 v0.3 slots, including 7 FAIL and 8 NOT_RUN, remain archived.
 
-These findings separate recognition, revision authority, proposal display, actual
-enforcement, and completion under a finite budget. **General efficacy remains
-unestablished.** The fixed series ends here; no outcome-based additional trials were run.
+These earlier findings separate recognition, revision authority, proposal display,
+actual enforcement, and finite-budget completion. The replication evaluates fixed
+advice, so its negative result does not erase the bounded adaptation example.
+**General efficacy remains unestablished.** The final replication is complete;
+no outcome-based extension was run under its authorization.
 
 ## Repository map
 
 | Area | Role |
 | --- | --- |
-| [Latest factorial result](experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md) | All 15 outcomes, raw evidence and display/enforcement separation |
+| [Completed replication](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md) | All 480 outcomes, study FAIL, integrity PASS, original evidence and figures |
+| [Research report](docs/research_report_ja.md) | Completed experiment synthesis, practical threshold, uncertainty and scope |
+| [Earlier factorial result](experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md) | All 15 outcomes, raw evidence and display/enforcement separation |
 | [Pre-v0.3 design draft (Japanese)](docs/experiment_plan_next_ja.md) | Historical draft; implementation decisions and results are recorded separately |
 | [Current research synthesis](docs/research_status_ja.md) | Claims, evidence boundaries, and prioritized unresolved questions |
-| [Goal progression](experiments/goal-progression/README.md) | Frozen apparatus, factorial and adaptation results, earlier comparisons and raw evidence |
+| [Goal progression](experiments/goal-progression/README.md) | Frozen replication apparatus, earlier factorial/adaptation findings and raw evidence |
 | [Trajectory research](experiments/trajectory/README.md) | Finite-resource theory, synthetic control models and earlier live pilots |
 | [Natural proposal replay](experiments/natural-errors/v0.1/README_ja.md) | Retrospective evidence; generic validation is not hierarchy-specific benefit |
 | [Controlled recovery](experiments/controlled-recovery/README.md) | Historical matched repair study; not arbitrary structural adaptation |
@@ -94,10 +132,14 @@ Python 3.11+ and the standard library. The latest apparatus was tested with Pyth
 ```bash
 git clone https://github.com/Unjuno/hiergoal-lab.git
 cd hiergoal-lab
-python -m unittest discover -s experiments/goal-progression/factorial-v0.1 -p 'test_*.py' -v
-python experiments/goal-progression/factorial-v0.1/runner.py prepare --output runs/progression-factorial-v01-prepare
+python experiments/goal-progression/replication-v0.1/runner.py prepare --output runs/progression-replication-v01-prepare
+python -m zipfile -e experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/evidence.zip runs/progression-replication-v01-replay
+python experiments/goal-progression/replication-v0.1/runner.py audit --output runs/progression-replication-v01-replay
 ```
 
+These commands make **zero API requests**. Use fresh output directories. Preparation
+checks the frozen apparatus; replay checks saved responses and transitions without
+new inference. Neither is an additional sample of model performance.
 For the earlier study, use `python -m unittest discover -s tests -v` and the
 [historical protocol](docs/method_study_ja.md). Preparation and scripted/oracle tests
 do not measure live model efficacy. For historical replay, use the exact source
@@ -109,14 +151,15 @@ Source manifests, raw experimental outcomes, negative results and missing assign
 must not be edited to improve conclusions. Ordinary pushes for the current progression
 workflows perform offline validation. A paid run requires an explicit live selection
 with its exact prepared manifest, or a workflow's validated one-time
-authorization-only commit on the reviewed source. Both completed runs were explicitly
-authorized by the user and passed preflight checks. Their authorization records cannot
-be reused. Specification corrections were introduced only in the new factorial version;
-the frozen v0.3 source remains available for exact replay. Existing workflows are
+authorization-only commit on the reviewed source. The replication used a new authorization
+following the earlier series. Completed runs were explicitly authorized and passed
+their preparation checks; their authorization records cannot be reused. Specification
+changes were introduced in new versions, preserving earlier frozen sources and outcomes.
+Existing workflows are
 historical execution paths, not permission to repeat runs. Any next study requires
 a separate protocol and deliberate resource decision.
 
-Original Actions artifacts have finite retention. The factorial, v0.3 and isolation results include their
+Original Actions artifacts have finite retention. The replication, factorial, v0.3 and isolation results include their
 original ZIPs; the isolation apparatus also preserves the original v0.2 journal.
 Earlier Git summaries and selected trace projections alone are not the raw logs.
 See [contribution and preservation rules](CONTRIBUTING.md). Never commit credentials.

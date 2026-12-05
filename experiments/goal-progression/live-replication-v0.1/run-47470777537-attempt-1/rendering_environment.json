@@ -1,0 +1,10 @@
+{
+  "purpose": "Derived static scientific figures; no model API calls",
+  "python": "3.12.16",
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "backend": "Agg",
+  "source_summary_sha256": "ada76a1aa45032ce5df8663aec7d2564fa6f0ae9301cae143a5c0a8ed2055071",
+  "source": "plot_results.py",
+  "api_requests": 0
+}

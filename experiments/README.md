@@ -3,10 +3,23 @@
 ## 現行研究系列 — 2026-12-05
 
 [Goal progression](goal-progression/README.md) はモデルが構成した中間目標の達成・移行制御と構造適応を調べる現行系列。
-最新の[factorial実測](goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)は113実API要求・287,874token、3課題×5条件で7 PASS・8 FAIL。
+最終の事前固定[replication実測・run 47470777537](goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)を完了した。
+**3,646実API要求・8,958,771 token、160課題・480割当、358 PASS・122 FAIL。研究判定はFAIL、整合性監査はPASS。**
+モデルはgpt-6-luna / low。主解析のallocationはF 107/128、full_off 83/128、scoped_off 77/128。
+scoped−fullの差の区間は[−23.09, +11.99]ポイント、scoped−Fは[−40.52, −7.96]ポイントで、
+凍結した標本抽出の仮定の下で2区間の同時被覆率は95%以上。両者とも事前の+15ポイント基準を上限で下回り、
+scoped−Fは区間全体が負だった。この有限条件の結果から階層手法一般の有効性・無効性へ一般化しない。
+全480行、[集計](goal-progression/live-replication-v0.1/run-47470777537-attempt-1/summary.json)、
+[原ZIP](goal-progression/live-replication-v0.1/run-47470777537-attempt-1/evidence.zip)、
+[receipt](goal-progression/live-replication-v0.1/run-47470777537-attempt-1/receipt.json)、
+[図](goal-progression/live-replication-v0.1/run-47470777537-attempt-1/results.svg)を保存。
+解釈は[統合研究報告](../docs/research_report_ja.md)、API要求0の再現手順は[系列索引](goal-progression/README.md#api要求0での再現)を参照。
+
+先行する探索的な[factorial実測](goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)は113実API要求・287,874token、3課題×5条件で7 PASS・8 FAIL。
 表示を絞った両条件が成功した1課題を観測。ゲート拒否0、ON6軌道・43応答の同一提案OFF再生も全物理状態一致。
-表示の便益候補を実際の拒否効果や一般的優位性と同一視しない。原ZIPと全行・独立集計を保存。
-今回の実験列はv0.3と合わせて232実要求・562,245tokenで終了。成功率を版間で合算しない。
+この1課題の便益候補を受けて上記の別実験を行ったが、事前指定した実用的改善は再現されなかった。
+当時の原ZIPと全行・独立集計を保存。v0.3と合わせた232実要求・562,245tokenは、
+新たな許可によるreplicationより前に終了した別の承認系列である。成功率を版間で合算しない。
 
 [v0.3実測](goal-progression/live-v0.3/run-47429696658-attempt-1/README_ja.md)は119実API要求・274,371token。
 具体化要求下で自己選択した目標の追加の診断質問を伴わない認識・実改訂・成果物完遂を1例観測。
@@ -19,7 +32,7 @@
 所与制約への明示診断は2/2正答、構造修正1件を観測したが撤回側は8要求で未完遂。
 8件の単発提示比較と同一提案の制御再生を分離し、旧Fの中断地点は別runの追加2要求で完遂した。
 旧判定は不変で、原ZIPと再現コードを保全した。
-[研究の現在地・未解決点](../docs/research_status_ja.md)と[新しい研究索引](research_index.json)を参照。
+[研究の現在地・未解決点](../docs/research_status_ja.md)と[研究索引](research_index.json)を参照。
 以下のmethod用 `index.json` は2026-11-26の歴史的スナップショットとして保持する。
 
 ## 事後再生 — 2026-12-04

@@ -1,8 +1,33 @@
 # リポジトリ構成
 
-**2026-12-05の現行構成は[研究の現在地](research_status_ja.md)・[Goal progression索引](../experiments/goal-progression/README.md)・[研究索引](../experiments/research_index.json)を参照。** 以下の本文は旧method系列の構成記録として保持する。
+**2026-12-05の研究成果は[統合研究報告](research_report_ja.md)・[研究の現在地](research_status_ja.md)・[Goal progression索引](../experiments/goal-progression/README.md)・[研究索引](../experiments/research_index.json)を参照。**
 
-現在の研究対象は、Hermesを必要としない三方式の比較実験である。
+最終[replication・run 47470777537](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)は完了。
+**3,646実API要求・8,958,771 token、480割当（358 PASS・122 FAIL）、研究FAIL・整合性監査PASS**。
+allocationはF 107/128、full_off 83/128、scoped_off 77/128。
+scoped−fullの差の区間は[−23.09, +11.99]ポイント、scoped−Fは[−40.52, −7.96]ポイント。
+凍結した標本抽出の仮定の下で2区間の同時被覆率は95%以上。後者の負の差はこの有限条件の結果であり、
+階層手法一般の有効性・無効性を確定しない。先行v0.3＋factorialの232要求は別の承認系列として保存する。
+
+## 現行の研究装置と証拠
+
+| 場所 | 役割 |
+|---|---|
+| [replication実測保存先](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/) | 完了結果のREADME、summary、receipt、原evidence.zip、図。元480行を保全 |
+| [replication v0.1](../experiments/goal-progression/replication-v0.1/README_ja.md) | 160課題・480割当の事前固定比較、3方式、並列API実行、対応解析と再生 |
+| [factorial v0.1](../experiments/goal-progression/factorial-v0.1/README_ja.md) | 候補表示と実行ゲートを分離した過去の探索的比較 |
+| [progression v0.3](../experiments/goal-progression/v0.3/README_ja.md) | 自己生成した目標述語の改訂、割当と実成果物の物理環境 |
+| [研究報告](research_report_ja.md) | 実測、条件付き理論、主張範囲、未解決点 |
+| [実験索引](../experiments/goal-progression/README.md) | 各版の原ZIP・集計・照合記録 |
+
+実行済み装置と元結果は凍結し、現在の結論は報告と索引で更新する。通常のソースpushはAPIを呼ばない。有料実行は明示許可に基づく別の承認記録と正確なmanifestを必要とする。
+
+[再現コマンド](../experiments/goal-progression/README.md#api要求0での再現)は凍結replicationの`prepare`と、
+ZIPを新しいディレクトリへ展開した後の`audit`を使う。API要求0で装置準備と保存軌跡の再生を確認する。
+
+以下は旧method系列の構成記録として保持する。本文中の「現在」「最新」は当時の時点を指す。
+
+旧method系列の研究対象は、Hermesを必要としない三方式の比較実験だった。
 初期の外付けHermes制御器も、実験履歴と再現手順のために保持する。
 この文書は役割と読む順序を整理し、既存のコード・採点・アーカイブの配置は変更しない。
 
@@ -11,12 +36,12 @@
 | 場所 | 役割 |
 |---|---|
 | [README](../README.md) | 現在地と実行入口 |
-| [最新結果](results_20261126_ja.md) / [考察](discussion_20261126_ja.md) | 実験結果、根拠、解釈の限界 |
+| [旧method結果](results_20261126_ja.md) / [当時の考察](discussion_20261126_ja.md) | 旧系列の実験結果、根拠、解釈の限界 |
 | [文書索引](README.md) | 仕様、運用手順、歴史的監査への案内 |
 | [experiments](../experiments/README.md) | 公開結果と当時のmanifest・検証記録 |
 | [CONTRIBUTING](../CONTRIBUTING.md) | 変更・検証・証拠保全の方針 |
 
-## 2. 現行の比較実験：`hiergoal/study*`
+## 2. 旧method比較実験：`hiergoal/study*`
 
 | ファイル | 責務 | 確認したい問い |
 |---|---|---|
@@ -32,7 +57,7 @@
 | [`study_archive.py`](../hiergoal/study_archive.py) | 公開許可項目への投影、レシート、ハッシュ・再集計検証 | 何を公開し、元結果との対応をどう確認するか |
 
 変更箇所を探す際は、[比較実験プロトコル](method_study_ja.md)と対象関数を対応させる。
-採点はモデルの自己申告ではなくホスト側で行う。現在の再計画は失敗した葉の指示を更新する方式で、
+採点はモデルの自己申告ではなくホスト側で行う。この旧系列の再計画は失敗した葉の指示を更新する方式で、
 階層の分割・統合を実装したものではない。
 
 ## 3. 初期Hermes経路
@@ -50,7 +75,7 @@
 | [`scripts`](../scripts) | Hermes導入、バックエンド設定、実行補助、stream集計 |
 
 この経路は[Hermes CI手順](ci_experiments_ja.md)から使う。
-`fixtures/`と`evaluation/`は初期Hermes課題用であり、現行method studyの採点は`study_tasks.py`側にある。
+`fixtures/`と`evaluation/`は初期Hermes課題用であり、旧method studyの採点は`study_tasks.py`側にある。
 
 ## 4. テストとworkflow
 
@@ -113,7 +138,7 @@
 - [v2.4再監査](method_reaudit_v2_4_ja.md)
 - [v2.5修正記録](method_resume_v2_5_ja.md)
 
-これらは当時の本文を保持する。現在の進捗は[最新結果](results_20261126_ja.md)に記載し、
+これらは当時の本文を保持する。旧系列の進捗は[旧method結果](results_20261126_ja.md)に記録し、
 仕様変更は新しい指紋とmanifestで扱う。異なる版の記録を混合したり、旧結果を上書きしたりしない。
 `study_suite`もソース・モデル・分析条件の互換性を検査する。
 

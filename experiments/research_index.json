@@ -1,10 +1,10 @@
 {
   "schema": "hiergoal.research_index.v1",
   "as_of_date_jst": "2026-12-05",
-  "source_snapshot": "02bf0d01bb8b041b5f285bc846c32a8c68ec1e17",
+  "source_snapshot": "acdfceea07389f2692e2077b5a82f24941a965c4",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
-  "latest_protocol": "experiments/goal-progression/factorial-v0.1/protocol.json",
+  "latest_protocol": "experiments/goal-progression/replication-v0.1/protocol.json",
   "general_efficacy": "NOT_ESTABLISHED",
   "new_model_requests_during_organization": 0,
   "progression_runs": [
@@ -179,7 +179,7 @@
       "id": "U1",
       "priority": "core",
       "topic": "end-to-end advantage over F/P",
-      "latest_evidence": "One new factorial block shows scoped presentation success while F/full fail; other blocks all fail/all pass. General and reproducible benefit unestablished."
+      "latest_evidence": "New prespecified 128-block replication FAIL: scoped-F -23.4375 pp with conservative interval entirely negative; scoped-full -4.6875 pp with interval crossing zero. Both upper bounds exclude the required +15 pp practical gain. General efficacy remains unestablished."
     },
     {
       "id": "U2",
@@ -191,17 +191,19 @@
       "id": "U3",
       "priority": "core",
       "topic": "isolate enforcement from advisory context and model variation",
-      "latest_evidence": "Full closed-loop display × gate factorial completed on three blocks. Zero observed scope rejections; removing gate from six recorded proposal sequences leaves all physical states identical. Display-associated success difference in one block; model variation and general effect unresolved."
+      "latest_evidence": "Prior factorial fixed-proposal gate removal changed no states. New all-gates-OFF replication isolates a whole suggestion-display policy including content and length; the hypothesized benefit was not supported. Cognitive mediation and gate benefit in other worlds remain unresolved."
     },
     {
       "id": "U4",
       "priority": "high",
-      "topic": "conditions of benefit and harm"
+      "topic": "conditions of benefit and harm",
+      "latest_evidence": "Documented harmful intermediate constraints and post-hoc obsolete-goal waiting. Conditions across broader task distributions remain unmeasured."
     },
     {
       "id": "U5",
       "priority": "high",
-      "topic": "resource tradeoffs"
+      "topic": "resource tradeoffs",
+      "latest_evidence": "Replicated finite call/token/tick budgets with planning cost charged to both advisory arms. Most failures hit call limit. Total hardware compute or energy not equalized; no causal attribution of all differences to overhead."
     },
     {
       "id": "U6",
@@ -212,7 +214,7 @@
       "id": "U7",
       "priority": "operations",
       "topic": "separate budgets and robust common interface",
-      "latest_evidence": "New public plan contract corrected; all three new shared plans valid. Old v0.3 failure retained; correction alone not causally evaluated."
+      "latest_evidence": "Completed real API run and replay; 41 frozen files, 480 independently graded roots and 470 artifacts agree; separate SciPy numerical check agrees. This is internal consistency, not third-party or provider attestation."
     },
     {
       "id": "U8",
@@ -316,12 +318,141 @@
         "structural_revisions": 0,
         "scope": "Reevaluation of unchanged achieved-state predicates; not structural adaptation."
       }
+    },
+    {
+      "version": "replication-v0.1",
+      "path": "experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/",
+      "apparatus_commit": "130008499c337fb71baa932352fbb74a50d878f0",
+      "execution_commit": "acdfceea07389f2692e2077b5a82f24941a965c4",
+      "manifest_sha256": "e86fe37f498a1e447a9503b4d77a7648e57c20d20a3b2873b0e013e528c91a6c",
+      "run_id": 47470777537,
+      "run_attempt": 1,
+      "summary": "experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/summary.json",
+      "receipt": "experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/receipt.json",
+      "original_evidence_zip": "experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/evidence.zip",
+      "assigned_cases": 160,
+      "assigned": 480,
+      "terminal": 480,
+      "outcomes": {
+        "PASS": 358,
+        "FAIL": 122,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "api_requests": 3646,
+      "observed_tokens": 8958771,
+      "complete": true,
+      "audit": "PASS",
+      "primary_decision": "FAIL",
+      "allocation_successes": {
+        "F": 107,
+        "full_off": 83,
+        "scoped_off": 77
+      },
+      "allocation_blocks": 128,
+      "artifact_descriptive_successes": {
+        "F": 32,
+        "full_off": 30,
+        "scoped_off": 29
+      },
+      "artifact_blocks": 32,
+      "scope_rejections": 0,
+      "accepted_structural_revisions": 0,
+      "primary_comparisons": {
+        "scoped_off-full_off": {
+          "left": "scoped_off",
+          "right": "full_off",
+          "wins": 20,
+          "losses": 26,
+          "ties": 82,
+          "unresolved_pairs": 0,
+          "observed_complete_pairs": 128,
+          "assigned_expected_pairs": 128,
+          "observed_complete_pair_difference": -0.046875,
+          "risk_difference": -0.046875,
+          "risk_difference_interval": {
+            "lower": -0.23088929942754352,
+            "upper": 0.11992591236123862,
+            "discordance_interval": [
+              0.25618174333173926,
+              0.47274773347451365
+            ],
+            "conditional_win_interval": [
+              0.25580073358512356,
+              0.626839225097738
+            ],
+            "confidence_at_least": 0.975,
+            "method": "Exact conservative CP rectangle for discordance probability and conditional win probability"
+          },
+          "one_sided_exact_p": 0.8490021934051806,
+          "decision": "FAIL",
+          "positive_effect_test_pass": false,
+          "observed_difference_at_least_15pp": false,
+          "true_difference_at_least_15pp_supported": false,
+          "practical_threshold_excluded": true
+        },
+        "scoped_off-F": {
+          "left": "scoped_off",
+          "right": "F",
+          "wins": 6,
+          "losses": 36,
+          "ties": 86,
+          "unresolved_pairs": 0,
+          "observed_complete_pairs": 128,
+          "assigned_expected_pairs": 128,
+          "observed_complete_pair_difference": -0.234375,
+          "risk_difference": -0.234375,
+          "risk_difference_interval": {
+            "lower": -0.40517049931426924,
+            "upper": -0.0795506847407164,
+            "discordance_interval": [
+              0.22827412723232227,
+              0.44042897967622446
+            ],
+            "conditional_win_interval": [
+              0.040027430061340456,
+              0.3257562394275305
+            ],
+            "confidence_at_least": 0.975,
+            "method": "Exact conservative CP rectangle for discordance probability and conditional win probability"
+          },
+          "one_sided_exact_p": 0.9999997783147605,
+          "decision": "FAIL",
+          "positive_effect_test_pass": false,
+          "observed_difference_at_least_15pp": false,
+          "true_difference_at_least_15pp_supported": false,
+          "practical_threshold_excluded": true
+        }
+      },
+      "failure_reasons": {
+        "logical_call_limit": 119,
+        "physical_tick_limit": 2,
+        "incomplete_model_response": 1
+      },
+      "general_efficacy": "NOT_ESTABLISHED"
     }
   ],
-  "latest_report": "experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md",
-  "current_operations_issue": "The previously unstated uniqueness rule and artifact predicate cache requirements were disclosed in the new factorial version. Three new plans were valid. Old source/outcomes remain unchanged; wording effect is not isolated.",
-  "new_model_requests_during_current_execution": 232,
+  "latest_report": "experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md",
+  "current_operations_issue": "Completed. All 160 shared plans were valid, all 480 assignments retained; 119 call-limit failures, 2 tick-limit failures, 1 incomplete action response. No infrastructure stop or unknown usage. Old specification omission and old outcomes remain unchanged.",
+  "new_model_requests_during_current_execution": 3646,
   "current_execution_usage": {
+    "api_requests_started": 3646,
+    "api_responses_observed": 3646,
+    "input_tokens": 7918359,
+    "output_tokens": 1040412,
+    "observed_tokens": 8958771,
+    "unknown_usage_requests": 0,
+    "estimated_standard_uncached_usd": 1.3120419,
+    "actual_billing_observed": false,
+    "outcomes_pooled": false,
+    "fixed_series_ended": true,
+    "separate_protocol_after_renewed_user_authorization": true
+  },
+  "integrated_research_report": "docs/research_report_ja.md",
+  "research_unit_status": "COMPLETED_WITH_NEGATIVE_PRIMARY_RESULT",
+  "latest_primary_decision": "FAIL",
+  "latest_integrity_review": "PASS",
+  "previous_authorization_series_usage": {
     "v0.3_requests": 119,
     "factorial_v0.1_requests": 113,
     "physical_requests_total": 232,

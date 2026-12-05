@@ -1,0 +1,138 @@
+{
+  "schema": "hiergoal.archive_file_manifest.v1",
+  "self_excluded": true,
+  "files": {
+    "README_ja.md": {
+      "bytes": 15361,
+      "sha256": "fc90139bc7a0baf26d48111046ecce113523b312e5e9ed90b6ba5998bf0f06cb"
+    },
+    "audit.json": {
+      "bytes": 28558,
+      "sha256": "eb2392a2bc287476cacfadce8823f2b9052c8be86ef05e529f3255a92daf8210"
+    },
+    "condition_outcomes.csv": {
+      "bytes": 499,
+      "sha256": "604b1391e63d2dd7fe6eca576565fb2f761da2f1712b2b8c56e39566b8f78d97"
+    },
+    "evidence.zip": {
+      "bytes": 3169376,
+      "sha256": "d311a854ab6a935f77e0acf8ce3e7bbf8bdad1727f904f19ac05096f0e9dcc82"
+    },
+    "execution.json": {
+      "bytes": 552,
+      "sha256": "f61595742c8664765750b541ba4cb6e61762ea87eb98725bc2e695e678d90310"
+    },
+    "execution_provenance.json": {
+      "bytes": 1412,
+      "sha256": "329b433e8988eaa61a392ade191fc748ea66259125fd99aae438c8d5cf19c303"
+    },
+    "export_tables.py": {
+      "bytes": 6134,
+      "sha256": "2bf60dba6ed185f9f159e11784d72b3d00c23d1a8317d6b1820cf190dc7264d9"
+    },
+    "github_artifacts.json": {
+      "bytes": 1674,
+      "sha256": "0dad8895fa352fb843c6bc149b66512eeebc79373b9ac7ca7bce71fb7b8dd843"
+    },
+    "github_log_summary.json": {
+      "bytes": 1559,
+      "sha256": "09687209f37749f23951c67e10acebd5f6c5d98ec148be1ceefc27419ada42d9"
+    },
+    "github_run.json": {
+      "bytes": 13426,
+      "sha256": "88c61be3383f790113d20d9d81fe70af8c8d1781cdcba4b8ce5ac2b59e38dfb8"
+    },
+    "integrity_review.json": {
+      "bytes": 308750,
+      "sha256": "0fb2a3cffc2610da7c9b8207fb01b09c358c4e6dbb7c06ebf88098ab28c581f1"
+    },
+    "integrity_review.py": {
+      "bytes": 44013,
+      "sha256": "11103885196e99b567d424e0b9e62947aae6ed6905ad74a7b946ff665a202c7e"
+    },
+    "live_job.log.gz": {
+      "bytes": 14267,
+      "sha256": "4b909348b9f26df394e2fa0283cfbb69eecb1949ef0fe6d59eeb210a797a73bf"
+    },
+    "local_replay.json": {
+      "bytes": 30935,
+      "sha256": "7ec37ec9386f277fc8f521a05364db74fd316178f2e98bc68866c4cf77b59431"
+    },
+    "mechanism_review.json.gz": {
+      "bytes": 106083,
+      "sha256": "e8eb51851f83f4c6c9cc193f40319e2b931c0cc2548e204feb2540ffa632827b"
+    },
+    "mechanism_review.py": {
+      "bytes": 28301,
+      "sha256": "61c38a6382b5b8a822dfdfcf98e2fbfb111d596694ac08d4a02b1fc221d3260f"
+    },
+    "mechanism_summary.json": {
+      "bytes": 46479,
+      "sha256": "b67602ca14ae8117b06f188fd22738b18715a63e76a9f7be6bb25f9d84ac55c3"
+    },
+    "mechanism_summary.md": {
+      "bytes": 5445,
+      "sha256": "9042af0d65902b92550f5fa7f784bb58148cb8a36503bea0d23e368d34dc8fd4"
+    },
+    "model_requests.csv": {
+      "bytes": 893365,
+      "sha256": "e0c094670e513645f1c23c27d3594c99b25054909a94295e043268f9fea94fe1"
+    },
+    "plot_results.py": {
+      "bytes": 6201,
+      "sha256": "2c888116391cb8fc9e674030c32a4acd51ec6ea2ddb639b8317336db0273c192"
+    },
+    "prepare_job.log.gz": {
+      "bytes": 6870,
+      "sha256": "84f4692cea04d4f1ce754052546758ecf0f2549fe2455da59429cb463042e90a"
+    },
+    "primary_contrasts.csv": {
+      "bytes": 438,
+      "sha256": "10451292f85ce4806bc2f09536afc4cdcf09bb260a228705bb4f8b9f3605340a"
+    },
+    "receipt.json": {
+      "bytes": 3514,
+      "sha256": "70035838deefbc215f04297e13d35db95fb28fea484b4f6c9633aaae37c2f910"
+    },
+    "rendering_environment.json": {
+      "bytes": 309,
+      "sha256": "2ae9d9efa62d32b6e96c2c716239d2d4c2362924fefc6968107d0329924b78f9"
+    },
+    "resources.csv": {
+      "bytes": 698,
+      "sha256": "13319793ea3a8bd54b23988a61b81db6254141f2dc1075c0084b8a7ecc52d1db"
+    },
+    "results.png": {
+      "bytes": 297917,
+      "sha256": "99bde41b067c5f64873bf7da4ea69689a2a3bf80085374c0e4cfd1f4de0e281d"
+    },
+    "results.svg": {
+      "bytes": 158260,
+      "sha256": "7955d8cc6a61541326fcabba9239f9da7bda268f0d791a6c25abd0db7fa729be"
+    },
+    "source_preflight_job.log.gz": {
+      "bytes": 6817,
+      "sha256": "c83044150698862c28f68a635e23a1d870bdc06a2e084cb631b465092134ac28"
+    },
+    "statistical_review.json": {
+      "bytes": 25078,
+      "sha256": "764ef39f4f662f238e3377162b3639bf8b384b82b52106119c7f2404f6f3dff8"
+    },
+    "statistical_review.py": {
+      "bytes": 12147,
+      "sha256": "9911ef62a98bb7d10df82ce5532c015e6f9c112cbbe18da6d30b5a35d3b55ed5"
+    },
+    "statistical_review_ja.md": {
+      "bytes": 8148,
+      "sha256": "0233c89c1b71281963fc75d4a1051e0c1e5dcc229665d1e24e4a03e6d46e10a2"
+    },
+    "summary.json": {
+      "bytes": 1002245,
+      "sha256": "ada76a1aa45032ce5df8663aec7d2564fa6f0ae9301cae143a5c0a8ed2055071"
+    },
+    "trials.csv": {
+      "bytes": 58728,
+      "sha256": "790350b2638187952f553a9b21de1a4ad929d93f156ac675b7306f4ed80608d0"
+    }
+  }
+}

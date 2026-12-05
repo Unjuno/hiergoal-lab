@@ -1,0 +1,15 @@
+{
+  "started_at_utc": "2026-12-05T03:01:13.622673+00:00",
+  "github_sha": "acdfceea07389f2692e2077b5a82f24941a965c4",
+  "github_run_id": "47470777537",
+  "github_run_attempt": "1",
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "parallel_case_processes": 4,
+  "initial_assigned_case_alone": true,
+  "minimum_request_interval_seconds": 0.75,
+  "model_hardware_clock_internal_batch": "Provider-managed; unobserved"
+}

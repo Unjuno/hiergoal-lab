@@ -1,0 +1,3 @@
+comparison,assigned_expected_pairs,observed_complete_pairs,wins,losses,ties,unresolved_pairs,risk_difference,interval_lower,interval_upper,one_sided_exact_p,decision,true_difference_at_least_15pp_supported
+scoped_off-full_off,128,128,20,26,82,0,-0.046875,-0.23088929942754352,0.11992591236123862,0.8490021934051806,FAIL,False
+scoped_off-F,128,128,6,36,86,0,-0.234375,-0.40517049931426924,-0.0795506847407164,0.9999997783147605,FAIL,False

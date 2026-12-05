@@ -1,0 +1,13 @@
+domain,arm,condition,assigned,PASS,FAIL,UNCERTAIN,NOT_RUN
+allocation,F,stable,69,63,6,0,0
+allocation,F,change,59,44,15,0,0
+allocation,full_off,stable,69,52,17,0,0
+allocation,full_off,change,59,31,28,0,0
+allocation,scoped_off,stable,69,51,18,0,0
+allocation,scoped_off,change,59,26,33,0,0
+artifact,F,stable,16,16,0,0,0
+artifact,F,change,16,16,0,0,0
+artifact,full_off,stable,16,16,0,0,0
+artifact,full_off,change,16,14,2,0,0
+artifact,scoped_off,stable,16,16,0,0,0
+artifact,scoped_off,change,16,13,3,0,0

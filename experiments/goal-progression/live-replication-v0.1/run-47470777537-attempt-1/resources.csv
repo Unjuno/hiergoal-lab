@@ -1,0 +1,7 @@
+domain,arm,assigned,PASS,FAIL,UNCERTAIN,NOT_RUN,calls_median,calls_min,calls_max,calls_sum,tokens_median,tokens_min,tokens_max,tokens_sum,ticks_median,ticks_min,ticks_max,ticks_sum
+allocation,F,128,107,21,0,0,8.0,4,10,984,19339.0,9947,29102,2473894,14.0,13,23,1983
+allocation,full_off,128,83,45,0,0,10.0,5,10,1131,23355.0,12162,27445,2806517,14.0,12,23,1943
+allocation,scoped_off,128,77,51,0,0,10.0,6,10,1174,22830.5,14083,26041,2796841,14.0,11,19,1874
+artifact,F,32,32,0,0,0,4.0,3,7,135,9691.5,6883,17783,321684,13.0,11,17,432
+artifact,full_off,32,30,2,0,0,5.0,4,10,186,12202.5,9034,25016,445246,12.5,12,30,471
+artifact,scoped_off,32,29,3,0,0,6.0,4,10,196,13561.5,8457,24252,453746,13.0,11,27,460

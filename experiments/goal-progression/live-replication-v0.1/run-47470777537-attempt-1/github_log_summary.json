@@ -1,0 +1,52 @@
+{
+  "run": {
+    "id": 47470777537,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "acdfceea07389f2692e2077b5a82f24941a965c4",
+    "run_attempt": 1,
+    "run_started_at": "2026-12-05T03:00:26Z",
+    "updated_at": "2026-12-05T03:49:59Z",
+    "html_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47470777537"
+  },
+  "summary": {
+    "additional_api_requests_during_analysis": 0,
+    "api_requests_started": 3646,
+    "api_responses_observed": 3646,
+    "billing_receipt_observed": false,
+    "coordinator": {
+      "current_interval": 0.75,
+      "max_observed_input_tokens": 2933,
+      "minimum_rpm": 10000,
+      "minimum_tpm": 10000000,
+      "model": "gpt-6-luna",
+      "requests": 3646,
+      "responses": 3646,
+      "stop_reason": ""
+    },
+    "estimated_standard_uncached_usd": 1.3120419,
+    "global_request_numbers_contiguous": true,
+    "historical_outcomes_changed": false,
+    "input_tokens": 7918359,
+    "observed_models": [
+      "gpt-6-luna"
+    ],
+    "observed_tokens": 8958771,
+    "origin": "LIVE_OPENAI",
+    "output_tokens": 1040412,
+    "response_ids_unique": true,
+    "schedule_completed": true,
+    "stop": "complete",
+    "unknown_usage_requests": 0,
+    "unstarted_cases": []
+  },
+  "replay": {
+    "api_requests": 0,
+    "audit": "PASS",
+    "requests_replayed": 3646,
+    "schedule_completed": true,
+    "scope": "Semantic replay and artifact equality; incomplete coverage remains explicit, not provider attestation.",
+    "task_artifacts_verified": 470
+  },
+  "case_finished_count": 160
+}

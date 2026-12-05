@@ -1,0 +1,1134 @@
+{
+  "matches_ci_audit": true,
+  "replay": {
+    "audit": "PASS",
+    "api_requests": 0,
+    "schedule_completed": true,
+    "requests_replayed": 3646,
+    "task_artifacts_verified": 470,
+    "cases": [
+      {
+        "case": "allocation-153155304-stable-r000",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-147154590-change-r001",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-176506619-change-r002",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-177538319-stable-r003",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-183034481-change-r004",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-157760476-stable-r005",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-162825793-change-r006",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-132190278-change-r007",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-179259008-stable-r008",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-119934341-stable-r009",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-155220792-change-r010",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-127542199-stable-r011",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-112971555-stable-r012",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-136200121-change-r013",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-104501275-stable-r014",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-144205282-change-r015",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-188939510-stable-r016",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-187203308-change-r017",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-138928896-change-r018",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-177842667-change-r019",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-108805612-stable-r020",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-159799103-stable-r021",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-110806402-change-r022",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-178723078-stable-r023",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-103542860-change-r024",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-126558698-stable-r025",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-124750520-stable-r026",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-151550500-stable-r027",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-166251567-change-r028",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-114441841-stable-r029",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-191224848-change-r030",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-199271620-stable-r031",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-178800982-stable-r032",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-193127295-stable-r033",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 18,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-198568368-stable-r034",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-195823766-change-r035",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-166879253-change-r036",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-124981844-stable-r037",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-165968910-stable-r038",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-180567613-change-r039",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-146710963-stable-r040",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-121576010-stable-r041",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-169792851-stable-r042",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-132328522-change-r043",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 27,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-195953954-change-r044",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-131349690-change-r045",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-138185896-change-r046",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-187777068-change-r047",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-165283740-change-r048",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-189724264-change-r049",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-120529219-change-r050",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-145481372-stable-r051",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 27,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-101770478-stable-r052",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-128507445-change-r053",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-113150572-stable-r054",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-183138691-stable-r055",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-151612891-stable-r056",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-162550086-stable-r057",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-158016602-stable-r058",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-177465842-stable-r059",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 19,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-110295267-stable-r060",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-155318415-stable-r061",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-113023466-stable-r062",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-139293687-change-r063",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-149925655-change-r064",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-184371211-change-r065",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-172900725-stable-r066",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-108723268-stable-r067",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-161686649-stable-r068",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-126014909-stable-r069",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-101909836-stable-r070",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-106926400-change-r071",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-186068630-change-r072",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-117406223-stable-r073",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-166918550-change-r074",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-129903937-change-r075",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-163116963-change-r076",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-124357456-change-r077",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-114008558-stable-r078",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-194661353-change-r079",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-172861755-stable-r080",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-172955717-change-r081",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-187333288-stable-r082",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-186769784-stable-r083",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-199730646-stable-r084",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-105621066-change-r085",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-126795805-stable-r086",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-163997215-stable-r087",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-159144200-change-r088",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-147406913-change-r089",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-129922344-stable-r090",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-115173807-stable-r091",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-164930132-change-r092",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-128093559-stable-r093",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-185912786-stable-r094",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-103530382-stable-r095",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 27,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-147652367-change-r096",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-191642896-stable-r097",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 18,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-151716898-change-r098",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 27,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-111301445-stable-r099",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-191702065-change-r100",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-127188960-change-r101",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-110479889-stable-r102",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-135700436-stable-r103",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-106760774-change-r104",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-138725079-stable-r105",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-158525928-change-r106",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-194857720-stable-r107",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 21,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-112851294-change-r108",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 27,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-191266747-change-r109",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-131522877-stable-r110",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 18,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-101719947-change-r111",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-113464898-change-r112",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-158431365-change-r113",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-199561968-stable-r114",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-116417491-stable-r115",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-131398793-stable-r116",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-182643473-stable-r117",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 19,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-119208589-change-r118",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-180749718-change-r119",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-168753499-stable-r120",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-186981634-stable-r121",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 26,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-159513130-change-r122",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-199445913-change-r123",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 25,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-144051818-change-r124",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 28,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-159987766-stable-r125",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-189452875-change-r126",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 29,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "allocation-114957921-stable-r127",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 0
+      },
+      {
+        "case": "artifact-215541956-stable-r128",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-250412422-change-r129",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 18,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-207905121-stable-r130",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-259945085-change-r131",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-296461980-stable-r132",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 13,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-227799335-change-r133",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 16,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-290077367-stable-r134",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-202032492-change-r135",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 24,
+        "task_artifacts_verified": 13
+      },
+      {
+        "case": "artifact-251488130-stable-r136",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 11,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-263546569-change-r137",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 17,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-234561854-stable-r138",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 11,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-283431652-change-r139",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 23,
+        "task_artifacts_verified": 11
+      },
+      {
+        "case": "artifact-234395778-stable-r140",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-292724721-change-r141",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 17,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-209999721-stable-r142",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-282512345-change-r143",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-220585381-stable-r144",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-220369555-change-r145",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 22,
+        "task_artifacts_verified": 13
+      },
+      {
+        "case": "artifact-282501879-stable-r146",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-282197847-change-r147",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 16,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-252854253-stable-r148",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-218736141-change-r149",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 15,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-222116593-stable-r150",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-259738141-change-r151",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-265563963-stable-r152",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 14,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-284293196-change-r153",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 15,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-231190232-stable-r154",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-235038083-change-r155",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 16,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-234669729-stable-r156",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-292088746-change-r157",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 20,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-206037747-stable-r158",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 12,
+        "task_artifacts_verified": 15
+      },
+      {
+        "case": "artifact-209386078-change-r159",
+        "audit": "PASS",
+        "api_requests": 0,
+        "requests_replayed": 17,
+        "task_artifacts_verified": 13
+      }
+    ],
+    "scope": "Semantic replay and artifact equality; incomplete coverage remains explicit, not provider attestation."
+  },
+  "local_python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+}

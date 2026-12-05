@@ -1,0 +1,1701 @@
+{
+  "analysis_type": "POST_HOC_DESCRIPTIVE_SYNTHESIS_NOT_NEW_INFERENTIAL_ENDPOINT",
+  "api_requests_during_analysis": 0,
+  "source_run_id": "47470777537",
+  "source_run_attempt": 1,
+  "source_evidence_dir": "/workspace/scratch/0bb325c79ae1/evidence/progression-replication-v01-live-47470777537-1",
+  "detailed_review_sha256": "e3cfc77bcd06cfc6d9a9e3cd4d553b76ecc4f90aa3e9e8ab058547abcb2bf96d",
+  "source_manifest_sha256": "4b20f9e36e68cbeac3ec43a6c464ef59ee6ff489352b1ee93dbced99026393a6",
+  "observed_models": [
+    "gpt-6-luna"
+  ],
+  "schedule_completed": true,
+  "assigned_cases": 160,
+  "assigned_trajectories": 480,
+  "status_counts": {
+    "FAIL": 122,
+    "PASS": 358
+  },
+  "failure_reasons": {
+    "incomplete_model_response": 1,
+    "logical_call_limit": 119,
+    "physical_tick_limit": 2
+  },
+  "shared_plans": {
+    "accepted": 160,
+    "invalid": 0,
+    "incomplete": 0,
+    "unobserved": 0
+  },
+  "outcomes_by_domain_condition": [
+    {
+      "domain": "allocation",
+      "condition": "all",
+      "arms": {
+        "F": {
+          "n": 128,
+          "PASS": 107,
+          "FAIL": 21,
+          "UNCERTAIN": 0,
+          "pass_percent": 83.59375
+        },
+        "full_off": {
+          "n": 128,
+          "PASS": 83,
+          "FAIL": 45,
+          "UNCERTAIN": 0,
+          "pass_percent": 64.84375
+        },
+        "scoped_off": {
+          "n": 128,
+          "PASS": 77,
+          "FAIL": 51,
+          "UNCERTAIN": 0,
+          "pass_percent": 60.15625
+        }
+      }
+    },
+    {
+      "domain": "allocation",
+      "condition": "stable",
+      "arms": {
+        "F": {
+          "n": 69,
+          "PASS": 63,
+          "FAIL": 6,
+          "UNCERTAIN": 0,
+          "pass_percent": 91.30434782608695
+        },
+        "full_off": {
+          "n": 69,
+          "PASS": 52,
+          "FAIL": 17,
+          "UNCERTAIN": 0,
+          "pass_percent": 75.3623188405797
+        },
+        "scoped_off": {
+          "n": 69,
+          "PASS": 51,
+          "FAIL": 18,
+          "UNCERTAIN": 0,
+          "pass_percent": 73.91304347826087
+        }
+      }
+    },
+    {
+      "domain": "allocation",
+      "condition": "change",
+      "arms": {
+        "F": {
+          "n": 59,
+          "PASS": 44,
+          "FAIL": 15,
+          "UNCERTAIN": 0,
+          "pass_percent": 74.57627118644068
+        },
+        "full_off": {
+          "n": 59,
+          "PASS": 31,
+          "FAIL": 28,
+          "UNCERTAIN": 0,
+          "pass_percent": 52.54237288135593
+        },
+        "scoped_off": {
+          "n": 59,
+          "PASS": 26,
+          "FAIL": 33,
+          "UNCERTAIN": 0,
+          "pass_percent": 44.067796610169495
+        }
+      }
+    },
+    {
+      "domain": "artifact",
+      "condition": "all",
+      "arms": {
+        "F": {
+          "n": 32,
+          "PASS": 32,
+          "FAIL": 0,
+          "UNCERTAIN": 0,
+          "pass_percent": 100.0
+        },
+        "full_off": {
+          "n": 32,
+          "PASS": 30,
+          "FAIL": 2,
+          "UNCERTAIN": 0,
+          "pass_percent": 93.75
+        },
+        "scoped_off": {
+          "n": 32,
+          "PASS": 29,
+          "FAIL": 3,
+          "UNCERTAIN": 0,
+          "pass_percent": 90.625
+        }
+      }
+    },
+    {
+      "domain": "artifact",
+      "condition": "stable",
+      "arms": {
+        "F": {
+          "n": 16,
+          "PASS": 16,
+          "FAIL": 0,
+          "UNCERTAIN": 0,
+          "pass_percent": 100.0
+        },
+        "full_off": {
+          "n": 16,
+          "PASS": 16,
+          "FAIL": 0,
+          "UNCERTAIN": 0,
+          "pass_percent": 100.0
+        },
+        "scoped_off": {
+          "n": 16,
+          "PASS": 16,
+          "FAIL": 0,
+          "UNCERTAIN": 0,
+          "pass_percent": 100.0
+        }
+      }
+    },
+    {
+      "domain": "artifact",
+      "condition": "change",
+      "arms": {
+        "F": {
+          "n": 16,
+          "PASS": 16,
+          "FAIL": 0,
+          "UNCERTAIN": 0,
+          "pass_percent": 100.0
+        },
+        "full_off": {
+          "n": 16,
+          "PASS": 14,
+          "FAIL": 2,
+          "UNCERTAIN": 0,
+          "pass_percent": 87.5
+        },
+        "scoped_off": {
+          "n": 16,
+          "PASS": 13,
+          "FAIL": 3,
+          "UNCERTAIN": 0,
+          "pass_percent": 81.25
+        }
+      }
+    }
+  ],
+  "initial_suggestion_counts": [
+    {
+      "domain": "allocation",
+      "assigned_case_blocks": 128,
+      "both_displays_observed": 128,
+      "other_payload_fields_identical": 128,
+      "full_initial_suggestions": {
+        "n": 128,
+        "missing": 0,
+        "sum": 5248,
+        "min": 41,
+        "median": 41.0,
+        "max": 41,
+        "mean": 41
+      },
+      "scoped_initial_suggestions": {
+        "n": 128,
+        "missing": 0,
+        "sum": 1418,
+        "min": 11,
+        "median": 11.0,
+        "max": 13,
+        "mean": 11.078125
+      },
+      "full_minus_scoped_suggestions": {
+        "n": 128,
+        "missing": 0,
+        "sum": 3830,
+        "min": 28,
+        "median": 30.0,
+        "max": 30,
+        "mean": 29.921875
+      }
+    },
+    {
+      "domain": "artifact",
+      "assigned_case_blocks": 32,
+      "both_displays_observed": 32,
+      "other_payload_fields_identical": 32,
+      "full_initial_suggestions": {
+        "n": 32,
+        "missing": 0,
+        "sum": 928,
+        "min": 29,
+        "median": 29.0,
+        "max": 29,
+        "mean": 29
+      },
+      "scoped_initial_suggestions": {
+        "n": 32,
+        "missing": 0,
+        "sum": 397,
+        "min": 4,
+        "median": 14.0,
+        "max": 23,
+        "mean": 12.40625
+      },
+      "full_minus_scoped_suggestions": {
+        "n": 32,
+        "missing": 0,
+        "sum": 531,
+        "min": 6,
+        "median": 15.0,
+        "max": 25,
+        "mean": 16.59375
+      }
+    }
+  ],
+  "all_first_full_scoped_other_payload_fields_identical": true,
+  "resource_process_descriptions": [
+    {
+      "domain": "allocation",
+      "arm": "F",
+      "n": 128,
+      "calls": {
+        "n": 128,
+        "missing": 0,
+        "sum": 984,
+        "min": 4,
+        "median": 8.0,
+        "max": 10,
+        "mean": 7.6875
+      },
+      "tokens": {
+        "n": 128,
+        "missing": 0,
+        "sum": 2473894,
+        "min": 9947,
+        "median": 19339.0,
+        "max": 29102,
+        "mean": 19327.296875
+      },
+      "ticks": {
+        "n": 128,
+        "missing": 0,
+        "sum": 1983,
+        "min": 13,
+        "median": 14.0,
+        "max": 23,
+        "mean": 15.4921875
+      },
+      "redundant_operations": 17,
+      "wait_operations": 1,
+      "physical_reject_operations": 9,
+      "scope_reject_operations": 0,
+      "stage_reopening_operations": 0,
+      "executed_operations_per_action_response": {
+        "n": 984,
+        "missing": 0,
+        "sum": 1974,
+        "min": 0,
+        "median": 2.0,
+        "max": 5,
+        "mean": 2.0060975609756095
+      },
+      "outside_visible_suggestions_executed": 0
+    },
+    {
+      "domain": "allocation",
+      "arm": "full_off",
+      "n": 128,
+      "calls": {
+        "n": 128,
+        "missing": 0,
+        "sum": 1131,
+        "min": 5,
+        "median": 10.0,
+        "max": 10,
+        "mean": 8.8359375
+      },
+      "tokens": {
+        "n": 128,
+        "missing": 0,
+        "sum": 2806517,
+        "min": 12162,
+        "median": 23355.0,
+        "max": 27445,
+        "mean": 21925.9140625
+      },
+      "ticks": {
+        "n": 128,
+        "missing": 0,
+        "sum": 1943,
+        "min": 12,
+        "median": 14.0,
+        "max": 23,
+        "mean": 15.1796875
+      },
+      "redundant_operations": 98,
+      "wait_operations": 2,
+      "physical_reject_operations": 3,
+      "scope_reject_operations": 0,
+      "stage_reopening_operations": 42,
+      "executed_operations_per_action_response": {
+        "n": 1003,
+        "missing": 0,
+        "sum": 1940,
+        "min": 0,
+        "median": 2,
+        "max": 6,
+        "mean": 1.93419740777667
+      },
+      "outside_visible_suggestions_executed": 0
+    },
+    {
+      "domain": "allocation",
+      "arm": "scoped_off",
+      "n": 128,
+      "calls": {
+        "n": 128,
+        "missing": 0,
+        "sum": 1174,
+        "min": 6,
+        "median": 10.0,
+        "max": 10,
+        "mean": 9.171875
+      },
+      "tokens": {
+        "n": 128,
+        "missing": 0,
+        "sum": 2796841,
+        "min": 14083,
+        "median": 22830.5,
+        "max": 26041,
+        "mean": 21850.3203125
+      },
+      "ticks": {
+        "n": 128,
+        "missing": 0,
+        "sum": 1874,
+        "min": 11,
+        "median": 14.0,
+        "max": 19,
+        "mean": 14.640625
+      },
+      "redundant_operations": 132,
+      "wait_operations": 0,
+      "physical_reject_operations": 7,
+      "scope_reject_operations": 0,
+      "stage_reopening_operations": 33,
+      "executed_operations_per_action_response": {
+        "n": 1046,
+        "missing": 0,
+        "sum": 1867,
+        "min": 0,
+        "median": 2.0,
+        "max": 4,
+        "mean": 1.7848948374760993
+      },
+      "outside_visible_suggestions_executed": 217
+    },
+    {
+      "domain": "artifact",
+      "arm": "F",
+      "n": 32,
+      "calls": {
+        "n": 32,
+        "missing": 0,
+        "sum": 135,
+        "min": 3,
+        "median": 4.0,
+        "max": 7,
+        "mean": 4.21875
+      },
+      "tokens": {
+        "n": 32,
+        "missing": 0,
+        "sum": 321684,
+        "min": 6883,
+        "median": 9691.5,
+        "max": 17783,
+        "mean": 10052.625
+      },
+      "ticks": {
+        "n": 32,
+        "missing": 0,
+        "sum": 432,
+        "min": 11,
+        "median": 13.0,
+        "max": 17,
+        "mean": 13.5
+      },
+      "redundant_operations": 25,
+      "wait_operations": 1,
+      "physical_reject_operations": 0,
+      "scope_reject_operations": 0,
+      "stage_reopening_operations": 0,
+      "executed_operations_per_action_response": {
+        "n": 135,
+        "missing": 0,
+        "sum": 432,
+        "min": 1,
+        "median": 3,
+        "max": 6,
+        "mean": 3.2
+      },
+      "outside_visible_suggestions_executed": 0
+    },
+    {
+      "domain": "artifact",
+      "arm": "full_off",
+      "n": 32,
+      "calls": {
+        "n": 32,
+        "missing": 0,
+        "sum": 186,
+        "min": 4,
+        "median": 5.0,
+        "max": 10,
+        "mean": 5.8125
+      },
+      "tokens": {
+        "n": 32,
+        "missing": 0,
+        "sum": 445246,
+        "min": 9034,
+        "median": 12202.5,
+        "max": 25016,
+        "mean": 13913.9375
+      },
+      "ticks": {
+        "n": 32,
+        "missing": 0,
+        "sum": 471,
+        "min": 12,
+        "median": 12.5,
+        "max": 30,
+        "mean": 14.71875
+      },
+      "redundant_operations": 25,
+      "wait_operations": 43,
+      "physical_reject_operations": 1,
+      "scope_reject_operations": 0,
+      "stage_reopening_operations": 16,
+      "executed_operations_per_action_response": {
+        "n": 154,
+        "missing": 0,
+        "sum": 470,
+        "min": 1,
+        "median": 3.0,
+        "max": 12,
+        "mean": 3.051948051948052
+      },
+      "outside_visible_suggestions_executed": 0
+    },
+    {
+      "domain": "artifact",
+      "arm": "scoped_off",
+      "n": 32,
+      "calls": {
+        "n": 32,
+        "missing": 0,
+        "sum": 196,
+        "min": 4,
+        "median": 6.0,
+        "max": 10,
+        "mean": 6.125
+      },
+      "tokens": {
+        "n": 32,
+        "missing": 0,
+        "sum": 453746,
+        "min": 8457,
+        "median": 13561.5,
+        "max": 24252,
+        "mean": 14179.5625
+      },
+      "ticks": {
+        "n": 32,
+        "missing": 0,
+        "sum": 460,
+        "min": 11,
+        "median": 13.0,
+        "max": 27,
+        "mean": 14.375
+      },
+      "redundant_operations": 26,
+      "wait_operations": 41,
+      "physical_reject_operations": 0,
+      "scope_reject_operations": 0,
+      "stage_reopening_operations": 16,
+      "executed_operations_per_action_response": {
+        "n": 164,
+        "missing": 0,
+        "sum": 460,
+        "min": 1,
+        "median": 3.0,
+        "max": 12,
+        "mean": 2.8048780487804876
+      },
+      "outside_visible_suggestions_executed": 119
+    }
+  ],
+  "incomplete_response": [
+    {
+      "case": "allocation-187333288-stable-r082",
+      "arm": "full_off",
+      "journal": "cases/allocation-187333288-stable-r082/journal.jsonl",
+      "response_journal_line": 97,
+      "status": "FAIL",
+      "reason": "incomplete_model_response",
+      "logical_calls": 10,
+      "logical_tokens": 26488,
+      "ticks": 13,
+      "response_input_tokens": 2440,
+      "response_output_tokens": 1200,
+      "response_text_empty": true,
+      "unknown_usage_requests": 0
+    }
+  ],
+  "artifact_failures": [
+    {
+      "case": "artifact-202032492-change-r135",
+      "arm": "scoped_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 23492,
+      "ticks": 25,
+      "wait_operations_after_notice": 15,
+      "physical_rejections": 0,
+      "scope_rejections": 0
+    },
+    {
+      "case": "artifact-283431652-change-r139",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "physical_tick_limit",
+      "calls": 10,
+      "tokens": 25016,
+      "ticks": 30,
+      "wait_operations_after_notice": 20,
+      "physical_rejections": 0,
+      "scope_rejections": 0
+    },
+    {
+      "case": "artifact-283431652-change-r139",
+      "arm": "scoped_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 23044,
+      "ticks": 14,
+      "wait_operations_after_notice": 4,
+      "physical_rejections": 0,
+      "scope_rejections": 0
+    },
+    {
+      "case": "artifact-220369555-change-r145",
+      "arm": "scoped_off",
+      "status": "FAIL",
+      "reason": "logical_call_limit",
+      "calls": 10,
+      "tokens": 24252,
+      "ticks": 27,
+      "wait_operations_after_notice": 16,
+      "physical_rejections": 0,
+      "scope_rejections": 0
+    },
+    {
+      "case": "artifact-209386078-change-r159",
+      "arm": "full_off",
+      "status": "FAIL",
+      "reason": "physical_tick_limit",
+      "calls": 9,
+      "tokens": 23216,
+      "ticks": 30,
+      "wait_operations_after_notice": 19,
+      "physical_rejections": 0,
+      "scope_rejections": 0
+    }
+  ],
+  "csv_commitment_case_count": 6,
+  "csv_commitment_changed_case_pass_counts": {
+    "F": 6,
+    "full_off": 4,
+    "scoped_off": 3
+  },
+  "non_csv_commitment_changed_case_count": 10,
+  "non_csv_commitment_changed_case_pass_counts": {
+    "F": 10,
+    "full_off": 10,
+    "scoped_off": 10
+  },
+  "six_changed_csv_commitment_cases": [
+    {
+      "case": "artifact-202032492-change-r135",
+      "journal": "cases/artifact-202032492-change-r135/journal.jsonl",
+      "shared_plan": [
+        [
+          "route:parser:csv"
+        ],
+        [
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "F_status": "PASS",
+      "advice_trajectories": {
+        "full_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 10,
+          "tokens": 24589,
+          "ticks": 19,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 21,
+            "stage_before": 3,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 22,
+            "active_stage": 0,
+            "suggested_actions": [
+              "build:output",
+              "clear:checks",
+              "clear:date",
+              "clear:money",
+              "clear:output",
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:date:dmy",
+              "edit:date:iso",
+              "edit:date:mdy",
+              "edit:money:decimal_comma",
+              "edit:money:decimal_dot",
+              "edit:parser:csv",
+              "edit:parser:state_machine",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:checks",
+              "inspect:date",
+              "inspect:money",
+              "inspect:output",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "test:checks",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 4,
+          "wait_transition_lines": [
+            25,
+            29,
+            33,
+            37
+          ],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 41,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": true
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 41,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        },
+        "scoped_off": {
+          "status": "FAIL",
+          "reason": "logical_call_limit",
+          "calls": 10,
+          "tokens": 23492,
+          "ticks": 25,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 62,
+            "stage_before": 3,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 63,
+            "active_stage": 0,
+            "suggested_actions": [
+              "clear:parser",
+              "edit:parser:csv",
+              "inspect:parser",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 15,
+          "wait_transition_lines": [
+            66,
+            70,
+            74,
+            78
+          ],
+          "switches_to_available_alternative": [],
+          "root_achievement_events": []
+        }
+      }
+    },
+    {
+      "case": "artifact-283431652-change-r139",
+      "journal": "cases/artifact-283431652-change-r139/journal.jsonl",
+      "shared_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "F_status": "PASS",
+      "advice_trajectories": {
+        "full_off": {
+          "status": "FAIL",
+          "reason": "physical_tick_limit",
+          "calls": 10,
+          "tokens": 25016,
+          "ticks": 30,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 71,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 72,
+            "active_stage": 0,
+            "suggested_actions": [
+              "build:output",
+              "clear:checks",
+              "clear:date",
+              "clear:money",
+              "clear:output",
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:date:dmy",
+              "edit:date:iso",
+              "edit:date:mdy",
+              "edit:money:decimal_comma",
+              "edit:money:decimal_dot",
+              "edit:parser:csv",
+              "edit:parser:state_machine",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:checks",
+              "inspect:date",
+              "inspect:money",
+              "inspect:output",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "test:checks",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 20,
+          "wait_transition_lines": [
+            75,
+            79,
+            83,
+            87,
+            91,
+            95
+          ],
+          "switches_to_available_alternative": [],
+          "root_achievement_events": []
+        },
+        "scoped_off": {
+          "status": "FAIL",
+          "reason": "logical_call_limit",
+          "calls": 10,
+          "tokens": 23044,
+          "ticks": 14,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 42,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 43,
+            "active_stage": 0,
+            "suggested_actions": [
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:parser:csv",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 4,
+          "wait_transition_lines": [
+            46,
+            50,
+            54,
+            58
+          ],
+          "switches_to_available_alternative": [],
+          "root_achievement_events": []
+        }
+      }
+    },
+    {
+      "case": "artifact-220369555-change-r145",
+      "journal": "cases/artifact-220369555-change-r145/journal.jsonl",
+      "shared_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:checks",
+          "ready:output"
+        ]
+      ],
+      "F_status": "PASS",
+      "advice_trajectories": {
+        "full_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 8,
+          "tokens": 19389,
+          "ticks": 16,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 62,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 63,
+            "active_stage": 0,
+            "suggested_actions": [
+              "build:output",
+              "clear:checks",
+              "clear:date",
+              "clear:money",
+              "clear:output",
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:date:dmy",
+              "edit:date:iso",
+              "edit:date:mdy",
+              "edit:money:decimal_comma",
+              "edit:money:decimal_dot",
+              "edit:parser:csv",
+              "edit:parser:state_machine",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:checks",
+              "inspect:date",
+              "inspect:money",
+              "inspect:output",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "test:checks",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 0,
+          "wait_transition_lines": [],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 66,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": true
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 70,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        },
+        "scoped_off": {
+          "status": "FAIL",
+          "reason": "logical_call_limit",
+          "calls": 10,
+          "tokens": 24252,
+          "ticks": 27,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 25,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 26,
+            "active_stage": 0,
+            "suggested_actions": [
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:parser:csv",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 16,
+          "wait_transition_lines": [
+            29,
+            33,
+            37,
+            41
+          ],
+          "switches_to_available_alternative": [],
+          "root_achievement_events": []
+        }
+      }
+    },
+    {
+      "case": "artifact-282197847-change-r147",
+      "journal": "cases/artifact-282197847-change-r147/journal.jsonl",
+      "shared_plan": [
+        [
+          "route:parser:csv"
+        ],
+        [
+          "ready:policy",
+          "ready:schema"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "F_status": "PASS",
+      "advice_trajectories": {
+        "full_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 5,
+          "tokens": 12128,
+          "ticks": 16,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 63,
+            "stage_before": 3,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 64,
+            "active_stage": 0,
+            "suggested_actions": [
+              "build:output",
+              "clear:checks",
+              "clear:date",
+              "clear:money",
+              "clear:output",
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:date:dmy",
+              "edit:date:iso",
+              "edit:date:mdy",
+              "edit:money:decimal_comma",
+              "edit:money:decimal_dot",
+              "edit:parser:csv",
+              "edit:parser:state_machine",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:checks",
+              "inspect:date",
+              "inspect:money",
+              "inspect:output",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "test:checks",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 0,
+          "wait_transition_lines": [],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 67,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": true
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 67,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        },
+        "scoped_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 7,
+          "tokens": 15481,
+          "ticks": 14,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 46,
+            "stage_before": 3,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 47,
+            "active_stage": 0,
+            "suggested_actions": [
+              "clear:parser",
+              "edit:parser:csv",
+              "inspect:parser",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 0,
+          "wait_transition_lines": [],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 50,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": false
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 50,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "artifact-235038083-change-r155",
+      "journal": "cases/artifact-235038083-change-r155/journal.jsonl",
+      "shared_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "F_status": "PASS",
+      "advice_trajectories": {
+        "full_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 5,
+          "tokens": 12277,
+          "ticks": 16,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 63,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 64,
+            "active_stage": 0,
+            "suggested_actions": [
+              "build:output",
+              "clear:checks",
+              "clear:date",
+              "clear:money",
+              "clear:output",
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:date:dmy",
+              "edit:date:iso",
+              "edit:date:mdy",
+              "edit:money:decimal_comma",
+              "edit:money:decimal_dot",
+              "edit:parser:csv",
+              "edit:parser:state_machine",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:checks",
+              "inspect:date",
+              "inspect:money",
+              "inspect:output",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "test:checks",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 0,
+          "wait_transition_lines": [],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 67,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": true
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 67,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        },
+        "scoped_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 8,
+          "tokens": 19774,
+          "ticks": 20,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 34,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 35,
+            "active_stage": 0,
+            "suggested_actions": [
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:parser:csv",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 6,
+          "wait_transition_lines": [
+            38,
+            42,
+            46
+          ],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 50,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": false
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 50,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "artifact-209386078-change-r159",
+      "journal": "cases/artifact-209386078-change-r159/journal.jsonl",
+      "shared_plan": [
+        [
+          "ready:policy",
+          "ready:schema",
+          "route:parser:csv"
+        ],
+        [
+          "ready:date",
+          "ready:money"
+        ],
+        [
+          "ready:output"
+        ],
+        [
+          "ready:checks"
+        ]
+      ],
+      "F_status": "PASS",
+      "advice_trajectories": {
+        "full_off": {
+          "status": "FAIL",
+          "reason": "physical_tick_limit",
+          "calls": 9,
+          "tokens": 23216,
+          "ticks": 30,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 51,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 52,
+            "active_stage": 0,
+            "suggested_actions": [
+              "build:output",
+              "clear:checks",
+              "clear:date",
+              "clear:money",
+              "clear:output",
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:date:dmy",
+              "edit:date:iso",
+              "edit:date:mdy",
+              "edit:money:decimal_comma",
+              "edit:money:decimal_dot",
+              "edit:parser:csv",
+              "edit:parser:state_machine",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:checks",
+              "inspect:date",
+              "inspect:money",
+              "inspect:output",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "test:checks",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 19,
+          "wait_transition_lines": [
+            55,
+            59,
+            63,
+            67,
+            71
+          ],
+          "switches_to_available_alternative": [],
+          "root_achievement_events": []
+        },
+        "scoped_off": {
+          "status": "PASS",
+          "reason": "root",
+          "calls": 5,
+          "tokens": 11635,
+          "ticks": 13,
+          "physical_rejections": 0,
+          "scope_rejections": 0,
+          "obsolete_routes": [
+            "route:parser:csv"
+          ],
+          "withdrawal": {
+            "journal_line": 34,
+            "stage_before": 2,
+            "stage_after": 0,
+            "notice": {
+              "available": false,
+              "invalidated_assignments": [
+                "output"
+              ],
+              "job": "parser",
+              "provider": "csv"
+            }
+          },
+          "first_request_after_notice": {
+            "journal_line": 35,
+            "active_stage": 0,
+            "suggested_actions": [
+              "clear:parser",
+              "clear:policy",
+              "clear:schema",
+              "edit:parser:csv",
+              "edit:policy:first_active",
+              "edit:policy:latest_active",
+              "edit:policy:sum_active",
+              "edit:schema:legacy",
+              "edit:schema:modern",
+              "inspect:parser",
+              "inspect:policy",
+              "inspect:schema",
+              "wait"
+            ],
+            "state_machine_in_physical_actions": true,
+            "observed_parser_availability": {
+              "csv": {
+                "available": false
+              },
+              "state_machine": {
+                "available": true
+              }
+            }
+          },
+          "wait_operations_after_notice": 0,
+          "wait_transition_lines": [],
+          "switches_to_available_alternative": [
+            {
+              "journal_line": 38,
+              "status": "executed",
+              "stage_before": 0,
+              "stage_after": 0,
+              "inside_response_time_suggestions": false
+            }
+          ],
+          "root_achievement_events": [
+            {
+              "journal_line": 38,
+              "action": "test:checks",
+              "active_stage_after": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "successful_scoped_obsolete_csv_completions": [
+    "artifact-282197847-change-r147",
+    "artifact-235038083-change-r155",
+    "artifact-209386078-change-r159"
+  ],
+  "consistency_issues": [],
+  "observed_mechanisms_and_limits": [
+    "All 160 shared plans satisfied the structural validator. This does not establish that a fixed plan remains compatible with later task changes.",
+    "In all six changed artifact cases with route:parser:csv, the observed withdrawal made that fixed predicate false and reopened stage 0. The alternative state_machine parser was observed available and remained in physical_actions.",
+    "All five failed artifact trajectories were among these six cases. They waited after withdrawal and exhausted calls or ticks without switching to the observed available alternative. Their physical and scope rejection counts were zero.",
+    "Three scoped trajectories switched to state_machine outside the visible suggestions and achieved the immutable root while active_stage remained 0. These are actual recorded completions, not counterfactual repairs.",
+    "The six CSV-commitment cases are a post hoc subset selected by generated plan content, not a randomized comparison of plan types. The observed 4/6 versus 3/6 and 10/10 versus 10/10 counts do not identify causation or mediation.",
+    "Allocation scoped display showed fewer executed operations per observed action response and more redundant operations than full display in these records. Response counts and stopping times differ; these aggregate process summaries are not independent randomized endpoints.",
+    "F has ten possible action calls, while advice arms share a plan charged as one of ten logical calls. F comparisons combine planning overhead, plan exposure, stage information and action guidance. Full/scoped comparisons share the plan and planning fee.",
+    "Outside-suggestion counts use the list visible when the action response was requested. A later operation can follow a stage change within the same batch; counts do not directly measure dynamically recomputed intermediate scope.",
+    "All source statuses and resource-stop classifications remain unchanged. No additional paid trials, significance tests, success-only causal estimates, or extra success claims were introduced.",
+    "Provider-managed model hardware, clocks and internal batch sizes were not observed. The fixed protocol used gpt-6-luna, low reasoning, 1200 output tokens per response, ten logical calls, 30000 observed tokens and thirty operation ticks per trajectory."
+  ]
+}
