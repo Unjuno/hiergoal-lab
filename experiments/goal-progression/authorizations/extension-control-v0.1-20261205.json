@@ -1,0 +1,7 @@
+{
+  "source_commit": "5e7b61d465cc8815ab19026740bbccd668cb6b15",
+  "expected_manifest": "d840e603ffb91522aa97dff248e9fb17deab937cae2529512d0a4293d8bb1090",
+  "model": "gpt-6-luna",
+  "max_requests": 260,
+  "user_authorized": true
+}
