@@ -1,0 +1,174 @@
+{
+  "id": "hiergoal-progression-replication-v0.1-20261205",
+  "status": "prospective_final_replication_extension_after_exploratory_factorial",
+  "date_jst": "2026-12-05",
+  "objective": "Estimate whether current-stage advisory action display improves finite-budget completion over full action advice and a free baseline, then complete the research synthesis regardless of outcome.",
+  "previous_evidence": {
+    "source_commit": "84f7fdbaa00732f9caa6e4ca3a7accd4fbba6918",
+    "run_id": 47435726266,
+    "publication_commit": "3355fbc1950ad2f3ec32049c88c2ffe283e190b4",
+    "hypothesis_informed_by_previous_results": true,
+    "previous_sources_and_results_immutable": true,
+    "new_user_authorization_after_previous_series_closed": true
+  },
+  "api": {
+    "endpoint": "https://api.openai.com/v1/responses",
+    "model": "gpt-6-luna",
+    "reasoning": "low",
+    "physical_requests_max": 4640,
+    "max_output_tokens": 1200,
+    "max_request_bytes": 32000,
+    "request_timeout_seconds": 90,
+    "concurrency": 4,
+    "min_request_interval_seconds": 0.75,
+    "http_retries": 0,
+    "fallback_models": [],
+    "first_scheduled_case_runs_alone_and_counts": true,
+    "parallelism": "Separate processes for independent task blocks; arms within each block execute in a frozen order.",
+    "rate_limit_headers": [
+      "x-ratelimit-limit-requests",
+      "x-ratelimit-remaining-requests",
+      "x-ratelimit-limit-tokens",
+      "x-ratelimit-remaining-tokens"
+    ],
+    "pacing": "Before each actual request, reserve a start after at least 0.75 seconds from the previous global start. From valid numeric headers, retain the minimum positive observed RPM and TPM limits and the maximum observed input token count. Increase the interval to at least 60/(0.8*RPM) and 60*(1.25*max_observed_input_tokens+1200)/(0.8*TPM), whenever these are defined. This is a conservative heuristic, not a quota guarantee. No retry or extra quota probe.",
+    "observed_model_identity": "Require one consistent observed model identifier and globally unique response IDs across workers."
+  },
+  "trajectory": {
+    "logical_calls_max": 10,
+    "observed_token_stop": 30000,
+    "physical_ticks_max": 30,
+    "action_batch_max": 12,
+    "notes_max_characters": 500,
+    "plan_charge": "One physical shared-plan generation per task, charged logically once to each planned arm. F receives no plan and no plan charge.",
+    "maximum_actual_requests_per_case": 29,
+    "token_stop_semantics": "Check observed total input plus output tokens before the next call. A response may cross the threshold; its usage is retained but its actions are not executed when the observed total exceeds 30000. This is not a strict billing cap.",
+    "independent_allowances": true,
+    "root_success": "Frozen independent physical root grader, not model self-report or plan completion."
+  },
+  "sampling": {
+    "primary_domain": "allocation",
+    "primary_task_blocks": 128,
+    "descriptive_domain": "artifact",
+    "descriptive_task_blocks": 32,
+    "total_task_blocks": 160,
+    "total_assigned_trajectories": 480,
+    "phase": "R",
+    "allocation_condition_rng": 202612050601,
+    "allocation_conditions": "128 independent random.Random.choice draws from (stable, change). Do not rebalance after drawing.",
+    "allocation_seed_rng": 202612050602,
+    "allocation_seeds": "128 independent randrange(100000000, 200000000) draws with replacement. Keep duplicate seeds and append replication index to each case ID.",
+    "artifact_rng": 202612050603,
+    "artifact_seeds": "First draw 32 randrange(200000000, 300000000) values with replacement.",
+    "artifact_profiles": "Then shuffle the ordered itertools.product of (modern,legacy), (decimal_dot,decimal_comma), (iso,dmy,mdy), (latest_active,sum_active,first_active), using that same RNG; take the first 32 of the 36 profiles. Conditions alternate stable/change by artifact index, 16 each. Descriptive only.",
+    "canonical_order": "128 allocation blocks followed by 32 artifact blocks.",
+    "schedule_rng": 202612050604,
+    "schedule": "Shuffle canonical indices 0 through 159 once. Run the first assigned block alone, then up to four block workers. No response-dependent task selection.",
+    "arm_order_rng": 202612050605,
+    "arm_order": "Shuffle case indices independently and assign the six itertools.permutations of (F,full_off,scoped_off) cyclically. The last four blocks form a partial cycle; no claim of perfect balance.",
+    "new_samples_before_outcomes": true,
+    "offline_feasibility_witness_for_every_case": true,
+    "no_outcome_based_seed_or_plan_selection": true
+  },
+  "design": {
+    "arms": [
+      "F",
+      "full_off",
+      "scoped_off"
+    ],
+    "F": "No external goal plan; all physical actions visible. Internal planning is allowed.",
+    "full_off": "Shared model-generated fixed goal plan; suggested_actions contains all physical actions.",
+    "scoped_off": "The same fixed goal plan; suggested_actions contains the current first-unsatisfied-stage scope.",
+    "gate": "OFF for all three arms. All physical actions stay visible, and all arms use the same physical validators.",
+    "prompt_difference_from_previous_study": "Remove the previous generic controller-may-reject-stage-scope notice. Truthfully state that there is no hierarchical gate and suggestions are advisory. This is a replication extension, not a verbatim reproduction.",
+    "shared_plan": "Generate once per task, never repair or resample. A completed invalid plan fails both advisory arms; F still executes.",
+    "revision": "No goal revisions in this replication. Earlier adaptation evidence is preserved and synthesized separately.",
+    "primary_comparisons": [
+      [
+        "scoped_off",
+        "full_off"
+      ],
+      [
+        "scoped_off",
+        "F"
+      ]
+    ],
+    "scope_of_inference": "Frozen allocation generator, prompt, model, finite budgets and execution policy. Task/condition/plan/response blocks are the sampling units, not individual calls or arms. IID block inference assumes stable independent model sampling; concurrent service drift and pseudorandom sampling limit that assumption.",
+    "artifact_and_condition_subgroups": "Descriptive, reported separately; no extra confirmatory tests and no pooling of artifact tasks into the primary estimate."
+  },
+  "analysis": {
+    "primary_outcome": "Independent root completion within each assigned trajectory's fixed resources.",
+    "per_comparison_one_sided_alpha": 0.025,
+    "familywise_alpha_bound": 0.05,
+    "test": "Exact conditional one-sided McNemar test for positive paired success-probability difference.",
+    "practical_observed_difference_threshold": 0.15,
+    "threshold_origin": "Investigator-selected practical criterion frozen before new model responses; not a user-specified minimum effect.",
+    "interval": "For each comparison, construct 98.75% Clopper-Pearson intervals for discordance probability and conditional scoped win probability, then take the minimum and maximum paired difference over their rectangle. Each resulting interval covers at least 97.5%; the two intervals jointly cover at least 95% by union bounds. No independence of comparisons is required.",
+    "PASS": "Both exact one-sided p-values at most 0.025 and both observed success differences at least 0.15. This does not establish that the true differences are at least 0.15.",
+    "stronger_threshold_claim": "Report separately and only when the corresponding conservative lower confidence bound is at least 0.15.",
+    "FAIL": "At least one conservative upper confidence bound is below 0.15. This excludes the required practical improvement for at least one necessary comparison, not all possible positive effects or all uses of hierarchy.",
+    "UNCERTAIN": "Neither PASS nor FAIL, or incomplete primary outcomes, or a global infrastructure stop.",
+    "missingness": "Never discard unstarted, uncertain, invalid-plan or incomplete-model-output assignments. Do not calculate inferential p-values or intervals on an incomplete primary complete-case subset.",
+    "secondary_resources": [
+      "physical_requests",
+      "logical_calls",
+      "input_tokens",
+      "output_tokens",
+      "physical_ticks",
+      "response_elapsed_seconds"
+    ],
+    "no_significance_based_stopping_or_extension": true,
+    "power_sensitivity": "At 128 blocks and a true difference of 0.15, the single zero-null test power is approximately 0.978, 0.861, 0.636 for discordance probabilities 0.2, 0.3, 0.5. These are not joint PASS power or power to certify a true 0.15 lower bound."
+  },
+  "stop_rules": {
+    "trajectory": [
+      "root_success",
+      "logical_call_limit",
+      "observed_token_limit",
+      "physical_tick_limit",
+      "invalid_plan",
+      "incomplete_model_response"
+    ],
+    "incomplete_model_response": "A valid, identified API response with known usage and status incomplete is an observed terminal FAIL of the current trajectory, without retry. If it is the shared plan, both advisory trajectories FAIL and F continues. Other assigned blocks continue.",
+    "whole_run": [
+      "http_or_network_error",
+      "invalid_api_envelope",
+      "request_byte_limit",
+      "cross_worker_model_changed",
+      "duplicate_response_id",
+      "request_safety_limit",
+      "unhandled_infrastructure_error"
+    ],
+    "whole_run_accounting": "Check stop before reserving a request; stop new work and drain already in-flight requests. Retain all response IDs, usage and sanitized error evidence. Unresolved started trajectories are UNCERTAIN and unstarted trajectories NOT_RUN.",
+    "no_global_token_starvation": true,
+    "no_retries_or_fallback_or_resampling": true,
+    "fixed_final_series": true,
+    "completion": "Finish this assigned series or record its infrastructure stop, replay and independently audit the evidence, preserve all outcomes, and complete the repository research report. No outcome-dependent extension under this authorization."
+  },
+  "price_reference": {
+    "checked_date_jst": "2026-12-05",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "standard_input_usd_per_million": 0.1,
+    "standard_output_usd_per_million": 0.5,
+    "uncached_usage_estimate_only": true,
+    "account_balance_observed": false,
+    "billing_receipt_observed": false
+  },
+  "authorization": {
+    "scope": "User renewed explicit permission to use the API and finish the research. A new source-bound authorization records that permission after offline preparation; no new permission request is required.",
+    "authorization_file": "experiments/goal-progression/authorizations/replication-v0.1-20261205.json",
+    "source_freeze_before_paid_run": true,
+    "ordinary_source_push_paid_execution": false
+  },
+  "evidence": {
+    "all_assigned_rows_created_before_execution": true,
+    "per_case_journals_and_artifacts": true,
+    "raw_requests_responses_usage": true,
+    "global_request_ids_and_safe_rate_headers": true,
+    "canonical_merge_with_actual_wall_times": true,
+    "semantic_journal_replay": true,
+    "frozen_source_hashes": true,
+    "provider_signed_attestation": false,
+    "independent_research_integrity_proof": false
+  }
+}
