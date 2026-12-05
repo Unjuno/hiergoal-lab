@@ -294,6 +294,16 @@ DはPより露出6件合計で4要求・11,208token（約67.8%）・8tick多い�
 生ZIPはActions artifact（90日保持指定）にあり、Gitには集計・receipt・照合記録を保存する。
 この追試は旧replicationの主判定FAILを変更しない。
 
+## 追加の理論・事後解析と実行停止（2026-12-06 JST）
+
+[公開拡張可能性の解析](../experiments/goal-progression/extension-control-analysis-v0.1/README_ja.md)：旧128割当課題384軌道・3,416観測境界で、現行割当を保持する真の完成解がなくなった軌道99、公開情報のみで少なくとも一度空集合を証明94。
+真の空集合323境界・公開ゼロ145境界、偽ゼロ0。120観測区間の96は非空へ回復。117失敗の24は終端でも保持可能な解なし。残4要求以上の公開ゼロ58軌道。
+これは静的な完全割当への拡張可能性の診断で、残資源内の到達可能性・モデルの性能・目標構造の妥当性ではない。
+公開ゼロの十分条件は[前提付き証明・変数表](../experiments/goal-progression/extension-control-v0.1/theory_ja.md)にまとめ、全3,416状態を別実装で照合（10,248値と包含、相違0）。
+選択的な回復目標のF/C/P/H比較は事前固定12状態48継続、全12witness残枠内、10状態で合法な新規割当への介入可能性を確認。
+ただし[新run](../experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md)は最初のAPI要求が401 expired_secret_keyで停止。実応答0、UNCERTAIN1、NOT_RUN47、未知usage1。再送なし。
+旧replicationのFAILと構造改訂成立例は不変。選択的制御の便益は未実証。今回は再起動せず停止する。
+
 ## 7. H／T／D／C／Uと、残る不確かさ
 
 | 項目 | 本研究での定義と到達点 |

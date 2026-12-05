@@ -1,0 +1,147 @@
+{
+  "api_requests": 0,
+  "apparatus": "PASS",
+  "assigned": 48,
+  "candidate_count": 33,
+  "manifest_sha256": "d840e603ffb91522aa97dff248e9fb17deab937cae2529512d0a4293d8bb1090",
+  "max_actual_requests": 260,
+  "witnesses": [
+    {
+      "case": "allocation-153155304-stable-r000",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [],
+      "not_model_result": true,
+      "witness_action_calls": 4,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-177538319-stable-r003",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J8:A"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 2,
+      "witness_final_ticks": 20,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-178800982-stable-r032",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J5:A",
+        "assign:J5:B",
+        "assign:J5:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 4,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-165968910-stable-r038",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J5:B",
+        "assign:J5:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 4,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-146710963-stable-r040",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J5:A",
+        "assign:J5:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 4,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-121576010-stable-r041",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J5:A",
+        "assign:J5:B"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 4,
+      "witness_final_ticks": 19,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-176506619-change-r002",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J8:A",
+        "assign:J8:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 2,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-183034481-change-r004",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J6:A",
+        "assign:J6:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 4,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-132190278-change-r007",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J7:A"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 2,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-155220792-change-r010",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J7:A",
+        "assign:J7:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 2,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-187203308-change-r017",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [],
+      "not_model_result": true,
+      "witness_action_calls": 3,
+      "witness_final_ticks": 16,
+      "witness_found": true
+    },
+    {
+      "case": "allocation-138928896-change-r018",
+      "fits_remaining_calls": true,
+      "initial_legal_new_commitments": [
+        "assign:J7:A",
+        "assign:J7:C"
+      ],
+      "not_model_result": true,
+      "witness_action_calls": 2,
+      "witness_final_ticks": 17,
+      "witness_found": true
+    }
+  ]
+}

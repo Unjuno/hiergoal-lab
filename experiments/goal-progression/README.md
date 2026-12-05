@@ -2,6 +2,10 @@
 
 [統合研究報告](../../docs/research_report_ja.md)・[研究の現在地・未解決点](../../docs/research_status_ja.md)
 
+## 公開拡張可能性の解析と認証停止 — 2026-12-06
+
+[解析](extension-control-analysis-v0.1/README_ja.md)：384軌道3,416状態、真の空99軌道・公開証明94軌道、別実装10,248値一致。公開ゼロを用いた選択的回復の48枠を準備したが[run](live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md)は401期限切れ、応答0、UNCERTAIN1、NOT_RUN47。旧判定不変。
+
 ## 追加checkpoint repair — 2026-12-05
 
 [実測結果](live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)：全32継続PASS、40実要求・111,592token。元の全6露出と事前指定2対照から4方式を比較。モデル改訂4件、自動改訂6件、全対照も成功。比較優位は未確認。旧replication判定は変更しない。

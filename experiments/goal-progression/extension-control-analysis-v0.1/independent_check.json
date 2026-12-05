@@ -1,0 +1,9 @@
+{
+  "method": "Separate NumPy full Cartesian product (3^8 assignments per case), no import of primary DFS analysis",
+  "snapshots": 3416,
+  "scalar_checks": 10248,
+  "set_containment_checks": 3416,
+  "mismatches": 0,
+  "new_api_requests": 0,
+  "numpy_version": "2.3.5"
+}

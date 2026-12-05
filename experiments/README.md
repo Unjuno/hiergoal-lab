@@ -1,5 +1,7 @@
 # 実験記録の索引
 
+**2026-12-06追加整理：** [公開拡張可能性の解析](../experiments/goal-progression/extension-control-analysis-v0.1/README_ja.md)、[認証停止](../experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md)。384軌道全数の事後診断、48継続装置受入れPASS、API応答0。比較は未測定。
+
 **2026-12-06の統合整理：** [研究の現在地・未解決点](../docs/research_status_ja.md)、[最新checkpoint repair](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)。全32継続成功・自己改訂4件、比較便益未確認。旧replicationのFAILは不変。
 
 ## 現行研究系列 — 2026-12-05

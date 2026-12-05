@@ -1,10 +1,10 @@
 {
   "schema": "hiergoal.research_index.v1",
-  "as_of_date_jst": "2026-12-05",
-  "source_snapshot": "f3df6964ab7c018339b081553df9d3a4ffe24f4b",
+  "as_of_date_jst": "2026-12-06",
+  "source_snapshot": "def5a3106ddf996e20eed68e77f21cc5a8a75fa9",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
-  "latest_protocol": "experiments/goal-progression/checkpoint-repair-v0.1/protocol.json",
+  "latest_protocol": "experiments/goal-progression/extension-control-v0.1/protocol.json",
   "general_efficacy": "NOT_ESTABLISHED",
   "new_model_requests_during_organization": 0,
   "progression_runs": [
@@ -172,6 +172,33 @@
       "audit": "PASS",
       "general_efficacy": "NOT_ESTABLISHED",
       "raw_zip_artifact": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47479768865/artifacts/15915965595"
+    },
+    {
+      "version": "extension-control-v0.1",
+      "path": "experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/",
+      "source_commit": "5e7b61d465cc8815ab19026740bbccd668cb6b15",
+      "execution_commit": "def5a3106ddf996e20eed68e77f21cc5a8a75fa9",
+      "run_id": 47556479452,
+      "summary": "experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/summary_ci.json",
+      "receipt": "experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/receipt.json",
+      "assigned": 48,
+      "terminal": 0,
+      "outcomes": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNCERTAIN": 1,
+        "NOT_RUN": 47
+      },
+      "api_requests": 1,
+      "valid_responses": 0,
+      "observed_tokens": 0,
+      "unknown_usage_requests": 1,
+      "complete": false,
+      "stop": "api_error",
+      "http_status": 401,
+      "error_code": "expired_secret_key",
+      "audit": "PASS",
+      "general_efficacy": "UNCERTAIN_NOT_MEASURED"
     }
   ],
   "historical_series": [
@@ -490,5 +517,16 @@
     "actual_billing_observed": false,
     "outcomes_pooled": false,
     "fixed_series_ended": true
+  },
+  "extension_analysis": {
+    "path": "experiments/goal-progression/extension-control-analysis-v0.1/README_ja.md",
+    "source_run": 47470777537,
+    "trajectories": 384,
+    "snapshots": 3416,
+    "ever_no_true_extension": 99,
+    "ever_public_zero": 94,
+    "independent_value_checks": 10248,
+    "mismatches": 0,
+    "new_model_requests": 0
   }
 }

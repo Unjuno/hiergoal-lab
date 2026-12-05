@@ -1,0 +1,49 @@
+{
+  "schema": "hiergoal.extension_control.stopped_run.v1",
+  "source_commit": "5e7b61d465cc8815ab19026740bbccd668cb6b15",
+  "execution_commit": "def5a3106ddf996e20eed68e77f21cc5a8a75fa9",
+  "run_id": 47556479452,
+  "artifact_id": 15947724247,
+  "artifact_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47556479452/artifacts/15947724247",
+  "archive_bytes": 37061,
+  "archive_sha256": "124a14e7d33c542647ea65b8f679bc3aa2850fa1003874fa9e0909159d132d53",
+  "downloaded_archive_digest_verified": true,
+  "manifest_canonical_sha256": "d840e603ffb91522aa97dff248e9fb17deab937cae2529512d0a4293d8bb1090",
+  "original_file_sha256": {
+    "audit.json": "3404f31f4195ba191f1bb1694ad880d8425b3c965b7637ead8fb372dfabfbcaa",
+    "journal.jsonl": "88babc0e37bf81d99f42a8017ea60e5a9d48f6843bb796f51c18397841450e37",
+    "manifest.json": "d911bbc01810531a5c3879e76052d439fa9f49019c4e6577a1c8404d95ae6534",
+    "summary.json": "b8e9d305ad5b9f0ad1d93a26b366173edec0efbeaa59113bd5912536a93d7648"
+  },
+  "original_archive_crc": "PASS",
+  "assigned": 48,
+  "terminal_outcomes": {
+    "PASS": 0,
+    "FAIL": 0,
+    "UNCERTAIN": 1,
+    "NOT_RUN": 47
+  },
+  "api_requests_attempted": 1,
+  "valid_responses": 0,
+  "unknown_usage_requests": 1,
+  "observed_tokens": 0,
+  "actual_billing_observed": false,
+  "error": {
+    "http_status": 401,
+    "error_code": "expired_secret_key",
+    "error_type": "invalid_request_error",
+    "usage_known": false
+  },
+  "ci_replay": {
+    "audit": "PASS",
+    "api_requests": 0,
+    "requests_replayed": 1,
+    "complete": false
+  },
+  "summary_matches_journal": true,
+  "retries": 0,
+  "model_fallback": false,
+  "raw_zip_in_git": false,
+  "retention": "Original Actions artifact, 90-day retention requested. Store original separately for full replay.",
+  "scientific_result": "UNCERTAIN_NOT_MEASURED"
+}

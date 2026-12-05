@@ -14,6 +14,8 @@ of invalid actions. Earlier negative and incomplete results remain part of the e
 
 ## Current findings — 2026-12-06 JST
 
+A new [archived extension analysis](experiments/goal-progression/extension-control-analysis-v0.1/README_ja.md) examined all 384 allocation trajectories and 3,416 observation boundaries. 99 trajectories had a state with no complete assignment preserving current commitments, and 94 had a public-only zero certificate at least once. The relaxed set contains true extensions under the stated assumptions; nonempty is not a finite-budget reachability guarantee. An alternate full-product implementation matched all 10,248 values. A fixed selective recovery pilot (12 checkpoints, 48 continuations) passed offline acceptance, but [its first request stopped at HTTP 401 expired_secret_key](experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md): zero model responses, 1 UNCERTAIN, 47 NOT_RUN. No retries. Comparative benefit remains unmeasured.
+
 The subsequent [observed-checkpoint repair study](experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md) completed
 32/32 continuations (40 actual Luna requests; 111,592 tokens). Four model-generated
 structural repairs and six deterministic repairs were followed by root success, but

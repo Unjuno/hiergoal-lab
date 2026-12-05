@@ -1,6 +1,6 @@
 # HierGoal 研究の現在地と未解決点
 
-**2026-12-06 JST統合整理。研究全体の比較優位性は未実証。既存の固定実験単位は完了。追加API要求0。**
+**2026-12-06 JST統合整理。比較優位性は未実証。今回の事後解析の追加モデル要求0、別の選択的回復試験は認証エラー1要求で停止・有効応答0。**
 
 | 研究上の区分 | 現在の判定 | 根拠 |
 |---|---|---|
@@ -9,7 +9,7 @@
 | ゲートによる追加便益 | 未確認 | factorialの観測履歴で範囲拒否0、ゲート除去再生一致。旧v0.3では合法な完成操作を阻む反例あり |
 | 自己生成した有限述語の構造改訂とroot完遂 | 限定的な成立例 | v0.3具体化要求条件の1例、追加checkpointの4例。異なるプロトコルなので一般頻度の推定には合算しない |
 | 失効した目標の改訂による追加性能 | 未確認 | checkpoint repairの露出6件・4方式すべて成功。DはPより追加token67.8%増 |
-| 必要な場合にだけ達成を制御する方式 | 未実装・未検証 | 次の研究課題 |
+| 必要な場合にだけ達成を制御する方式 | 限定装置実装・オフライン受入れPASS、比較未測定 | 公開ゼロ証明、選択的回復試験は認証停止 |
 
 最新の[checkpoint repair結果](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)は、前回の実状態8件から32分岐、40実要求・111,592token、全32成功。
 全方式がゲートOFFであり、固定助言Pは失効述語を残したままrootに到達できた。
@@ -19,6 +19,16 @@
 [統合報告](research_report_ja.md)の第6.6節に詳細を追記した。
 
 詳しい理論・実験条件・全結果の解釈は[統合研究報告](research_report_ja.md)、今回の元データと再現手順は[replication実測](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)にまとめた。
+
+## 追加の理論・事後解析と実行停止（2026-12-06 JST）
+
+[公開拡張可能性の解析](../experiments/goal-progression/extension-control-analysis-v0.1/README_ja.md)：旧128割当課題384軌道・3,416観測境界で、現行割当を保持する真の完成解がなくなった軌道99、公開情報のみで少なくとも一度空集合を証明94。
+真の空集合323境界・公開ゼロ145境界、偽ゼロ0。120観測区間の96は非空へ回復。117失敗の24は終端でも保持可能な解なし。残4要求以上の公開ゼロ58軌道。
+これは静的な完全割当への拡張可能性の診断で、残資源内の到達可能性・モデルの性能・目標構造の妥当性ではない。
+公開ゼロの十分条件は[前提付き証明・変数表](../experiments/goal-progression/extension-control-v0.1/theory_ja.md)にまとめ、全3,416状態を別実装で照合（10,248値と包含、相違0）。
+選択的な回復目標のF/C/P/H比較は事前固定12状態48継続、全12witness残枠内、10状態で合法な新規割当への介入可能性を確認。
+ただし[新run](../experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md)は最初のAPI要求が401 expired_secret_keyで停止。実応答0、UNCERTAIN1、NOT_RUN47、未知usage1。再送なし。
+旧replicationのFAILと構造改訂成立例は不変。選択的制御の便益は未実証。今回は再起動せず停止する。
 
 ## 1. 確定した結論
 
@@ -65,6 +75,7 @@ artifactの5失敗では、CSV撤回後も旧い経路目標に沿って待機�
 
 | 版 | 実要求・token | 全割当の元判定 | 結論の範囲 |
 |---|---|---|---|
+| [extension control v0.1](../experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md) | 1要求・有効応答0、使用量不明 | UNCERTAIN1、NOT_RUN47 | 認証期限切れ停止、方式比較未測定。装置受入れPASS |
 | [checkpoint repair v0.1](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md) | 40・111,592 | 32 PASS | 失効6＋対照2の条件付き継続。自己改訂4件完遂、全対照成功、優位性未確認。旧結果の変更なし |
 | [replication v0.1](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md) | 3,646・8,958,771 | 358 PASS、122 FAIL | 128主課題の改善仮説FAIL。対Fは負の区間、対fullの符号は未確定 |
 | [factorial v0.1](../experiments/goal-progression/live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md) | 113・287,874 | 7 PASS、8 FAIL | 表示差1課題。実際の範囲拒否0、同一提案からゲートを除いても状態一致 |
@@ -107,7 +118,7 @@ artifactの5失敗では、CSV撤回後も旧い経路目標に沿って待機�
 
 ## 次の研究課題：必要な中間状態を達成させる選択的軌道制御
 
-2026-12-06時点の**未実装・未凍結・未実施の計画案**。既存研究の結果を踏まえた方向整理であり、
+2026-12-06時点の**一般的な研究方向案**。公開ゼロに限る一つの装置は別プロトコルで実装・凍結済みだが実モデル比較は認証停止。既存研究の結果を踏まえた方向整理であり、
 有料実験の新規承認や、事前登録済みの仮説・標本数・合否基準ではない。
 
 本来の目的は、候補を減らすこと自体でも、誤操作を拒否すること自体でもなく、
