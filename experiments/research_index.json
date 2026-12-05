@@ -1,10 +1,10 @@
 {
   "schema": "hiergoal.research_index.v1",
   "as_of_date_jst": "2026-12-05",
-  "source_snapshot": "acdfceea07389f2692e2077b5a82f24941a965c4",
+  "source_snapshot": "f3df6964ab7c018339b081553df9d3a4ffe24f4b",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
-  "latest_protocol": "experiments/goal-progression/replication-v0.1/protocol.json",
+  "latest_protocol": "experiments/goal-progression/checkpoint-repair-v0.1/protocol.json",
   "general_efficacy": "NOT_ESTABLISHED",
   "new_model_requests_during_organization": 0,
   "progression_runs": [
@@ -145,6 +145,33 @@
         "root_gate_off": true,
         "additional_model_requests": 0
       }
+    },
+    {
+      "version": "checkpoint-repair-v0.1",
+      "path": "experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/",
+      "source_commit": "b863b535ff308e4550673d5627fec6c4f5e00077",
+      "execution_commit": "f3df6964ab7c018339b081553df9d3a4ffe24f4b",
+      "run_id": 47479768865,
+      "summary": "experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/summary_ci.json",
+      "receipt": "experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/receipt.json",
+      "assigned": 32,
+      "terminal": 32,
+      "outcomes": {
+        "PASS": 32,
+        "FAIL": 0,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "api_requests": 40,
+      "input_tokens": 101824,
+      "output_tokens": 9768,
+      "observed_tokens": 111592,
+      "accepted_structural_revisions": 4,
+      "automatic_revisions": 6,
+      "complete": true,
+      "audit": "PASS",
+      "general_efficacy": "NOT_ESTABLISHED",
+      "raw_zip_artifact": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47479768865/artifacts/15915965595"
     }
   ],
   "historical_series": [

@@ -1,0 +1,44 @@
+{
+  "schema": "hiergoal.checkpoint_repair.receipt.v1",
+  "source_commit": "b863b535ff308e4550673d5627fec6c4f5e00077",
+  "execution_commit": "f3df6964ab7c018339b081553df9d3a4ffe24f4b",
+  "run_id": 47479768865,
+  "artifact_id": 15915965595,
+  "artifact_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47479768865/artifacts/15915965595",
+  "archive_bytes": 224839,
+  "archive_sha256": "9f10111da04d9d7e744b5a72fe2bc2712fb1724cf4c80debb4351f06eb0cf671",
+  "downloaded_archive_digest_verified": true,
+  "raw_zip_in_git": false,
+  "artifact_retention_days": 90,
+  "manifest_canonical_sha256": "c6f3d3ec40dbb681b7ba43abd6f562d43df6ae18a8604b63c1917e711278ee50",
+  "source_archive_sha256": "d311a854ab6a935f77e0acf8ce3e7bbf8bdad1727f904f19ac05096f0e9dcc82",
+  "original_file_sha256": {
+    "manifest.json": "5830e067cb3d0be664f1e75973b7f74e406eab4fa3d8a0ba5af5bd3e97541917",
+    "journal.jsonl": "6379d0b99de14932974924d2693004752a6547ab6db31f234a7209a5994273f1",
+    "summary.json": "bfd81314b290b23df825381f5524c5562fc9264baaba7f3338b1a720c491d3e0",
+    "audit.json": "87e8000f53bcda08c133503d36ea358beb436366bf66f288fbb9be1cafaf9c61"
+  },
+  "actual_requests": 40,
+  "actual_responses": 40,
+  "unique_response_ids": 40,
+  "observed_models": {
+    "gpt-6-luna": 40
+  },
+  "completed_responses": 40,
+  "input_tokens": 101824,
+  "output_tokens": 9768,
+  "total_tokens": 111592,
+  "ci_replay": {
+    "audit": "PASS",
+    "requests_replayed": 40,
+    "artifacts_verified": 160,
+    "complete": true
+  },
+  "local_review": "ZIP digest, manifest canonical digest, request/response inventory, usage, all 32 root labels, shared checkpoint hashes, journal artifact bytes, normalized 32 row resource sums matched. CI semantic replay verified; no separate local semantic replay performed.",
+  "response_elapsed_seconds": {
+    "median": 2.0125861124999993,
+    "min": 1.5682631490000034,
+    "max": 3.0743170410000005
+  },
+  "summary_projection": "summary_ci.json is a normalized projection from CI output, not an exact copy of raw summary.json. trials.csv is a normalized 32-row projection checked against archive and CI aggregate. Original ZIP remains downloadable as Actions artifact and was delivered to user."
+}

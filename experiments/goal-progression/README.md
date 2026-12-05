@@ -2,7 +2,11 @@
 
 [統合研究報告](../../docs/research_report_ja.md)・[研究の現在地・未解決点](../../docs/research_status_ja.md)
 
-## 完了した最終replication — 2026-12-05
+## 追加checkpoint repair — 2026-12-05
+
+[実測結果](live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)：全32継続PASS、40実要求・111,592token。元の全6露出と事前指定2対照から4方式を比較。モデル改訂4件、自動改訂6件、全対照も成功。比較優位は未確認。旧replication判定は変更しない。
+
+## 完了した事前固定replication — 2026-12-05
 
 [run 47470777537](live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)は
 **3,646実API要求・8,958,771 token、160課題・480割当を完了し、358 PASS・122 FAIL**だった。

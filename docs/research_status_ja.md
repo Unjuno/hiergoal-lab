@@ -1,5 +1,10 @@
 # HierGoal 研究の現在地と未解決点
 
+## 追加実測（2026-12-05）
+
+[checkpoint repair](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)：前回の通知後の実状態8件（目標失効6、非露出2）から、固定助言P、自己改訂D、外部計画破棄F、機械的最小改訂Rの32分岐を新たに実行。全32成功、40実要求、111,592token。Dは正しい構造改訂とroot完成4例を追加したが、P/F/Rも全成功で天井。Pに対するDの追加要求・token増は露出6件合計で4要求・11,208token。元の主仮説FAILを維持する。自発的適応の一般頻度と非階層に対する便益は未解決。元の自由方式の9要求事後切断は95/128（scoped 77/128）であり、新しい短予算試験ではない。
+
+
 **2026-12-05 JST。追加の実API実験160課題・480割当を完了。主仮説FAIL、記録の整合性PASS。この固定研究単位を終了した。**
 
 詳しい理論・実験条件・全結果の解釈は[統合研究報告](research_report_ja.md)、今回の元データと再現手順は[replication実測](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)にまとめた。

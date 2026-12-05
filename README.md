@@ -14,6 +14,13 @@ of invalid actions. Earlier negative and incomplete results remain part of the e
 
 ## Current findings — 2026-12-05 JST
 
+The subsequent [observed-checkpoint repair study](experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md) completed
+32/32 continuations (40 actual Luna requests; 111,592 tokens). Four model-generated
+structural repairs and six deterministic repairs were followed by root success, but
+all fixed and plan-discarding controls also succeeded. Adaptation cost additional
+resources in this finite sample; no comparative benefit was established. The earlier
+replication's negative decision and all original outcomes are unchanged.
+
 **Start with the [research report (Japanese)](docs/research_report_ja.md) and
 [current findings and unresolved questions](docs/research_status_ja.md).**
 The final prospective [replication, run 47470777537](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md),

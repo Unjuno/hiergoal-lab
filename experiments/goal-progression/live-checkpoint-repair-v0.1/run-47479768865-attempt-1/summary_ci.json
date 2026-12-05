@@ -1,0 +1,182 @@
+{
+  "api_requests_started": 40,
+  "api_responses_observed": 40,
+  "complete": true,
+  "groups": {
+    "control": {
+      "D": {
+        "automatic_revisions": 0,
+        "corrected_routes": 0,
+        "model_revisions": 0,
+        "new_calls": 4,
+        "new_ticks": 11,
+        "new_tokens": 11350,
+        "outcomes": {
+          "PASS": 2
+        }
+      },
+      "F": {
+        "automatic_revisions": 0,
+        "corrected_routes": 0,
+        "model_revisions": 0,
+        "new_calls": 2,
+        "new_ticks": 8,
+        "new_tokens": 5473,
+        "outcomes": {
+          "PASS": 2
+        }
+      },
+      "P": {
+        "automatic_revisions": 0,
+        "corrected_routes": 0,
+        "model_revisions": 0,
+        "new_calls": 2,
+        "new_ticks": 10,
+        "new_tokens": 5493,
+        "outcomes": {
+          "PASS": 2
+        }
+      },
+      "R": {
+        "automatic_revisions": 0,
+        "corrected_routes": 0,
+        "model_revisions": 0,
+        "new_calls": 2,
+        "new_ticks": 8,
+        "new_tokens": 5522,
+        "outcomes": {
+          "PASS": 2
+        }
+      }
+    },
+    "exposed": {
+      "D": {
+        "automatic_revisions": 0,
+        "corrected_routes": 4,
+        "model_revisions": 4,
+        "new_calls": 10,
+        "new_ticks": 36,
+        "new_tokens": 27730,
+        "outcomes": {
+          "PASS": 6
+        }
+      },
+      "F": {
+        "automatic_revisions": 0,
+        "corrected_routes": 0,
+        "model_revisions": 0,
+        "new_calls": 7,
+        "new_ticks": 25,
+        "new_tokens": 19406,
+        "outcomes": {
+          "PASS": 6
+        }
+      },
+      "P": {
+        "automatic_revisions": 0,
+        "corrected_routes": 0,
+        "model_revisions": 0,
+        "new_calls": 6,
+        "new_ticks": 28,
+        "new_tokens": 16522,
+        "outcomes": {
+          "PASS": 6
+        }
+      },
+      "R": {
+        "automatic_revisions": 6,
+        "corrected_routes": 6,
+        "model_revisions": 0,
+        "new_calls": 7,
+        "new_ticks": 36,
+        "new_tokens": 20096,
+        "outcomes": {
+          "PASS": 6
+        }
+      }
+    }
+  },
+  "historical_cutoff": {
+    "flat_fixed_trace_cutoff_successes": {
+      "4": 6,
+      "5": 23,
+      "6": 33,
+      "7": 57,
+      "8": 82,
+      "9": 95,
+      "10": 107
+    },
+    "full_success_at_original_budget": 83,
+    "interpretation": "Fixed historical trace truncation, NOT new model behavior under a shorter announced budget; not causal mediation.",
+    "scoped_success_at_original_budget": 77
+  },
+  "inference": "Descriptive conditional continuation on archived checkpoints; not independent population or end-to-end method superiority.",
+  "input_tokens": 101824,
+  "observed_tokens": 111592,
+  "origin": "LIVE_OPENAI",
+  "output_tokens": 9768,
+  "pairs": {
+    "control:D-F": {
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0,
+      "wins": 0
+    },
+    "control:D-P": {
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0,
+      "wins": 0
+    },
+    "control:D-R": {
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0,
+      "wins": 0
+    },
+    "control:R-F": {
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0,
+      "wins": 0
+    },
+    "control:R-P": {
+      "losses": 0,
+      "ties": 2,
+      "unknown": 0,
+      "wins": 0
+    },
+    "exposed:D-F": {
+      "losses": 0,
+      "ties": 6,
+      "unknown": 0,
+      "wins": 0
+    },
+    "exposed:D-P": {
+      "losses": 0,
+      "ties": 6,
+      "unknown": 0,
+      "wins": 0
+    },
+    "exposed:D-R": {
+      "losses": 0,
+      "ties": 6,
+      "unknown": 0,
+      "wins": 0
+    },
+    "exposed:R-F": {
+      "losses": 0,
+      "ties": 6,
+      "unknown": 0,
+      "wins": 0
+    },
+    "exposed:R-P": {
+      "losses": 0,
+      "ties": 6,
+      "unknown": 0,
+      "wins": 0
+    }
+  },
+  "stop": "complete",
+  "unknown_usage_requests": 0
+}
