@@ -1,0 +1,43 @@
+{
+  "schema": "hiergoal.checkpoint_repair.organization_review.v1",
+  "date_jst": "2026-12-06",
+  "archive_sha256": "9f10111da04d9d7e744b5a72fe2bc2712fb1724cf4c80debb4351f06eb0cf671",
+  "archive_zip_crc": "PASS",
+  "manifest_canonical_sha256": "c6f3d3ec40dbb681b7ba43abd6f562d43df6ae18a8604b63c1917e711278ee50",
+  "file_sha256": {
+    "manifest.json": "5830e067cb3d0be664f1e75973b7f74e406eab4fa3d8a0ba5af5bd3e97541917",
+    "summary.json": "bfd81314b290b23df825381f5524c5562fc9264baaba7f3338b1a720c491d3e0",
+    "journal.jsonl": "6379d0b99de14932974924d2693004752a6547ab6db31f234a7209a5994273f1",
+    "audit.json": "87e8000f53bcda08c133503d36ea358beb436366bf66f288fbb9be1cafaf9c61"
+  },
+  "requests_in_journal": 40,
+  "responses": 40,
+  "unique_response_ids": 40,
+  "models": {
+    "gpt-6-luna": 40
+  },
+  "response_statuses": {
+    "completed": 40
+  },
+  "input_tokens": 101824,
+  "output_tokens": 9768,
+  "total_tokens": 111592,
+  "summary_rows": 32,
+  "root_success": 32,
+  "local_csv_field_mismatches": 0,
+  "journal_terminal_summary_matches": true,
+  "journal_materialized_artifacts_byte_matches": 160,
+  "observed_rejections": {
+    "physical": 0,
+    "scope": 0,
+    "format": 0
+  },
+  "model_revisions": 4,
+  "automatic_revisions": 6,
+  "original_ci_replay": "PASS",
+  "new_complete_semantic_replay_performed": false,
+  "external_third_party_audit": false,
+  "new_model_requests": 0,
+  "raw_zip_storage": "GitHub Actions artifact 15915965595, separately supplied to user; not committed to Git.",
+  "scope": "Local reinspection of the provided original ZIP and supplied normalized CSV; not provider attestation or a new model trial."
+}

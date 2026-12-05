@@ -31,6 +31,8 @@ F比較は計画生成1要求の費用も含む。full/scopedは同じ計画と�
 [receipt](live-replication-v0.1/run-47470777537-attempt-1/receipt.json)・
 [図](live-replication-v0.1/run-47470777537-attempt-1/results.svg)を保存した。
 
+次の研究は[現在地・未解決点](../../docs/research_status_ja.md)の選択的達成制御案を参照。固定助言と強制達成を区別し、完了済みの実験を遡及的に再判定しない。
+
 ## 凍結版と過去の証拠
 
 この系列は、誤操作を見つけるだけの検査から、中間状態の達成による進行制御と構造適応へ研究対象を戻したもの。
@@ -40,6 +42,7 @@ replicationはF/full_off/scoped_offの3条件で、全条件の実行ゲート�
 
 | 版 | 実行状況 | 結果 | 証拠 |
 |---|---|---|---|
+| [checkpoint repair v0.1](checkpoint-repair-v0.1/README_ja.md) | 40 API・111,592token、全32継続 | 全成功、自己改訂完遂4件、優位性未確認 | [結果](live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)・[receipt](live-checkpoint-repair-v0.1/run-47479768865-attempt-1/receipt.json) |
 | [replication v0.1](replication-v0.1/README_ja.md) | 3,646 API・8,958,771 token、全480枠完了 | 358 PASS・122 FAIL、研究FAIL・整合性PASS。allocation F 107/128、full 83/128、scoped 77/128 | [結果](live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)・[原ZIP](live-replication-v0.1/run-47470777537-attempt-1/evidence.zip)・[receipt](live-replication-v0.1/run-47470777537-attempt-1/receipt.json) |
 | [factorial v0.1](factorial-v0.1/README_ja.md) | 113 API・287,874token、全15枠完了 | 7 PASS・8 FAIL。表示の限定側だけが成功した1課題。ゲート拒否0・ON6軌道のOFF再生も全状態一致 | [結果](live-factorial-v0.1/run-47435726266-attempt-1/README_ja.md)・[原ZIP](live-factorial-v0.1/run-47435726266-attempt-1/evidence.zip)・[receipt](live-factorial-v0.1/run-47435726266-attempt-1/receipt.json) |
 | [v0.3](v0.3/README_ja.md) | 119 API・274,371token、全枠処理終了 | 自己選択の具体目標を認識・改訂・実完遂した1例。主比較F 4/4、P/H/D各3/4（共有計画の説明不足を含む）。8継続は非露出NOT_RUN | [結果](live-v0.3/run-47429696658-attempt-1/README_ja.md)・[原ZIP](live-v0.3/run-47429696658-attempt-1/evidence.zip)・[receipt](live-v0.3/run-47429696658-attempt-1/receipt.json) |

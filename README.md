@@ -12,7 +12,7 @@ This is an exploratory research project, not a demonstrated generally superior m
 The target is goal-directed progression and structural adaptation, not generic rejection
 of invalid actions. Earlier negative and incomplete results remain part of the evidence.
 
-## Current findings — 2026-12-05 JST
+## Current findings — 2026-12-06 JST
 
 The subsequent [observed-checkpoint repair study](experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md) completed
 32/32 continuations (40 actual Luna requests; 111,592 tokens). Four model-generated
@@ -20,10 +20,15 @@ structural repairs and six deterministic repairs were followed by root success, 
 all fixed and plan-discarding controls also succeeded. Adaptation cost additional
 resources in this finite sample; no comparative benefit was established. The earlier
 replication's negative decision and all original outcomes are unchanged.
+All checkpoint arms used advisory plans with the hierarchical gate OFF; this is not evidence
+that a mandatory stage gate can retain an impossible milestone without blocking progress.
+The next research direction is to distinguish root-relevant achieved states from optional
+commitments and test selective progression/enforcement under matched finite budgets.
+This direction is a draft, not an implemented or validated method. See [open questions and next design](docs/research_status_ja.md).
 
 **Start with the [research report (Japanese)](docs/research_report_ja.md) and
 [current findings and unresolved questions](docs/research_status_ja.md).**
-The final prospective [replication, run 47470777537](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md),
+The completed prospective [replication, run 47470777537](experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md),
 completed **3,646 actual OpenAI Responses requests and 8,958,771 tokens**, using
 gpt-6-luna / low. All **160 task blocks and 480 assignments** were retained:
 **358 task PASS and 122 task FAIL**. The prespecified **study decision is FAIL**;

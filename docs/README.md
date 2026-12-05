@@ -1,8 +1,9 @@
 # ドキュメント索引
 
 この索引は、現在の結果、実験仕様、運用手順、当時の監査記録を読み分けるための入口である。
-最初に[研究報告](research_report_ja.md)、[研究の現在地・未解決点（2026-12-05）](research_status_ja.md)、[Goal progression系列](../experiments/goal-progression/README.md)を読む。
-完了した最終[replication・run 47470777537](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)は、
+最初に[研究報告](research_report_ja.md)、[研究の現在地・未解決点（2026-12-06）](research_status_ja.md)、[Goal progression系列](../experiments/goal-progression/README.md)を読む。
+最新の[checkpoint repair](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)は全32継続成功（40実要求・111,592token）。4件の自己改訂完遂を観測したが、固定助言・計画破棄・機械改訂も全成功で比較便益は未確認。次期方針は現在地文書の選択的達成制御の計画案を参照。
+完了した事前固定[replication・run 47470777537](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md)は、
 **3,646実API要求・8,958,771 token、480割当（358 PASS・122 FAIL）、研究FAIL・整合性監査PASS**。
 主解析のallocationはF 107/128、full_off 83/128、scoped_off 77/128。
 scoped−fullの差の区間は[−23.09, +11.99]ポイント、scoped−Fは[−40.52, −7.96]ポイントで、
@@ -18,10 +19,11 @@ scoped−fullの差の区間は[−23.09, +11.99]ポイント、scoped−Fは[�
 
 | 文書 | 用途 |
 |---|---|
-| [完了した最終replication](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md) | 160課題・480割当の結果、研究FAIL、再生・整合性PASS、原証拠と図 |
+| [checkpoint repair実測](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md) | 全32継続・4自己改訂例・比較優位未確認。再照合記録 |
+| [完了した事前固定replication](../experiments/goal-progression/live-replication-v0.1/run-47470777537-attempt-1/README_ja.md) | 160課題・480割当の結果、研究FAIL、再生・整合性PASS、原証拠と図 |
 | [当時の次期研究・実験計画（検討案）](experiment_plan_next_ja.md) | 歴史的草案。後続のv0.3とfactorialで実装・実行。確定仕様は各凍結版を参照 |
 | [統合研究報告](research_report_ja.md) | 自己生成目標の改訂、表示と実行ゲート、有限予算での比較を証拠に沿って統合 |
-| [研究の現在地・未解決点 — 2026-12-05](research_status_ja.md) | 現行研究の成果・未解決点・全証拠の位置づけ |
+| [研究の現在地・未解決点 — 2026-12-06](research_status_ja.md) | 現行研究の成果・未解決点・全証拠の位置づけ |
 | [Goal progression結果](../experiments/goal-progression/README.md) | 最終replication、factorial、v0.3、旧v0.1/v0.2の実測結果と保存記録 |
 | [Controlled Recovery構築・起動状況 — 2026-11-27](recovery_pilot_status_20261127_ja.md) | 新基盤の検証、実APIの期限切れキーによる停止、証拠と再開手順 |
 | [旧method結果 — 2026-11-26](results_20261126_ja.md) | 実行済みのStudy・Scale・Reliability、初期Hermesの結果と主張の範囲 |
