@@ -1,0 +1,10 @@
+{
+  "source_commit": "130008499c337fb71baa932352fbb74a50d878f0",
+  "expected_manifest": "e86fe37f498a1e447a9503b4d77a7648e57c20d20a3b2873b0e013e528c91a6c",
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "max_requests": 4640,
+  "user_authorized": true,
+  "authorization_context": "The user renewed explicit permission in the active session: 「APIえっと使っていいから、完成まで持っていってくれ。頼んだぞ」. This records that permission for the separately frozen final replication extension: 160 new task blocks, 480 assigned trajectories, at most 4640 direct OpenAI Responses API requests, no fallback or HTTP retry, no outcome-based extension. Source workflow run 47470687680 passed all 37 offline tests including process isolation and all 480 feasibility witnesses before this execution record. This is a session-authorization record, not a user cryptographic signature.",
+  "date_jst": "2026-12-05"
+}
