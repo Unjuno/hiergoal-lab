@@ -1,0 +1,20 @@
+{
+  "id": "checkpoint-repair-v0.1",
+  "date_jst": "2026-12-05",
+  "status": "new prospective continuation after completed replication; selected from archived exposures, not independent confirmation",
+  "source": {
+    "run": 47470777537,
+    "publication_commit": "f0a57656637ded156f6bd320adf739bb9d70a4c0",
+    "archive_sha256": "d311a854ab6a935f77e0acf8ce3e7bbf8bdad1727f904f19ac05096f0e9dcc82"
+  },
+  "sampling": "Audit all sixteen changed artifact case journals; select all six with a publicly withdrawn parser-route predicate in shared original plan at the first actual withdrawal in original scoped_off trajectory; select first two by frozen replication index from other ten as nonexposed controls, regardless of old outcome. Reconstruct exact state, last events, notes and prefix charges at that boundary. No future observations or old suffix in new prompt.",
+  "arms": {
+    "P": "retain model-generated fixed goal stages, scoped advice, gate off",
+    "D": "same scoped advice and starting plan, allow evidence-linked model revision, gate off",
+    "F": "remove external stages at checkpoint, retain same historical notes/events and prefix resource charges, all actions advice, gate off",
+    "R": "before continuation deterministically generalize only publicly contradicted optional parser predicate to ready:parser, or remove duplicate if already covered; one normal revision tick, no model call, no further structural revision, scoped advice, gate off; nonexposed control is no-op"
+  },
+  "budget": "Original cumulative 10 calls, 30000 observed tokens, 30 ticks, prefix plan and actions charged identically; max new requests at most 320 and exact residual cap prepared; no oracle prompt, no restart/retry/fallback, independent per branch; valid incomplete response terminal model FAIL; infrastructure stop leaves slots unknown. One active API client, frozen rate-limit pacing. gpt-6-luna low, 1200 output max.",
+  "decision": "Report all 32 assigned continuations. For exposed cases report D-P, R-P, D-F, R-F, D-R matched wins/losses/ties/unknown, actual accepted revisions, evidence-supported correction, root and new resources. Controls separate. Mechanistic candidate only, no population p-value, no criterion chosen after new responses. R repairs only the known finite parser vocabulary and cannot demonstrate general adaptive intelligence. This is not F from initial state or a clean independent task sample. Different model responses may vary. Historical free trace cutoff is descriptive, not a real altered-budget trial.",
+  "ethics": "Old 480 outcomes and frozen sources immutable; no new paid request during preparation/audit. Explicit separate source-bound authorization before launch."
+}
