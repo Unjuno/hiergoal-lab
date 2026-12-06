@@ -1,0 +1,105 @@
+name: Goal progression extension control v0.1 — authorized relaunch
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/goal-progression/authorizations/extension-control-v0.1-20261206-relaunch.json'
+permissions:
+  contents: read
+concurrency:
+  group: goal-progression-extension-control-v01
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      authorized: ${{ steps.authorization.outputs.authorized }}
+      expected_manifest: ${{ steps.authorization.outputs.expected_manifest }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Offline acceptance and frozen preparation
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s experiments/goal-progression/extension-control-v0.1 -p 'test_*.py' -v
+          python experiments/goal-progression/extension-control-v0.1/extension.py prepare --output "$RUNNER_TEMP/progression-extension-control-v01-prepare"
+      - name: Verify new one-time authorization against unchanged frozen apparatus
+        id: authorization
+        run: |
+          python - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          auth_path = 'experiments/goal-progression/authorizations/extension-control-v0.1-20261206-relaunch.json'
+          workflow_path = '.github/workflows/goal-progression-extension-control-v01-relaunch.yml'
+          auth = json.loads(Path(auth_path).read_text())
+          expected = {"source_commit":"5185cd42b16782e93820ae3ad639de1524e5fb01","expected_manifest":"d840e603ffb91522aa97dff248e9fb17deab937cae2529512d0a4293d8bb1090","model":"gpt-6-luna","max_requests":260,"user_authorized":True,"previous_run":47556479452,"previous_valid_responses":0,"reason":"New independent execution after the user updated the expired API key."}
+          assert auth == expected
+          assert os.environ['GITHUB_REF'] == 'refs/heads/main'
+          assert os.environ['GITHUB_RUN_ATTEMPT'] == '1'
+          parent = subprocess.check_output(['git','rev-parse','HEAD^'],text=True).strip()
+          assert parent == auth['source_commit']
+          changed = subprocess.check_output(['git','diff','--name-status','--no-renames',parent,'HEAD'],text=True).splitlines()
+          assert sorted(changed) == sorted(['A\t'+auth_path,'A\t'+workflow_path])
+          p = Path(os.environ['RUNNER_TEMP'])/'progression-extension-control-v01-prepare'/'preparation.json'
+          prepared = json.loads(p.read_text())
+          assert prepared['apparatus'] == 'PASS' and prepared['assigned'] == 48
+          assert prepared['manifest_sha256'] == auth['expected_manifest']
+          assert prepared['max_actual_requests'] == auth['max_requests']
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('authorized=true\nexpected_manifest='+auth['expected_manifest']+'\n')
+          print('Verified unchanged manifest and new authorization; previous run retained.')
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: progression-extension-control-v01-prepare-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/progression-extension-control-v01-prepare
+          if-no-files-found: warn
+          retention-days: 90
+  live:
+    needs: prepare
+    if: >-
+      github.run_attempt == 1 && github.ref == 'refs/heads/main' &&
+      needs.prepare.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Explicit bounded live experiment
+        timeout-minutes: 20
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EXPECTED_MANIFEST: ${{ needs.prepare.outputs.expected_manifest }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_MANIFEST" =~ ^[0-9a-f]{64}$ ]]
+          test -n "$OPENAI_API_KEY"
+          python experiments/goal-progression/extension-control-v0.1/extension.py run --approve-paid-api --expected-manifest "$EXPECTED_MANIFEST" --output "$RUNNER_TEMP/progression-extension-control-v01-live"
+      - name: Offline replay
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/progression-extension-control-v01-live/summary.json"; then
+            python experiments/goal-progression/extension-control-v0.1/extension.py audit --output "$RUNNER_TEMP/progression-extension-control-v01-live"
+          else
+            echo 'Complete summary unavailable; evidence is incomplete.'
+            exit 1
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: progression-extension-control-v01-live-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/progression-extension-control-v01-live
+          if-no-files-found: warn
+          retention-days: 90

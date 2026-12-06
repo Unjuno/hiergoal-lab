@@ -1,0 +1,10 @@
+{
+  "source_commit": "5185cd42b16782e93820ae3ad639de1524e5fb01",
+  "expected_manifest": "d840e603ffb91522aa97dff248e9fb17deab937cae2529512d0a4293d8bb1090",
+  "model": "gpt-6-luna",
+  "max_requests": 260,
+  "user_authorized": true,
+  "previous_run": 47556479452,
+  "previous_valid_responses": 0,
+  "reason": "New independent execution after the user updated the expired API key."
+}
