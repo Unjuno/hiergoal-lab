@@ -1,0 +1,8 @@
+{
+  "source_blob": "5558e25df8dd86828880fc0f4764f11f5297fa60",
+  "manifest_sha256": "1f49648a5dfe86e814672b560ef1f1ac524b5cd57db48885c09cb03112f1124c",
+  "cases_sha256": "4de63c36afa7879fe5a601ba95829e4bcd7c3b1ff82a8b3574f5ce0a0070111a",
+  "max_requests": 1320,
+  "model": "gpt-6-luna",
+  "reason": "User asked to design and execute the harder information-stage experiment."
+}
