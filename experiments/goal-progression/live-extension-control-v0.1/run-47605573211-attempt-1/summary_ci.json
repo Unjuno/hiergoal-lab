@@ -1,0 +1,84 @@
+{
+  "api_requests_started": 173,
+  "api_responses_observed": 173,
+  "complete": true,
+  "groups": {
+    "C": {
+      "extension_recovered": 12,
+      "legal_new_commitments_blocked": 0,
+      "new_calls": 40,
+      "new_ticks": 111,
+      "new_tokens": 122781,
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 11
+      }
+    },
+    "F": {
+      "extension_recovered": 12,
+      "legal_new_commitments_blocked": 0,
+      "new_calls": 41,
+      "new_ticks": 94,
+      "new_tokens": 123852,
+      "outcomes": {
+        "FAIL": 1,
+        "PASS": 11
+      }
+    },
+    "H": {
+      "extension_recovered": 12,
+      "legal_new_commitments_blocked": 0,
+      "new_calls": 43,
+      "new_ticks": 114,
+      "new_tokens": 133333,
+      "outcomes": {
+        "FAIL": 3,
+        "PASS": 9
+      }
+    },
+    "P": {
+      "extension_recovered": 12,
+      "legal_new_commitments_blocked": 0,
+      "new_calls": 49,
+      "new_ticks": 118,
+      "new_tokens": 153101,
+      "outcomes": {
+        "FAIL": 4,
+        "PASS": 8
+      }
+    }
+  },
+  "inference": "Conditional exploratory continuation of selected archived checkpoints; no general efficacy decision.",
+  "input_tokens": 456581,
+  "observed_tokens": 533067,
+  "origin": "LIVE_OPENAI",
+  "output_tokens": 76486,
+  "pairs": {
+    "C-F": {
+      "losses": 1,
+      "ties": 10,
+      "unknown": 0,
+      "wins": 1
+    },
+    "H-F": {
+      "losses": 3,
+      "ties": 8,
+      "unknown": 0,
+      "wins": 1
+    },
+    "H-P": {
+      "losses": 1,
+      "ties": 9,
+      "unknown": 0,
+      "wins": 2
+    },
+    "P-C": {
+      "losses": 4,
+      "ties": 7,
+      "unknown": 0,
+      "wins": 1
+    }
+  },
+  "stop": "complete",
+  "unknown_usage_requests": 0
+}

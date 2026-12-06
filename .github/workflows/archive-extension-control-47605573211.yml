@@ -1,0 +1,57 @@
+name: Archive completed extension-control evidence (no inference)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/archive-extension-control-47605573211.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    if: github.repository == 'Unjuno/hiergoal-lab' && github.run_attempt == 1 && github.event.before == '88f4d52f074fc7cbfc52e729b2906bf88524e8ca'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - name: Verify, preserve exact original ZIPs, and commit only evidence files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$RUN_HEAD"
+          dir='experiments/goal-progression/live-extension-control-v0.1/run-47605573211-attempt-1/'
+          old='experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/'
+          test ! -e "${dir}evidence.zip"
+          test ! -e "${old}evidence.zip"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/Unjuno/hiergoal-lab/actions/artifacts/15968624394/zip" -o "${dir}evidence.zip"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/Unjuno/hiergoal-lab/actions/artifacts/15947724247/zip" -o "${old}evidence.zip"
+          printf '%s  %s\n' '654a4da158159ca68b178b3139bcaf2f3548905ad9ff12f049299547a72fb7c8' "${dir}evidence.zip" '124a14e7d33c542647ea65b8f679bc3aa2850fa1003874fa9e0909159d132d53' "${old}evidence.zip" | sha256sum -c -
+          python - <<'PY'
+          import json, zipfile, hashlib
+          from pathlib import Path
+          p=Path('experiments/goal-progression/live-extension-control-v0.1/run-47605573211-attempt-1/')
+          q=Path('experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/')
+          with zipfile.ZipFile(p/'evidence.zip') as z, zipfile.ZipFile(q/'evidence.zip') as old:
+              assert z.testzip() is None and old.testzip() is None
+              assert z.read('manifest.json') == old.read('manifest.json')
+              receipt=json.loads((p/'receipt.json').read_text())
+              for name,digest in receipt['original_file_sha256'].items():
+                  assert hashlib.sha256(z.read(name)).hexdigest()==digest
+              summary=json.loads(z.read('summary.json'))
+              assert summary['complete'] and len(summary['rows'])==48
+              assert summary['api_responses_observed']==173
+              (p/'summary_original.json').write_bytes(z.read('summary.json'))
+              (p/'audit_original.json').write_bytes(z.read('audit.json'))
+              assert hashlib.sha256((p/'trials.csv').read_bytes()).hexdigest()==receipt['local_review_files_sha256']['trials.csv']
+              (p/'archive_verification.json').write_text(json.dumps({'new_original_zip_sha256':receipt['archive_sha256'],'stopped_original_zip_sha256':'124a14e7d33c542647ea65b8f679bc3aa2850fa1003874fa9e0909159d132d53','archive_files_verified':True,'manifest_identical':True,'trial_projection_bytes_verified':True,'api_requests':0},indent=2)+'\n')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "${dir}evidence.zip" "${dir}summary_original.json" "${dir}audit_original.json" "${dir}archive_verification.json" "${old}evidence.zip"
+          git commit -m "Preserve exact completed and authentication-stopped extension-control archives"
+          git push origin HEAD:main

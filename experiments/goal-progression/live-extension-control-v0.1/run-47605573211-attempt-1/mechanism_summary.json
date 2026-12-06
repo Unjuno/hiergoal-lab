@@ -1,0 +1,67 @@
+{
+  "kind": "posthoc_descriptive",
+  "actions_while_public_zero": {
+    "F": 13,
+    "C": 14,
+    "P": 17,
+    "H": 16
+  },
+  "legal_new_assignments_while_zero": {
+    "F": 1,
+    "C": 0,
+    "P": 1,
+    "H": 0
+  },
+  "examples": [
+    {
+      "label": "allocation-121576010-stable-r041/stable/P",
+      "action": "assign:J7:C",
+      "tick_before": 18
+    },
+    {
+      "label": "allocation-132190278-change-r007/change/F",
+      "action": "assign:J7:A",
+      "tick_before": 12
+    }
+  ],
+  "by_arm": {
+    "F": {
+      "reentry": 0,
+      "first_recovery_new_call_1": 12,
+      "median_new_calls": 3.5,
+      "median_new_tokens": 10518,
+      "median_new_ticks": 8
+    },
+    "C": {
+      "reentry": 2,
+      "first_recovery_new_call_1": 12,
+      "median_new_calls": 3,
+      "median_new_tokens": 8865,
+      "median_new_ticks": 8.5
+    },
+    "P": {
+      "reentry": 5,
+      "first_recovery_new_call_1": 12,
+      "median_new_calls": 4,
+      "median_new_tokens": 12754,
+      "median_new_ticks": 9
+    },
+    "H": {
+      "reentry": 3,
+      "first_recovery_new_call_1": 12,
+      "median_new_calls": 3.5,
+      "median_new_tokens": 10689,
+      "median_new_ticks": 10
+    }
+  },
+  "failures": {
+    "logical_call_limit": 8,
+    "physical_tick_limit": 1,
+    "terminal_true_extension_nonempty": 6,
+    "terminal_true_extension_empty": 3,
+    "terminal_public_zero": 2,
+    "terminal_public_nonzero_true_zero": 1
+  },
+  "additional_api_requests": 0,
+  "qualification": "Recovery and reentry are counted at response boundaries; legal new assignments at operation boundaries. Not a causal mediation analysis."
+}

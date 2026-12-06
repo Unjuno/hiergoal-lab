@@ -2,6 +2,10 @@
 
 [統合研究報告](../../docs/research_report_ja.md)・[研究の現在地・未解決点](../../docs/research_status_ja.md)
 
+## 選択的回復制御の実測完了 — 2026-12-06
+
+[キー更新後の新run](live-extension-control-v0.1/run-47605573211-attempt-1/README_ja.md)：全48継続・39 PASS・9 FAIL、173実要求・533,067token。F/C11、P8、H9成功。全48初回公開回復、ゲート実遮断0。追加利益未確認。173要求の意味再生と48終端・437操作の別実装照合済み。旧停止と区別する。
+
 ## 公開拡張可能性の解析と認証停止 — 2026-12-06
 
 [解析](extension-control-analysis-v0.1/README_ja.md)：384軌道3,416状態、真の空99軌道・公開証明94軌道、別実装10,248値一致。公開ゼロを用いた選択的回復の48枠を準備したが[run](live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md)は401期限切れ、応答0、UNCERTAIN1、NOT_RUN47。旧判定不変。

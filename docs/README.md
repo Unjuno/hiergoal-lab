@@ -2,6 +2,8 @@
 
 [最新の公開拡張可能性の解析](../experiments/goal-progression/extension-control-analysis-v0.1/README_ja.md)・[選択的回復試験の認証停止](../experiments/goal-progression/live-extension-control-v0.1/run-47556479452-attempt-1/README_ja.md)を追加した。
 
+[選択的回復制御の実測完了](../experiments/goal-progression/live-extension-control-v0.1/run-47605573211-attempt-1/README_ja.md)：キー更新後、同一マニフェストで全48継続。F/C11、P8、H9。追加利益未確認。
+
 この索引は、現在の結果、実験仕様、運用手順、当時の監査記録を読み分けるための入口である。
 最初に[研究報告](research_report_ja.md)、[研究の現在地・未解決点（2026-12-06）](research_status_ja.md)、[Goal progression系列](../experiments/goal-progression/README.md)を読む。
 最新の[checkpoint repair](../experiments/goal-progression/live-checkpoint-repair-v0.1/run-47479768865-attempt-1/README_ja.md)は全32継続成功（40実要求・111,592token）。4件の自己改訂完遂を観測したが、固定助言・計画破棄・機械改訂も全成功で比較便益は未確認。次期方針は現在地文書の選択的達成制御の計画案を参照。

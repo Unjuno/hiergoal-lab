@@ -1,7 +1,7 @@
 {
   "schema": "hiergoal.research_index.v1",
   "as_of_date_jst": "2026-12-06",
-  "source_snapshot": "def5a3106ddf996e20eed68e77f21cc5a8a75fa9",
+  "source_snapshot": "88f4d52f074fc7cbfc52e729b2906bf88524e8ca",
   "research_status": "docs/research_status_ja.md",
   "active_research_series": "goal-progression",
   "latest_protocol": "experiments/goal-progression/extension-control-v0.1/protocol.json",
@@ -199,6 +199,60 @@
       "error_code": "expired_secret_key",
       "audit": "PASS",
       "general_efficacy": "UNCERTAIN_NOT_MEASURED"
+    },
+    {
+      "version": "extension-control-v0.1-relaunch",
+      "path": "experiments/goal-progression/live-extension-control-v0.1/run-47605573211-attempt-1/",
+      "source_commit": "5e7b61d465cc8815ab19026740bbccd668cb6b15",
+      "execution_commit": "88f4d52f074fc7cbfc52e729b2906bf88524e8ca",
+      "run_id": 47605573211,
+      "summary": "experiments/goal-progression/live-extension-control-v0.1/run-47605573211-attempt-1/summary_ci.json",
+      "receipt": "experiments/goal-progression/live-extension-control-v0.1/run-47605573211-attempt-1/receipt.json",
+      "assigned": 48,
+      "terminal": 48,
+      "outcomes": {
+        "PASS": 39,
+        "FAIL": 9,
+        "UNCERTAIN": 0,
+        "NOT_RUN": 0
+      },
+      "api_requests": 173,
+      "input_tokens": 456581,
+      "output_tokens": 76486,
+      "observed_tokens": 533067,
+      "complete": true,
+      "audit": "PASS",
+      "general_efficacy": "NOT_ESTABLISHED",
+      "same_manifest_as": 47556479452,
+      "pairs": {
+        "C-F": {
+          "losses": 1,
+          "ties": 10,
+          "unknown": 0,
+          "wins": 1
+        },
+        "H-F": {
+          "losses": 3,
+          "ties": 8,
+          "unknown": 0,
+          "wins": 1
+        },
+        "H-P": {
+          "losses": 1,
+          "ties": 9,
+          "unknown": 0,
+          "wins": 2
+        },
+        "P-C": {
+          "losses": 4,
+          "ties": 7,
+          "unknown": 0,
+          "wins": 1
+        }
+      },
+      "public_extension_recovered": 48,
+      "physical_gate_blocks": 0,
+      "raw_zip_artifact": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47605573211/artifacts/15968624394"
     }
   ],
   "historical_series": [
