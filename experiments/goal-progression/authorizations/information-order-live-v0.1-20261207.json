@@ -1,0 +1,7 @@
+{
+  "source_blob": "4b253cdcac487cf5aed5be4e6e13e960dd0b3494",
+  "manifest_sha256": "5f439f6ed140156d893cc9403a9e5f9b0f29bdf33488e58097d426f1acd7f385",
+  "max_requests": 196,
+  "model": "gpt-6-luna",
+  "reason": "User requested actual LLM verification of the new information-order theory."
+}
