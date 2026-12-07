@@ -23,7 +23,7 @@ REPO = 'Unjuno/hiergoal-lab'
 BRANCH = 'experiment/selfgoal-selective-v01'
 EXP = 'experiments/goal-progression/selfgoal-selective-v0.1'
 ANALYSIS = 'experiments/goal-progression/selfgoal-analysis-v0.1'
-PLAN = ANALYSIS + '/archive_plan.json'
+PLAN = ANALYSIS + '/archive_recovery_plan.json'
 WORKFLOW = '.github/workflows/archive-selfgoal-v01.yml'
 PART_BYTES = 80 * 1024 * 1024
 BLOCK = 2 * 1024 * 1024
@@ -102,7 +102,7 @@ def verify_plan(plan_path):
     require(event.get('before') == plan['expected_before'] and event.get('after') == head,
             'Push identity mismatch')
     require(git('diff', '--name-status', '--no-renames', 'HEAD^', 'HEAD') == 'A\t' + PLAN,
-            'The authorization commit must add only archive_plan.json')
+            'The authorization commit must add only archive_recovery_plan.json')
     require(not git('status', '--porcelain'), 'Archive starts only from a clean checkout')
     require(re.fullmatch(r'[0-9a-f]{40}', plan['source_commit']) is not None, 'Invalid live source commit')
     require(type(plan['run_id']) is int and plan['run_id'] > 0 and plan.get('run_attempt') == 1, 'Invalid source run identity')
@@ -139,16 +139,27 @@ def verify_plan(plan_path):
     return plan
 
 
+def artifact_download_config(token):
+    """Encode headers for curl stdin without guessing the credential alphabet."""
+    require(isinstance(token, str) and bool(token), 'Missing workflow artifact-read token')
+    require(not any(ord(c) < 32 or 127 <= ord(c) <= 159 for c in token),
+            'Workflow token contains a control character')
+    # In curl's double-quoted config syntax, backslashes and quotes must be
+    # escaped. C0/C1 rejection above also rules out newline/header injection.
+    escaped = token.replace('\\', '\\\\').replace('"', '\\"')
+    return ('header = "Authorization: Bearer ' + escaped + '"\n'
+            'header = "Accept: application/vnd.github+json"\n').encode('utf-8')
+
+
 def download(entry, path, token):
-    require(re.fullmatch(r'[A-Za-z0-9_]+', token) is not None, 'Unexpected workflow token format')
+    config = artifact_download_config(token)
     url = f"https://api.github.com/repos/{REPO}/actions/artifacts/{entry['artifact_id']}/zip"
     # curl does not forward Authorization to the cross-origin download redirect.
     # The credential is supplied on stdin, never through logs or persisted files.
-    config = 'header = "Authorization: Bearer ' + token + '"\nheader = "Accept: application/vnd.github+json"\n'
     result = subprocess.run(['curl', '--config', '-', '--fail', '--silent', '--show-error', '--location',
                              '--proto', '=https', '--proto-redir', '=https', '--max-time', '600',
                              '--max-filesize', str(entry['bytes'] + 1), url, '--output', str(path)],
-                            input=config.encode(), stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                            input=config, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     require(result.returncode == 0, 'Artifact download failed; credential-bearing diagnostics withheld')
     require(path.stat().st_size == entry['bytes'] and file_hash(path) == entry['sha256'],
             'Original ZIP size or SHA-256 mismatch')

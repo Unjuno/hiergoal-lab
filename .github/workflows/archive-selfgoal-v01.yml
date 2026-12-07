@@ -3,7 +3,7 @@ on:
   push:
     branches: [experiment/selfgoal-selective-v01]
     paths:
-      - 'experiments/goal-progression/selfgoal-analysis-v0.1/archive_plan.json'
+      - 'experiments/goal-progression/selfgoal-analysis-v0.1/archive_recovery_plan.json'
 permissions:
   contents: write
   actions: read
@@ -32,7 +32,7 @@ jobs:
           set -euo pipefail
           git fetch origin experiment/selfgoal-selective-v01
           test "$(git rev-parse origin/experiment/selfgoal-selective-v01)" = "$RUN_HEAD"
-          python "$ANALYSIS_DIR/archive_and_publish.py" --plan "$ANALYSIS_DIR/archive_plan.json" --verify-plan-only
+          python "$ANALYSIS_DIR/archive_and_publish.py" --plan "$ANALYSIS_DIR/archive_recovery_plan.json" --verify-plan-only
       - name: Install the fixed offline analysis environment
         run: |
           set -euo pipefail
@@ -48,7 +48,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          python "$ANALYSIS_DIR/archive_and_publish.py" --plan "$ANALYSIS_DIR/archive_plan.json"
+          python "$ANALYSIS_DIR/archive_and_publish.py" --plan "$ANALYSIS_DIR/archive_recovery_plan.json"
       - name: Commit only the complete allowlisted new run directory
         env:
           RUN_HEAD: ${{ github.sha }}
@@ -62,7 +62,7 @@ jobs:
           python - <<'PY'
           import json,os,subprocess
           from pathlib import Path
-          plan=json.loads((Path(os.environ['ANALYSIS_DIR'])/'archive_plan.json').read_text())
+          plan=json.loads((Path(os.environ['ANALYSIS_DIR'])/'archive_recovery_plan.json').read_text())
           prefix=plan['directory']+'/'
           paths=(Path(os.environ['RUNNER_TEMP'])/'hiergoal-selfgoal-archive-paths.txt').read_text().splitlines()
           assert paths and len(paths)==len(set(paths))

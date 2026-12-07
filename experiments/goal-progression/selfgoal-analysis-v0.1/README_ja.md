@@ -70,7 +70,9 @@ python experiments/goal-progression/selfgoal-analysis-v0.1/build_report.py \
 
 `independent_audit.json` の整合性PASSと、研究仮説のPASS/FAIL/UNCERTAINは別です。初回の通信停止や費用停止も未実行枠ごと保持します。完全な監査・再現ができない場合は、原証拠を保全して未完を明記し、完成した研究結果を作りません。
 
-`archive_and_publish.py` はGitHub内の専用保存workflowで、確定したartifact ID・SHA・長さを持つ `archive_plan.json` の新規追加だけを受理します。原ZIPが80 MiBを超える場合は分割し、既存の過去結果を変更せず、新しい結果ディレクトリだけを保存します。
+`archive_and_publish.py` はGitHub内の専用保存workflowで、確定したartifact ID・SHA・長さを持つ `archive_recovery_plan.json` 一つだけを新規追加したcommitを受理します。固定branch・attempt 1・親commit・ソースhash・原証拠hashの照合を維持します。原ZIPが80 MiBを超える場合は分割し、既存の過去結果を変更せず、新しい結果ディレクトリだけを保存します。
+
+初回の保存run `47826642743` は、トークンの文字種を過剰に制限した検査によりダウンロード前に停止しました。保存・commitは0件で、実験結果や原証拠には影響していません。旧 `archive_plan.json` は変更せず保持し、上記の新しい固定名で保存処理だけを再開します。認証値の形式は推測せず、制御文字を拒否し、curl設定の引用符・バックスラッシュをescapeして標準入力に渡します。認証値はログ・ファイルに保存しません。
 
 `build_overviews.py` は、別保存した従来4文書のバイト列とSHAを検査し、新結果の節を追加します。追加節を取り除くと旧文書とバイト単位で一致することを確認するため、過去の負結果・未完記録・当時の解釈を置き換えません。
 
