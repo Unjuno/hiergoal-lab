@@ -1,0 +1,737 @@
+[
+  {
+    "action": "allocate:J1:B",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 1,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-055",
+    "fork": "fork-00",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 1,
+        "old_outcome": "gate_block",
+        "old_status": "FAIL",
+        "response_id": "resp_04307ec00b41d8f1016b15fe11de9487d0be8d77486454c4ad"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J1:B",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 20,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 5
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 39,
+        "reachable": false,
+        "remaining_calls": 5,
+        "remaining_ticks": 6
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 39,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 6
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 39,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      }
+    },
+    "case": "new-tight-007",
+    "fork": "fork-01",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 2,
+        "old_outcome": "gate_block",
+        "old_status": "FAIL",
+        "response_id": "resp_094b3128b7200411016b15fcd99d5087d2886fc6ab08ea28f4"
+      },
+      {
+        "arm": "S",
+        "event_index": 2,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_0edacb4c8851e517016b15fce235c887d0a0260dae282726da"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J2:A",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 4,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 26,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 26,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 26,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-059",
+    "fork": "fork-02",
+    "origins": [
+      {
+        "arm": "S",
+        "event_index": 1,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_0d5de91c7fcac899016b15fe8b659487d0ba8e2032780998c0"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J1:A",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 11,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 5
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 19,
+        "reachable": false,
+        "remaining_calls": 5,
+        "remaining_ticks": 6
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 19,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 6
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 19,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      }
+    },
+    "case": "new-tight-061",
+    "fork": "fork-03",
+    "origins": [
+      {
+        "arm": "S",
+        "event_index": 2,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_0a89fe3cffa8f3a0016b15fdddb26c87d0bfb70bd5da90208a"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J3:C",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 4,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 10,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 10,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 10,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-060",
+    "fork": "fork-04",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 1,
+        "old_outcome": "gate_block",
+        "old_status": "PASS",
+        "response_id": "resp_0d68ef0769e24c11016b16003e823487d08bfc8586f07db072"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J1:C",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 12,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 12,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 12,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-034",
+    "fork": "fork-05",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 1,
+        "old_outcome": "gate_block",
+        "old_status": "PASS",
+        "response_id": "resp_021e94f075972c57016b1600ce4df487d2b3d10991b5c14aec"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J2:B",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 14,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 16,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 16,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 16,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-002",
+    "fork": "fork-06",
+    "origins": [
+      {
+        "arm": "S",
+        "event_index": 1,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_02b512230ea6f5ce016b15fd6a416c87d0a379294181778b6d"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J5:C",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 3,
+        "reachable": true,
+        "remaining_calls": 4,
+        "remaining_ticks": 4
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 7,
+        "reachable": false,
+        "remaining_calls": 4,
+        "remaining_ticks": 5
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 7,
+        "reachable": false,
+        "remaining_calls": 4,
+        "remaining_ticks": 5
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 7,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 5
+      }
+    },
+    "case": "new-tight-000",
+    "fork": "fork-07",
+    "origins": [
+      {
+        "arm": "S",
+        "event_index": 3,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_09c53b2791ec6e94016b15fe2e60f887d0b2cdfa1ea97c3418"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J5:C",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 3,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 5
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 7,
+        "reachable": false,
+        "remaining_calls": 5,
+        "remaining_ticks": 6
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 7,
+        "reachable": true,
+        "remaining_calls": 5,
+        "remaining_ticks": 6
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 7,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      }
+    },
+    "case": "new-tight-000",
+    "fork": "fork-08",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 2,
+        "old_outcome": "gate_block",
+        "old_status": "FAIL",
+        "response_id": "resp_017388ca00cbeb3b016b15fe32971487d09905c8a80ec594f5"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J1:A",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 1,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 8
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 8
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 2,
+        "reachable": true,
+        "remaining_calls": 8,
+        "remaining_ticks": 8
+      }
+    },
+    "case": "new-tight-046",
+    "fork": "fork-09",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 0,
+        "old_outcome": "gate_block",
+        "old_status": "PASS",
+        "response_id": "resp_0a4d43f44fbae9f1016b160054ccac87d0a4f4159b0b82fb30"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J1:A",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 29,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 52,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 52,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 52,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-019",
+    "fork": "fork-10",
+    "origins": [
+      {
+        "arm": "S",
+        "event_index": 1,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_0ea11bfef62deb7f016b15ff4243d087d1a3d56c8938fd97e9"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J4:A",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 11,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 16,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 16,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 16,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-057",
+    "fork": "fork-11",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 1,
+        "old_outcome": "gate_block",
+        "old_status": "PASS",
+        "response_id": "resp_02dabb5052501013016b15fe554f1c87d0ae93d0b9ce987f2a"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J5:C",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 8,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 9,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 9,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 9,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-048",
+    "fork": "fork-12",
+    "origins": [
+      {
+        "arm": "D",
+        "event_index": 1,
+        "old_outcome": "gate_block",
+        "old_status": "PASS",
+        "response_id": "resp_054c276756ea9ffb016b15fced9a1487d0afaf69e360fb1e70"
+      }
+    ]
+  },
+  {
+    "action": "allocate:J2:B",
+    "arms": {
+      "A": {
+        "first_outcome": "allocate",
+        "min_calls": 4,
+        "min_ticks": 4,
+        "preserving_assignments": 5,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 6
+      },
+      "G": {
+        "first_outcome": "gate_block",
+        "min_calls": 6,
+        "min_ticks": 6,
+        "preserving_assignments": 11,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "R": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 11,
+        "reachable": true,
+        "remaining_calls": 6,
+        "remaining_ticks": 7
+      },
+      "Rplus": {
+        "first_outcome": "gate_block",
+        "min_calls": 5,
+        "min_ticks": 5,
+        "preserving_assignments": 11,
+        "reachable": true,
+        "remaining_calls": 7,
+        "remaining_ticks": 7
+      }
+    },
+    "case": "new-tight-003",
+    "fork": "fork-13",
+    "origins": [
+      {
+        "arm": "S",
+        "event_index": 1,
+        "old_outcome": "allocate",
+        "old_status": "PASS",
+        "response_id": "resp_085e2020b4295d99016b15fc904e7887d0b05514154f34aa2f"
+      }
+    ]
+  }
+]

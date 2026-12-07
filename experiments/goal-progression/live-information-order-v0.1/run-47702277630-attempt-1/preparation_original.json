@@ -1,0 +1,7 @@
+{
+  "apparatus": "PASS",
+  "calibration_slots": 36,
+  "evaluation_slots": 48,
+  "manifest_sha256": "5f439f6ed140156d893cc9403a9e5f9b0f29bdf33488e58097d426f1acd7f385",
+  "max_requests": 196
+}

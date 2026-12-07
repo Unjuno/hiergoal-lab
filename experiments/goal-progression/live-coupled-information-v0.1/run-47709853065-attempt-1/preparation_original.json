@@ -1,0 +1,282 @@
+{
+  "apparatus": "PASS",
+  "assigned": 120,
+  "cases_sha256": "4de63c36afa7879fe5a601ba95829e4bcd7c3b1ff82a8b3574f5ce0a0070111a",
+  "generator_and_selector_seconds": 1.08719312300002,
+  "manifest_sha256": "1f49648a5dfe86e814672b560ef1f1ac524b5cd57db48885c09cb03112f1124c",
+  "max_requests": 1320,
+  "public_cases": [
+    {
+      "calls": 12,
+      "candidate": 0,
+      "id": "robust-00",
+      "selected": [],
+      "ticks": 14,
+      "v0_count": 32,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 1,
+      "id": "partial-00",
+      "selected": [
+        "J2",
+        "J3"
+      ],
+      "ticks": 14,
+      "v0_count": 8,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 2,
+      "id": "tight-00",
+      "selected": [
+        "J1",
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 12,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 3,
+      "id": "partial-01",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 14,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 4,
+      "id": "robust-01",
+      "selected": [],
+      "ticks": 14,
+      "v0_count": 32,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 5,
+      "id": "tight-01",
+      "selected": [
+        "J2",
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 6,
+      "id": "robust-02",
+      "selected": [],
+      "ticks": 14,
+      "v0_count": 32,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 11,
+      "id": "partial-02",
+      "selected": [
+        "J2",
+        "J4"
+      ],
+      "ticks": 14,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 12,
+      "id": "robust-03",
+      "selected": [],
+      "ticks": 14,
+      "v0_count": 32,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 14,
+      "id": "robust-04",
+      "selected": [],
+      "ticks": 14,
+      "v0_count": 32,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 18,
+      "id": "robust-05",
+      "selected": [],
+      "ticks": 14,
+      "v0_count": 32,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 22,
+      "id": "tight-02",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 18,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 27,
+      "id": "partial-03",
+      "selected": [
+        "J3",
+        "J5"
+      ],
+      "ticks": 14,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 28,
+      "id": "tight-03",
+      "selected": [
+        "J2",
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 12,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 29,
+      "id": "partial-04",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 14,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 32,
+      "id": "tight-04",
+      "selected": [
+        "J1",
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 35,
+      "id": "partial-05",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 14,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 37,
+      "id": "tight-05",
+      "selected": [
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 57,
+      "id": "coupled-00",
+      "selected": [
+        "J3",
+        "J4",
+        "J5"
+      ],
+      "ticks": 14,
+      "v0_count": 12,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 61,
+      "id": "coupled-01",
+      "selected": [
+        "J1",
+        "J2",
+        "J3"
+      ],
+      "ticks": 14,
+      "v0_count": 18,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 104,
+      "id": "coupled-02",
+      "selected": [
+        "J1",
+        "J2",
+        "J5"
+      ],
+      "ticks": 14,
+      "v0_count": 12,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 111,
+      "id": "coupled-03",
+      "selected": [
+        "J1",
+        "J3",
+        "J5"
+      ],
+      "ticks": 14,
+      "v0_count": 8,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 113,
+      "id": "coupled-04",
+      "selected": [
+        "J1",
+        "J2",
+        "J5"
+      ],
+      "ticks": 14,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 12,
+      "candidate": 166,
+      "id": "coupled-05",
+      "selected": [
+        "J2",
+        "J3",
+        "J4"
+      ],
+      "ticks": 14,
+      "v0_count": 12,
+      "vselected_count": 32
+    }
+  ],
+  "public_value_crosschecks": 66
+}

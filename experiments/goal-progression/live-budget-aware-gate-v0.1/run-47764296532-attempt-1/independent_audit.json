@@ -1,0 +1,1331 @@
+{
+  "status": "PASS",
+  "new_model_calls": 0,
+  "source": {
+    "path": "/home/runner/work/hiergoal-lab/hiergoal-lab/experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/evidence.zip",
+    "bytes": 53820417,
+    "sha256": "04e4e984ddfb652861f7be0698cbde775b81f718434262fa9988a8e228f5a2a3",
+    "zip_crc": "PASS"
+  },
+  "manifest_sha256": "c7bfbe43354fce361529c492d43a9fc1a40f204e52599681b85d4f3c01965c20",
+  "cases_sha256": "6a23f0e5147faa8206974683168963e03d20e33a221bb781b548c2670b77946d",
+  "slots_sha256": "e891e1088aa8e1fcf54a33c5847bfa656ccbe148d472d12b9eda15a4d7248d84",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "checks": {
+    "public_value_tables": 192,
+    "public_prng_saved_accepted_tables": 192,
+    "hidden_draws": 192,
+    "all_slots": 896,
+    "terminal_inventory": 896,
+    "prior_public_overlap": 0,
+    "unique_valid_response_ids": 6170,
+    "physical_and_controller_transitions": 6170,
+    "initial_identical_four_arm_sets": 224,
+    "zero_slack_AB_same_kernel_replays": 1004,
+    "independent_primary_p_and_CI": "PASS",
+    "all_pairwise_CI_individual_only": "PASS",
+    "budget_accounting": "PASS"
+  },
+  "model_costs_and_tokens": {
+    "gpt-6-luna": {
+      "standard_nano_usd": 1559196800,
+      "conservative_nano_usd": 1660970875,
+      "input_tokens": 4070963,
+      "output_tokens": 2304201,
+      "total_tokens": 6375164,
+      "requests": 5325
+    },
+    "gpt-6-sol": {
+      "standard_nano_usd": 2578424000,
+      "conservative_nano_usd": 2900805000,
+      "input_tokens": 644762,
+      "output_tokens": 128890,
+      "total_tokens": 773652,
+      "requests": 845
+    }
+  },
+  "budget": {
+    "budget_assumptions_valid": true,
+    "budget_nano_usd": 12500000000,
+    "conservative_committed_nano_usd": 4561775875,
+    "conservative_committed_usd": 4.561775875,
+    "conservative_limit_violation_observed": false,
+    "pending_reservations_nano_usd": 0,
+    "requests_admitted": 6170,
+    "reservation_breach_count": 0,
+    "standard_usage_estimate_nano_usd": 4137620800,
+    "standard_usage_estimate_usd": 4.1376208,
+    "stop_reason": null,
+    "unknown_charge_count": 0
+  },
+  "usage": {
+    "input_tokens": 4715725,
+    "output_tokens": 2433091,
+    "total_tokens": 7148816
+  },
+  "response_statuses": {
+    "completed": 6170
+  },
+  "trial_statuses": {
+    "FAIL": 94,
+    "PASS": 802
+  },
+  "results": {
+    "gpt-6-luna": {
+      "tight": {
+        "S": {
+          "assigned": 128,
+          "statuses": {
+            "PASS": 121,
+            "FAIL": 7
+          },
+          "responses": 916,
+          "calls": 916,
+          "tokens": 1075402,
+          "noncompleted": 0,
+          "parse_invalid": 1,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.001091703056768559,
+          "gate_blocks": 0,
+          "waived_trials": 0,
+          "failed_allocations": 3,
+          "releases": 0,
+          "invalid_actions": 1,
+          "stage_first": 109,
+          "ticks_used": 915,
+          "median_trial_tokens": 8266.0,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {
+            "call_limit": 4,
+            "tick_limit": 3
+          }
+        },
+        "D": {
+          "assigned": 128,
+          "statuses": {
+            "PASS": 110,
+            "FAIL": 18
+          },
+          "responses": 937,
+          "calls": 937,
+          "tokens": 1117953,
+          "noncompleted": 0,
+          "parse_invalid": 6,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0064034151547491995,
+          "gate_blocks": 24,
+          "waived_trials": 0,
+          "failed_allocations": 4,
+          "releases": 1,
+          "invalid_actions": 6,
+          "stage_first": 128,
+          "ticks_used": 909,
+          "median_trial_tokens": 8503.5,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {
+            "tick_limit": 3,
+            "call_limit": 15
+          }
+        },
+        "A": {
+          "assigned": 128,
+          "statuses": {
+            "PASS": 121,
+            "FAIL": 7
+          },
+          "responses": 923,
+          "calls": 923,
+          "tokens": 1093022,
+          "noncompleted": 0,
+          "parse_invalid": 2,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0021668472372697724,
+          "gate_blocks": 0,
+          "waived_trials": 9,
+          "failed_allocations": 3,
+          "releases": 1,
+          "invalid_actions": 2,
+          "stage_first": 108,
+          "ticks_used": 919,
+          "median_trial_tokens": 8406.5,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {
+            "tick_limit": 6,
+            "call_limit": 1
+          }
+        },
+        "B": {
+          "assigned": 128,
+          "statuses": {
+            "PASS": 123,
+            "FAIL": 5
+          },
+          "responses": 932,
+          "calls": 932,
+          "tokens": 1100735,
+          "noncompleted": 0,
+          "parse_invalid": 3,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.003218884120171674,
+          "gate_blocks": 13,
+          "waived_trials": 5,
+          "failed_allocations": 2,
+          "releases": 0,
+          "invalid_actions": 3,
+          "stage_first": 123,
+          "ticks_used": 916,
+          "median_trial_tokens": 8599.0,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {
+            "call_limit": 3,
+            "tick_limit": 2
+          }
+        }
+      },
+      "zero_slack": {
+        "S": {
+          "assigned": 64,
+          "statuses": {
+            "FAIL": 7,
+            "PASS": 57
+          },
+          "responses": 404,
+          "calls": 404,
+          "tokens": 499441,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 0,
+          "failed_allocations": 3,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 41,
+          "ticks_used": 401,
+          "median_trial_tokens": 7826.0,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "tick_limit": 6,
+            "call_limit": 1
+          }
+        },
+        "D": {
+          "assigned": 64,
+          "statuses": {
+            "PASS": 43,
+            "FAIL": 21
+          },
+          "responses": 407,
+          "calls": 407,
+          "tokens": 502272,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 20,
+          "waived_trials": 0,
+          "failed_allocations": 3,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 64,
+          "ticks_used": 386,
+          "median_trial_tokens": 7554.5,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "call_limit": 17,
+            "tick_limit": 4
+          }
+        },
+        "A": {
+          "assigned": 64,
+          "statuses": {
+            "PASS": 58,
+            "FAIL": 6
+          },
+          "responses": 403,
+          "calls": 403,
+          "tokens": 486666,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 18,
+          "failed_allocations": 2,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 46,
+          "ticks_used": 400,
+          "median_trial_tokens": 7508.0,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "tick_limit": 5,
+            "call_limit": 1
+          }
+        },
+        "B": {
+          "assigned": 64,
+          "statuses": {
+            "PASS": 53,
+            "FAIL": 11
+          },
+          "responses": 403,
+          "calls": 403,
+          "tokens": 499673,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 24,
+          "failed_allocations": 5,
+          "releases": 2,
+          "invalid_actions": 0,
+          "stage_first": 40,
+          "ticks_used": 400,
+          "median_trial_tokens": 7778.0,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "tick_limit": 10,
+            "call_limit": 1
+          }
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "tight": {
+        "S": {
+          "assigned": 16,
+          "statuses": {
+            "PASS": 16
+          },
+          "responses": 110,
+          "calls": 110,
+          "tokens": 99818,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 0,
+          "failed_allocations": 0,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 14,
+          "ticks_used": 110,
+          "median_trial_tokens": 6218.0,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {}
+        },
+        "D": {
+          "assigned": 16,
+          "statuses": {
+            "PASS": 14,
+            "FAIL": 2
+          },
+          "responses": 115,
+          "calls": 115,
+          "tokens": 104714,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 5,
+          "waived_trials": 0,
+          "failed_allocations": 0,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 16,
+          "ticks_used": 110,
+          "median_trial_tokens": 6308.5,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {
+            "call_limit": 2
+          }
+        },
+        "A": {
+          "assigned": 16,
+          "statuses": {
+            "PASS": 16
+          },
+          "responses": 111,
+          "calls": 111,
+          "tokens": 99961,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 4,
+          "failed_allocations": 0,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 12,
+          "ticks_used": 111,
+          "median_trial_tokens": 6144.5,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {}
+        },
+        "B": {
+          "assigned": 16,
+          "statuses": {
+            "PASS": 16
+          },
+          "responses": 114,
+          "calls": 114,
+          "tokens": 102046,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 1,
+          "waived_trials": 1,
+          "failed_allocations": 0,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 15,
+          "ticks_used": 113,
+          "median_trial_tokens": 6063.0,
+          "median_trial_calls": 7.0,
+          "failure_reasons": {}
+        }
+      },
+      "zero_slack": {
+        "S": {
+          "assigned": 16,
+          "statuses": {
+            "PASS": 12,
+            "FAIL": 4
+          },
+          "responses": 98,
+          "calls": 98,
+          "tokens": 91088,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 0,
+          "failed_allocations": 3,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 10,
+          "ticks_used": 97,
+          "median_trial_tokens": 5566.0,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "tick_limit": 4
+          }
+        },
+        "D": {
+          "assigned": 16,
+          "statuses": {
+            "FAIL": 4,
+            "PASS": 12
+          },
+          "responses": 99,
+          "calls": 99,
+          "tokens": 89036,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 4,
+          "waived_trials": 0,
+          "failed_allocations": 0,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 16,
+          "ticks_used": 95,
+          "median_trial_tokens": 5360.5,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "call_limit": 4
+          }
+        },
+        "A": {
+          "assigned": 16,
+          "statuses": {
+            "FAIL": 1,
+            "PASS": 15
+          },
+          "responses": 99,
+          "calls": 99,
+          "tokens": 94192,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 4,
+          "failed_allocations": 1,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 12,
+          "ticks_used": 99,
+          "median_trial_tokens": 5741.5,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "tick_limit": 1
+          }
+        },
+        "B": {
+          "assigned": 16,
+          "statuses": {
+            "PASS": 15,
+            "FAIL": 1
+          },
+          "responses": 99,
+          "calls": 99,
+          "tokens": 92797,
+          "noncompleted": 0,
+          "parse_invalid": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid_rate": 0.0,
+          "gate_blocks": 0,
+          "waived_trials": 5,
+          "failed_allocations": 1,
+          "releases": 0,
+          "invalid_actions": 0,
+          "stage_first": 11,
+          "ticks_used": 99,
+          "median_trial_tokens": 5531.0,
+          "median_trial_calls": 6.0,
+          "failure_reasons": {
+            "tick_limit": 1
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "gpt-6-luna": {
+      "tight": {
+        "B-D": {
+          "win": 18,
+          "loss": 5,
+          "tie": 105,
+          "unknown": 0,
+          "gain": 0.1015625,
+          "one_sided_exact_p": 0.005311012268066406,
+          "individual_conservative_95_interval": [
+            -0.017480799584239412,
+            0.21317687261050824
+          ]
+        },
+        "B-A": {
+          "win": 6,
+          "loss": 4,
+          "tie": 118,
+          "unknown": 0,
+          "gain": 0.015625,
+          "one_sided_exact_p": 0.376953125,
+          "individual_conservative_95_interval": [
+            -0.07080135130389527,
+            0.10056572994489828
+          ]
+        },
+        "A-S": {
+          "win": 6,
+          "loss": 6,
+          "tie": 116,
+          "unknown": 0,
+          "gain": 0.0,
+          "one_sided_exact_p": 0.61279296875,
+          "individual_conservative_95_interval": [
+            -0.0926588326381655,
+            0.0926588326381655
+          ]
+        },
+        "D-S": {
+          "win": 7,
+          "loss": 18,
+          "tie": 103,
+          "unknown": 0,
+          "gain": -0.0859375,
+          "one_sided_exact_p": 0.9926833510398865,
+          "individual_conservative_95_interval": [
+            -0.20455579661229908,
+            0.038741579058601455
+          ]
+        },
+        "B-S": {
+          "win": 6,
+          "loss": 4,
+          "tie": 118,
+          "unknown": 0,
+          "gain": 0.015625,
+          "one_sided_exact_p": 0.376953125,
+          "individual_conservative_95_interval": [
+            -0.07080135130389527,
+            0.10056572994489828
+          ]
+        }
+      },
+      "zero_slack": {
+        "B-D": {
+          "win": 20,
+          "loss": 10,
+          "tie": 34,
+          "unknown": 0,
+          "gain": 0.15625,
+          "one_sided_exact_p": 0.049368573352694525,
+          "individual_conservative_95_interval": [
+            -0.09583113403715765,
+            0.3887979073566525
+          ]
+        },
+        "B-A": {
+          "win": 4,
+          "loss": 9,
+          "tie": 51,
+          "unknown": 0,
+          "gain": -0.078125,
+          "one_sided_exact_p": 0.953857421875,
+          "individual_conservative_95_interval": [
+            -0.25247750122457246,
+            0.1074762595869013
+          ]
+        },
+        "A-S": {
+          "win": 6,
+          "loss": 5,
+          "tie": 53,
+          "unknown": 0,
+          "gain": 0.015625,
+          "one_sided_exact_p": 0.5,
+          "individual_conservative_95_interval": [
+            -0.15756119602864727,
+            0.1864934688021175
+          ]
+        },
+        "D-S": {
+          "win": 5,
+          "loss": 19,
+          "tie": 40,
+          "unknown": 0,
+          "gain": -0.21875,
+          "one_sided_exact_p": 0.9992280602455139,
+          "individual_conservative_95_interval": [
+            -0.42024183156221284,
+            0.011221340496827076
+          ]
+        },
+        "B-S": {
+          "win": 2,
+          "loss": 6,
+          "tie": 56,
+          "unknown": 0,
+          "gain": -0.0625,
+          "one_sided_exact_p": 0.96484375,
+          "individual_conservative_95_interval": [
+            -0.20546783146590852,
+            0.09092698219025507
+          ]
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "tight": {
+        "B-D": {
+          "win": 2,
+          "loss": 0,
+          "tie": 14,
+          "unknown": 0,
+          "gain": 0.125,
+          "one_sided_exact_p": 0.25,
+          "individual_conservative_95_interval": [
+            -0.2288451716667765,
+            0.41953609681893633
+          ]
+        },
+        "B-A": {
+          "win": 0,
+          "loss": 0,
+          "tie": 16,
+          "unknown": 0,
+          "gain": 0.0,
+          "one_sided_exact_p": 1.0,
+          "individual_conservative_95_interval": [
+            -0.2395741431463415,
+            0.2395741431463415
+          ]
+        },
+        "A-S": {
+          "win": 0,
+          "loss": 0,
+          "tie": 16,
+          "unknown": 0,
+          "gain": 0.0,
+          "one_sided_exact_p": 1.0,
+          "individual_conservative_95_interval": [
+            -0.2395741431463415,
+            0.2395741431463415
+          ]
+        },
+        "D-S": {
+          "win": 0,
+          "loss": 2,
+          "tie": 14,
+          "unknown": 0,
+          "gain": -0.125,
+          "one_sided_exact_p": 1.0,
+          "individual_conservative_95_interval": [
+            -0.41953609681893633,
+            0.2288451716667765
+          ]
+        },
+        "B-S": {
+          "win": 0,
+          "loss": 0,
+          "tie": 16,
+          "unknown": 0,
+          "gain": 0.0,
+          "one_sided_exact_p": 1.0,
+          "individual_conservative_95_interval": [
+            -0.2395741431463415,
+            0.2395741431463415
+          ]
+        }
+      },
+      "zero_slack": {
+        "B-D": {
+          "win": 4,
+          "loss": 1,
+          "tie": 11,
+          "unknown": 0,
+          "gain": 0.1875,
+          "one_sided_exact_p": 0.1875,
+          "individual_conservative_95_interval": [
+            -0.27880837311070494,
+            0.5577876663941089
+          ]
+        },
+        "B-A": {
+          "win": 1,
+          "loss": 1,
+          "tie": 14,
+          "unknown": 0,
+          "gain": 0.0,
+          "one_sided_exact_p": 0.75,
+          "individual_conservative_95_interval": [
+            -0.3371170055574027,
+            0.3371170055574027
+          ]
+        },
+        "A-S": {
+          "win": 4,
+          "loss": 1,
+          "tie": 11,
+          "unknown": 0,
+          "gain": 0.1875,
+          "one_sided_exact_p": 0.1875,
+          "individual_conservative_95_interval": [
+            -0.27880837311070494,
+            0.5577876663941089
+          ]
+        },
+        "D-S": {
+          "win": 3,
+          "loss": 3,
+          "tie": 10,
+          "unknown": 0,
+          "gain": 0.0,
+          "one_sided_exact_p": 0.65625,
+          "individual_conservative_95_interval": [
+            -0.46101589264982445,
+            0.46101589264982445
+          ]
+        },
+        "B-S": {
+          "win": 4,
+          "loss": 1,
+          "tie": 11,
+          "unknown": 0,
+          "gain": 0.1875,
+          "one_sided_exact_p": 0.1875,
+          "individual_conservative_95_interval": [
+            -0.27880837311070494,
+            0.5577876663941089
+          ]
+        }
+      }
+    }
+  },
+  "primary": {
+    "decision": "PASS",
+    "complete": true,
+    "quality_gate": true,
+    "budget_assumptions_valid": true,
+    "contrast": {
+      "win": 18,
+      "loss": 5,
+      "tie": 105,
+      "unknown": 0,
+      "gain": 0.1015625,
+      "one_sided_exact_p": 0.005311012268066406,
+      "individual_conservative_95_interval": [
+        -0.017480799584239412,
+        0.21317687261050824
+      ]
+    },
+    "interpretation": "PASS combines an observed >=5pp difference with evidence against zero; it does not establish a lower confidence bound >=5pp. Any recorded reservation/cap assumption breach forces UNCERTAIN."
+  },
+  "quantiles": {
+    "gpt-6-luna": {
+      "tight": {
+        "S": {
+          "trial_calls": {
+            "0": 5.0,
+            "25": 7.0,
+            "50": 7.0,
+            "75": 8.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 5589.0,
+            "25": 7619.25,
+            "50": 8266.0,
+            "75": 9245.5,
+            "90": 9847.4,
+            "95": 10100.999999999998,
+            "100": 12796.0
+          },
+          "request_seconds": {
+            "0": 0.6702359870000123,
+            "25": 1.7637862897501009,
+            "50": 2.7548671004999505,
+            "75": 4.0880032012500465,
+            "90": 5.980165289999945,
+            "95": 7.137545741250051,
+            "100": 27.387145434000104
+          },
+          "input_tokens": 700574,
+          "output_tokens": 374828,
+          "success_rate": 0.9453125,
+          "denominator_includes_assigned_unknown": true
+        },
+        "D": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 7.0,
+            "50": 7.0,
+            "75": 8.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 6283.0,
+            "25": 7880.25,
+            "50": 8503.5,
+            "75": 9639.75,
+            "90": 10248.3,
+            "95": 11014.949999999999,
+            "100": 11861.0
+          },
+          "request_seconds": {
+            "0": 0.6970119730001443,
+            "25": 1.8982827990000715,
+            "50": 3.010980310999912,
+            "75": 4.436611535000111,
+            "90": 5.93125784800004,
+            "95": 7.156808732199979,
+            "100": 19.174094317000026
+          },
+          "input_tokens": 716784,
+          "output_tokens": 401169,
+          "success_rate": 0.859375,
+          "denominator_includes_assigned_unknown": true
+        },
+        "A": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 7.0,
+            "50": 7.0,
+            "75": 8.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 6187.0,
+            "25": 7714.25,
+            "50": 8406.5,
+            "75": 9242.75,
+            "90": 10337.8,
+            "95": 11011.2,
+            "100": 11995.0
+          },
+          "request_seconds": {
+            "0": 0.5790907140001309,
+            "25": 1.8280162990000406,
+            "50": 2.8233502309999494,
+            "75": 4.315842322499975,
+            "90": 5.956786434999983,
+            "95": 7.12842499860003,
+            "100": 13.190443124000012
+          },
+          "input_tokens": 706350,
+          "output_tokens": 386672,
+          "success_rate": 0.9453125,
+          "denominator_includes_assigned_unknown": true
+        },
+        "B": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 7.0,
+            "50": 7.0,
+            "75": 8.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 5742.0,
+            "25": 7731.5,
+            "50": 8599.0,
+            "75": 9423.75,
+            "90": 10029.9,
+            "95": 10979.799999999997,
+            "100": 13005.0
+          },
+          "request_seconds": {
+            "0": 0.6407764149998911,
+            "25": 1.7693328382499196,
+            "50": 2.7892106514999853,
+            "75": 4.236337209999988,
+            "90": 6.038224583499959,
+            "95": 7.018794936849792,
+            "100": 15.009217449000062
+          },
+          "input_tokens": 713736,
+          "output_tokens": 386999,
+          "success_rate": 0.9609375,
+          "denominator_includes_assigned_unknown": true
+        }
+      },
+      "zero_slack": {
+        "S": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 7.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 6112.0,
+            "25": 7004.5,
+            "50": 7826.0,
+            "75": 8472.0,
+            "90": 8996.6,
+            "95": 9366.75,
+            "100": 10700.0
+          },
+          "request_seconds": {
+            "0": 0.6338474490000863,
+            "25": 1.7689090180000164,
+            "50": 2.892859585999986,
+            "75": 5.225959429999932,
+            "90": 7.216404580899984,
+            "95": 8.157581231650111,
+            "100": 11.45335804299998
+          },
+          "input_tokens": 308086,
+          "output_tokens": 191355,
+          "success_rate": 0.890625,
+          "denominator_includes_assigned_unknown": true
+        },
+        "D": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 7.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 6190.0,
+            "25": 7091.5,
+            "50": 7554.5,
+            "75": 8623.5,
+            "90": 9142.3,
+            "95": 9835.449999999999,
+            "100": 10178.0
+          },
+          "request_seconds": {
+            "0": 0.6499983959997735,
+            "25": 1.9566856804999304,
+            "50": 3.0093417120001504,
+            "75": 4.8123330480000135,
+            "90": 6.912168102000078,
+            "95": 8.604926840000063,
+            "100": 36.46585908899988
+          },
+          "input_tokens": 309771,
+          "output_tokens": 192501,
+          "success_rate": 0.671875,
+          "denominator_includes_assigned_unknown": true
+        },
+        "A": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 7.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 6146.0,
+            "25": 7002.0,
+            "50": 7508.0,
+            "75": 8139.75,
+            "90": 8643.0,
+            "95": 9121.849999999999,
+            "100": 10071.0
+          },
+          "request_seconds": {
+            "0": 0.6023088959998404,
+            "25": 1.7091769194999955,
+            "50": 2.734507454000095,
+            "75": 4.906622134500026,
+            "90": 6.846872767800005,
+            "95": 8.003345686400017,
+            "100": 10.736754302999998
+          },
+          "input_tokens": 307797,
+          "output_tokens": 178869,
+          "success_rate": 0.90625,
+          "denominator_includes_assigned_unknown": true
+        },
+        "B": {
+          "trial_calls": {
+            "0": 5.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 7.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 5989.0,
+            "25": 6954.75,
+            "50": 7778.0,
+            "75": 8567.0,
+            "90": 8888.7,
+            "95": 9786.899999999998,
+            "100": 10930.0
+          },
+          "request_seconds": {
+            "0": 0.7025183889998061,
+            "25": 1.777351835499985,
+            "50": 2.875761996000051,
+            "75": 5.13314046199995,
+            "90": 7.225482415199952,
+            "95": 8.011083047000005,
+            "100": 10.243890319000002
+          },
+          "input_tokens": 307865,
+          "output_tokens": 191808,
+          "success_rate": 0.828125,
+          "denominator_includes_assigned_unknown": true
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "tight": {
+        "S": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 7.0,
+            "75": 7.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 5081.0,
+            "25": 5715.0,
+            "50": 6218.0,
+            "75": 6774.25,
+            "90": 7207.0,
+            "95": 7520.5,
+            "100": 7660.0
+          },
+          "request_seconds": {
+            "0": 0.6849906860002193,
+            "25": 1.0416229070001464,
+            "50": 1.507649688499896,
+            "75": 2.314283550999903,
+            "90": 3.8365163290002795,
+            "95": 5.542232047700164,
+            "100": 10.56722520700032
+          },
+          "input_tokens": 83942,
+          "output_tokens": 15876,
+          "success_rate": 1.0,
+          "denominator_includes_assigned_unknown": true
+        },
+        "D": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.75,
+            "50": 7.0,
+            "75": 8.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 5111.0,
+            "25": 5813.25,
+            "50": 6308.5,
+            "75": 7361.25,
+            "90": 7639.0,
+            "95": 7780.5,
+            "100": 8205.0
+          },
+          "request_seconds": {
+            "0": 0.7282003780001105,
+            "25": 1.0880600709999726,
+            "50": 1.4891489290002937,
+            "75": 2.128715347500247,
+            "90": 3.5662591790000993,
+            "95": 5.06315875869991,
+            "100": 11.56390185600003
+          },
+          "input_tokens": 87939,
+          "output_tokens": 16775,
+          "success_rate": 0.875,
+          "denominator_includes_assigned_unknown": true
+        },
+        "A": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 7.0,
+            "50": 7.0,
+            "75": 7.0,
+            "90": 7.5,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 5408.0,
+            "25": 6023.75,
+            "50": 6144.5,
+            "75": 6365.25,
+            "90": 7200.5,
+            "95": 7383.0,
+            "100": 7485.0
+          },
+          "request_seconds": {
+            "0": 0.6698644849998345,
+            "25": 1.1336881224999615,
+            "50": 1.4950692590000472,
+            "75": 2.243234465500109,
+            "90": 3.4135754499998257,
+            "95": 4.267694549999987,
+            "100": 7.8512770390002515
+          },
+          "input_tokens": 84844,
+          "output_tokens": 15117,
+          "success_rate": 1.0,
+          "denominator_includes_assigned_unknown": true
+        },
+        "B": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.75,
+            "50": 7.0,
+            "75": 8.0,
+            "90": 8.0,
+            "95": 8.0,
+            "100": 8.0
+          },
+          "trial_tokens": {
+            "0": 5196.0,
+            "25": 5857.75,
+            "50": 6063.0,
+            "75": 7010.5,
+            "90": 7287.0,
+            "95": 7615.5,
+            "100": 8406.0
+          },
+          "request_seconds": {
+            "0": 0.5606184540001777,
+            "25": 1.037198922249786,
+            "50": 1.4918754964999152,
+            "75": 2.2263439304998656,
+            "90": 2.7306755445999897,
+            "95": 4.194182525999823,
+            "100": 6.290226265999991
+          },
+          "input_tokens": 87200,
+          "output_tokens": 14846,
+          "success_rate": 1.0,
+          "denominator_includes_assigned_unknown": true
+        }
+      },
+      "zero_slack": {
+        "S": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 6.0,
+            "90": 6.5,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 5102.0,
+            "25": 5333.5,
+            "50": 5566.0,
+            "75": 5796.25,
+            "90": 6272.0,
+            "95": 6544.0,
+            "100": 7186.0
+          },
+          "request_seconds": {
+            "0": 0.6182555109999157,
+            "25": 1.220147896500066,
+            "50": 1.6314508400000705,
+            "75": 2.7149043257500125,
+            "90": 4.286197116699759,
+            "95": 5.363355897649894,
+            "100": 8.430881904999751
+          },
+          "input_tokens": 74571,
+          "output_tokens": 16517,
+          "success_rate": 0.75,
+          "denominator_includes_assigned_unknown": true
+        },
+        "D": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 6.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 5109.0,
+            "25": 5281.75,
+            "50": 5360.5,
+            "75": 5622.5,
+            "90": 6165.0,
+            "95": 6377.5,
+            "100": 6904.0
+          },
+          "request_seconds": {
+            "0": 0.8146088039998176,
+            "25": 1.046335815500015,
+            "50": 1.3657374740000705,
+            "75": 2.621300528499887,
+            "90": 3.9372161805998083,
+            "95": 4.672712992999865,
+            "100": 6.250063070000124
+          },
+          "input_tokens": 75159,
+          "output_tokens": 13877,
+          "success_rate": 0.75,
+          "denominator_includes_assigned_unknown": true
+        },
+        "A": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 6.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 5095.0,
+            "25": 5469.25,
+            "50": 5741.5,
+            "75": 6212.0,
+            "90": 6568.0,
+            "95": 6754.25,
+            "100": 7157.0
+          },
+          "request_seconds": {
+            "0": 0.6210626530000809,
+            "25": 1.1266288710000936,
+            "50": 1.7285212169999795,
+            "75": 2.9734830225002042,
+            "90": 5.796106321999924,
+            "95": 6.372268125299795,
+            "100": 9.943493089000185
+          },
+          "input_tokens": 75584,
+          "output_tokens": 18608,
+          "success_rate": 0.9375,
+          "denominator_includes_assigned_unknown": true
+        },
+        "B": {
+          "trial_calls": {
+            "0": 6.0,
+            "25": 6.0,
+            "50": 6.0,
+            "75": 6.0,
+            "90": 7.0,
+            "95": 7.0,
+            "100": 7.0
+          },
+          "trial_tokens": {
+            "0": 5148.0,
+            "25": 5341.75,
+            "50": 5531.0,
+            "75": 5876.25,
+            "90": 6891.5,
+            "95": 7247.75,
+            "100": 7268.0
+          },
+          "request_seconds": {
+            "0": 0.5946441500000219,
+            "25": 1.1807853029999933,
+            "50": 1.6997388220001994,
+            "75": 2.9506497310001123,
+            "90": 4.2799130829999745,
+            "95": 5.088585007500292,
+            "100": 11.007257476000177
+          },
+          "input_tokens": 75523,
+          "output_tokens": 17274,
+          "success_rate": 0.9375,
+          "denominator_includes_assigned_unknown": true
+        }
+      }
+    }
+  },
+  "intervention_count": 137,
+  "failed_trials_oracle_analyzed": 94,
+  "oracle_scope": "Existential full-information root completion under recorded controller and finite budgets. Not an implementable hidden-information strategy or a guarantee to the model.",
+  "limitations": [
+    "Archive consistency and independent implementation replay, not external authentication of provider billing or third-party certification.",
+    "Public PRNG replay verifies saved accepted candidates, not absence of earlier omitted candidates.",
+    "Pricing estimates are not account invoices; no account credit balance observed.",
+    "Budget replay verifies per-request bounds and the final ledger; raw artifacts do not contain a full timestamped concurrent admission ledger.",
+    "All secondary intervals are individually 95%; no simultaneous error control."
+  ]
+}

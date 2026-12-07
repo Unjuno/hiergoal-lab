@@ -1,0 +1,9 @@
+{
+  "complete_inventory": true,
+  "identical_initial_four_arm_sets": 224,
+  "note": "internal consistency replay, not third-party or model-performance certification",
+  "replay": "PASS",
+  "requests": 6170,
+  "terminal_checks": 896,
+  "valid_responses": 6170
+}

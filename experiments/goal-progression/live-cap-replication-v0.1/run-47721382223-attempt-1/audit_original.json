@@ -1,0 +1,7 @@
+{
+  "identical_initial_pairs": 64,
+  "replay": "PASS",
+  "requests": 1416,
+  "terminal_checks": 192,
+  "valid_responses": 1416
+}

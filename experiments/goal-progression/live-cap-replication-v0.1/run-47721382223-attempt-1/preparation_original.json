@@ -1,0 +1,738 @@
+{
+  "apparatus": "PASS",
+  "assigned": 192,
+  "cases_sha256": "bc2cba4560eb564406a91b030b305abeb6bf5be57ce713e339baa2f88add2909",
+  "generator_and_selector_seconds": 1.9593519170000064,
+  "manifest_sha256": "0ea5c8c50afa62f0ca254b17438bf7e771e7c281af777ae84e159ace05255a62",
+  "max_requests": 1536,
+  "public_cases": [
+    {
+      "calls": 8,
+      "candidate": 9,
+      "id": "new-tight-000",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 11,
+      "id": "new-tight-001",
+      "selected": [
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 16,
+      "id": "new-tight-002",
+      "selected": [
+        "J2",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 12,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 29,
+      "id": "new-tight-003",
+      "selected": [
+        "J2",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 8,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 32,
+      "id": "new-tight-004",
+      "selected": [
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 36,
+      "id": "new-tight-005",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 39,
+      "id": "new-tight-006",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 49,
+      "id": "new-tight-007",
+      "selected": [
+        "J1",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 51,
+      "id": "new-tight-008",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 55,
+      "id": "new-tight-009",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 56,
+      "id": "new-tight-010",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 59,
+      "id": "new-tight-011",
+      "selected": [
+        "J2",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 63,
+      "id": "new-tight-012",
+      "selected": [
+        "J2",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 66,
+      "id": "new-tight-013",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 67,
+      "id": "new-tight-014",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 71,
+      "id": "new-tight-015",
+      "selected": [
+        "J2",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 73,
+      "id": "new-tight-016",
+      "selected": [
+        "J1",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 85,
+      "id": "new-tight-017",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 87,
+      "id": "new-tight-018",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 88,
+      "id": "new-tight-019",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 89,
+      "id": "new-tight-020",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 90,
+      "id": "new-tight-021",
+      "selected": [
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 98,
+      "id": "new-tight-022",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 106,
+      "id": "new-tight-023",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 20,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 108,
+      "id": "new-tight-024",
+      "selected": [
+        "J3",
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 110,
+      "id": "new-tight-025",
+      "selected": [
+        "J2",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 114,
+      "id": "new-tight-026",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 116,
+      "id": "new-tight-027",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 118,
+      "id": "new-tight-028",
+      "selected": [
+        "J1",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 123,
+      "id": "new-tight-029",
+      "selected": [
+        "J3",
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 124,
+      "id": "new-tight-030",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 125,
+      "id": "new-tight-031",
+      "selected": [
+        "J2",
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 134,
+      "id": "new-tight-032",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 136,
+      "id": "new-tight-033",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 137,
+      "id": "new-tight-034",
+      "selected": [
+        "J1",
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 139,
+      "id": "new-tight-035",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 140,
+      "id": "new-tight-036",
+      "selected": [
+        "J3",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 145,
+      "id": "new-tight-037",
+      "selected": [
+        "J1",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 18,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 153,
+      "id": "new-tight-038",
+      "selected": [
+        "J2",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 18,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 158,
+      "id": "new-tight-039",
+      "selected": [
+        "J1",
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 159,
+      "id": "new-tight-040",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 162,
+      "id": "new-tight-041",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 179,
+      "id": "new-tight-042",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 180,
+      "id": "new-tight-043",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 185,
+      "id": "new-tight-044",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 187,
+      "id": "new-tight-045",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 189,
+      "id": "new-tight-046",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 190,
+      "id": "new-tight-047",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 191,
+      "id": "new-tight-048",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 192,
+      "id": "new-tight-049",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 195,
+      "id": "new-tight-050",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 198,
+      "id": "new-tight-051",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 201,
+      "id": "new-tight-052",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 206,
+      "id": "new-tight-053",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 212,
+      "id": "new-tight-054",
+      "selected": [
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 213,
+      "id": "new-tight-055",
+      "selected": [
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 217,
+      "id": "new-tight-056",
+      "selected": [
+        "J3",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 221,
+      "id": "new-tight-057",
+      "selected": [
+        "J4",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 222,
+      "id": "new-tight-058",
+      "selected": [
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 223,
+      "id": "new-tight-059",
+      "selected": [
+        "J4",
+        "J5"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 224,
+      "id": "new-tight-060",
+      "selected": [
+        "J3",
+        "J4"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 225,
+      "id": "new-tight-061",
+      "selected": [
+        "J1",
+        "J2"
+      ],
+      "ticks": 8,
+      "v0_count": 16,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 226,
+      "id": "new-tight-062",
+      "selected": [
+        "J1"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    },
+    {
+      "calls": 8,
+      "candidate": 231,
+      "id": "new-tight-063",
+      "selected": [
+        "J3"
+      ],
+      "ticks": 8,
+      "v0_count": 24,
+      "vselected_count": 32
+    }
+  ],
+  "public_value_crosschecks": 192,
+  "python_version": "3.13.5"
+}

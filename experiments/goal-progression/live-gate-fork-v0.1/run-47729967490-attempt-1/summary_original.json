@@ -1,0 +1,146 @@
+{
+  "arms": {
+    "A": {
+      "invalid": 0,
+      "later_blocks": 0,
+      "new_calls": 69,
+      "new_ticks": 69,
+      "new_tokens": 77261,
+      "oracle_unreachable_at_start": 0,
+      "statuses": {
+        "PASS": 14
+      }
+    },
+    "G": {
+      "invalid": 0,
+      "later_blocks": 1,
+      "new_calls": 79,
+      "new_ticks": 79,
+      "new_tokens": 93327,
+      "oracle_unreachable_at_start": 4,
+      "statuses": {
+        "FAIL": 5,
+        "PASS": 9
+      }
+    },
+    "R": {
+      "invalid": 0,
+      "later_blocks": 0,
+      "new_calls": 80,
+      "new_ticks": 81,
+      "new_tokens": 95426,
+      "oracle_unreachable_at_start": 1,
+      "statuses": {
+        "FAIL": 8,
+        "PASS": 6
+      }
+    },
+    "Rplus": {
+      "invalid": 0,
+      "later_blocks": 0,
+      "new_calls": 88,
+      "new_ticks": 88,
+      "new_tokens": 101654,
+      "oracle_unreachable_at_start": 0,
+      "statuses": {
+        "FAIL": 2,
+        "PASS": 12
+      }
+    }
+  },
+  "attempts": 316,
+  "completed_responses": 316,
+  "forks_sha256": "1d0f69a2bbd3e19ee511a7282e8b7476dc70f7d6ca1145281e5fbef7cfb042d3",
+  "manifest_sha256": "6cf08919dbaf0600412ba7d9cef2622a2f7f56ea84e5be5a7e6663ee38f76c07",
+  "paired": {
+    "D_origin": {
+      "A-G": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 2
+      },
+      "A-R": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 4
+      },
+      "R-G": {
+        "loss": 2,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "Rplus-R": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 4
+      }
+    },
+    "S_origin": {
+      "A-G": {
+        "loss": 0,
+        "tie": 3,
+        "unknown": 0,
+        "win": 4
+      },
+      "A-R": {
+        "loss": 0,
+        "tie": 2,
+        "unknown": 0,
+        "win": 5
+      },
+      "R-G": {
+        "loss": 1,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "Rplus-R": {
+        "loss": 1,
+        "tie": 2,
+        "unknown": 0,
+        "win": 4
+      }
+    },
+    "all": {
+      "A-G": {
+        "loss": 0,
+        "tie": 9,
+        "unknown": 0,
+        "win": 5
+      },
+      "A-R": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 8
+      },
+      "R-G": {
+        "loss": 3,
+        "tie": 11,
+        "unknown": 0,
+        "win": 0
+      },
+      "Rplus-R": {
+        "loss": 1,
+        "tie": 6,
+        "unknown": 0,
+        "win": 7
+      }
+    }
+  },
+  "qualification": "Conditional on historical gate exposure; 14 checkpoints from 13 tasks, not independent population sample. A/R one intervention plus feedback, Rplus/R request allowance, R/G ongoing gate. Origin subsets overlap by one.",
+  "statuses": {
+    "FAIL": 15,
+    "PASS": 41
+  },
+  "usage": {
+    "input_tokens": 249701,
+    "output_tokens": 117967,
+    "total_tokens": 367668
+  },
+  "valid_responses": 316
+}

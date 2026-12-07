@@ -1,0 +1,14 @@
+{
+  "budget_assumptions_valid": true,
+  "budget_nano_usd": 12500000000,
+  "conservative_committed_nano_usd": 4561775875,
+  "conservative_committed_usd": 4.561775875,
+  "conservative_limit_violation_observed": false,
+  "pending_reservations_nano_usd": 0,
+  "requests_admitted": 6170,
+  "reservation_breach_count": 0,
+  "standard_usage_estimate_nano_usd": 4137620800,
+  "standard_usage_estimate_usd": 4.1376208,
+  "stop_reason": null,
+  "unknown_charge_count": 0
+}

@@ -1,0 +1,779 @@
+{
+  "status": "PASS",
+  "new_model_calls": 0,
+  "independent_of_original_runner": true,
+  "cross_archive_unique_responses": 2920,
+  "archives": [
+    {
+      "archive": "cap-replication-live-47721382223-1.zip",
+      "sha256": "eddac8bb3eef8949231a4b5ef9329ae6cfa99a86597009bb0892d607832fbaf4",
+      "bytes": 12479544,
+      "crc": "PASS",
+      "requests": 1416,
+      "response_statuses": {
+        "completed": 1416
+      },
+      "models": {
+        "gpt-6-luna": 1416
+      },
+      "usage": {
+        "input_tokens": 1055870,
+        "output_tokens": 616420,
+        "total_tokens": 1672290
+      },
+      "raw_parseable_actions": 1416,
+      "trial_count": 192,
+      "trial_statuses": {
+        "PASS": 177,
+        "FAIL": 15
+      },
+      "independent_replayed_steps": 1416,
+      "terminal_and_capacity_checks": 192,
+      "initial_identical_pairs": 64,
+      "arm_statistics": {
+        "F": {
+          "PASS": 59,
+          "FAIL": 5,
+          "requests": 476,
+          "tokens": 564746,
+          "blocks": 0
+        },
+        "D": {
+          "PASS": 55,
+          "FAIL": 9,
+          "requests": 478,
+          "tokens": 566112,
+          "blocks": 8
+        },
+        "S": {
+          "PASS": 63,
+          "FAIL": 1,
+          "requests": 462,
+          "tokens": 541432,
+          "blocks": 0
+        }
+      },
+      "paired": {
+        "tight": {
+          "D-F": {
+            "win": 4,
+            "loss": 8,
+            "tie": 52,
+            "unknown": 0
+          },
+          "D-S": {
+            "win": 1,
+            "loss": 9,
+            "tie": 54,
+            "unknown": 0
+          },
+          "S-F": {
+            "win": 5,
+            "loss": 1,
+            "tie": 58,
+            "unknown": 0
+          }
+        }
+      },
+      "fork_dfs": [],
+      "status": "PASS"
+    },
+    {
+      "archive": "gate-fork-live-47729967490-1.zip",
+      "sha256": "88d771d0324d3b8b80484b57ad927ee86682e35628510333e2657dc611441935",
+      "bytes": 2578696,
+      "crc": "PASS",
+      "requests": 316,
+      "response_statuses": {
+        "completed": 316
+      },
+      "models": {
+        "gpt-6-luna": 316
+      },
+      "usage": {
+        "input_tokens": 249701,
+        "output_tokens": 117967,
+        "total_tokens": 367668
+      },
+      "raw_parseable_actions": 316,
+      "trial_count": 56,
+      "trial_statuses": {
+        "PASS": 41,
+        "FAIL": 15
+      },
+      "independent_replayed_steps": 316,
+      "terminal_and_capacity_checks": 56,
+      "initial_identical_pairs": 14,
+      "arm_statistics": {
+        "A": {
+          "PASS": 14,
+          "FAIL": 0,
+          "requests": 69,
+          "tokens": 77261,
+          "blocks": 0
+        },
+        "G": {
+          "PASS": 9,
+          "FAIL": 5,
+          "requests": 79,
+          "tokens": 93327,
+          "blocks": 1
+        },
+        "R": {
+          "PASS": 6,
+          "FAIL": 8,
+          "requests": 80,
+          "tokens": 95426,
+          "blocks": 0
+        },
+        "Rplus": {
+          "PASS": 12,
+          "FAIL": 2,
+          "requests": 88,
+          "tokens": 101654,
+          "blocks": 0
+        }
+      },
+      "paired": {
+        "all": {
+          "A-G": {
+            "win": 5,
+            "loss": 0,
+            "tie": 9,
+            "unknown": 0
+          },
+          "A-R": {
+            "win": 8,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "R-G": {
+            "win": 0,
+            "loss": 3,
+            "tie": 11,
+            "unknown": 0
+          },
+          "Rplus-R": {
+            "win": 7,
+            "loss": 1,
+            "tie": 6,
+            "unknown": 0
+          }
+        },
+        "D_origin": {
+          "A-G": {
+            "win": 2,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "A-R": {
+            "win": 4,
+            "loss": 0,
+            "tie": 4,
+            "unknown": 0
+          },
+          "R-G": {
+            "win": 0,
+            "loss": 2,
+            "tie": 6,
+            "unknown": 0
+          },
+          "Rplus-R": {
+            "win": 4,
+            "loss": 0,
+            "tie": 4,
+            "unknown": 0
+          }
+        },
+        "S_origin": {
+          "A-G": {
+            "win": 4,
+            "loss": 0,
+            "tie": 3,
+            "unknown": 0
+          },
+          "A-R": {
+            "win": 5,
+            "loss": 0,
+            "tie": 2,
+            "unknown": 0
+          },
+          "R-G": {
+            "win": 0,
+            "loss": 1,
+            "tie": 6,
+            "unknown": 0
+          },
+          "Rplus-R": {
+            "win": 4,
+            "loss": 1,
+            "tie": 2,
+            "unknown": 0
+          }
+        }
+      },
+      "fork_dfs": [
+        {
+          "fork": "fork-01",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-01",
+          "arm": "G",
+          "reachable": false,
+          "visited_states": 1
+        },
+        {
+          "fork": "fork-01",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-01",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-13",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-13",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-13",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-13",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-00",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 69
+        },
+        {
+          "fork": "fork-00",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 69
+        },
+        {
+          "fork": "fork-00",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-00",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 70
+        },
+        {
+          "fork": "fork-06",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-06",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-06",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-06",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-04",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-04",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 20
+        },
+        {
+          "fork": "fork-04",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 19
+        },
+        {
+          "fork": "fork-04",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 19
+        },
+        {
+          "fork": "fork-02",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-02",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-02",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-02",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-03",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-03",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-03",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-03",
+          "arm": "G",
+          "reachable": false,
+          "visited_states": 1
+        },
+        {
+          "fork": "fork-10",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-10",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-10",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-10",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-07",
+          "arm": "G",
+          "reachable": false,
+          "visited_states": 1
+        },
+        {
+          "fork": "fork-07",
+          "arm": "R",
+          "reachable": false,
+          "visited_states": 1
+        },
+        {
+          "fork": "fork-07",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-07",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-11",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-11",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-11",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-11",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-05",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 18
+        },
+        {
+          "fork": "fork-05",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-05",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-05",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-08",
+          "arm": "G",
+          "reachable": false,
+          "visited_states": 1
+        },
+        {
+          "fork": "fork-08",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-08",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-08",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-09",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-09",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-09",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-09",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-12",
+          "arm": "G",
+          "reachable": true,
+          "visited_states": 7
+        },
+        {
+          "fork": "fork-12",
+          "arm": "Rplus",
+          "reachable": true,
+          "visited_states": 6
+        },
+        {
+          "fork": "fork-12",
+          "arm": "A",
+          "reachable": true,
+          "visited_states": 5
+        },
+        {
+          "fork": "fork-12",
+          "arm": "R",
+          "reachable": true,
+          "visited_states": 6
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "archive": "coupled-live-47709853065-1.zip",
+      "sha256": "89afa88cb7ddc431ae45fd1028b29d41bda2af7b221f313df4d696585624e83f",
+      "bytes": 7922076,
+      "crc": "PASS",
+      "requests": 1188,
+      "response_statuses": {
+        "completed": 1092,
+        "incomplete": 96
+      },
+      "models": {
+        "gpt-6-luna": 1188
+      },
+      "usage": {
+        "input_tokens": 904461,
+        "output_tokens": 280418,
+        "total_tokens": 1184879
+      },
+      "raw_parseable_actions": 1090,
+      "trial_count": 120,
+      "trial_statuses": {
+        "FAIL": 27,
+        "PASS": 93
+      },
+      "independent_replayed_steps": 1188,
+      "terminal_and_capacity_checks": 120,
+      "initial_identical_pairs": 24,
+      "arm_statistics": {
+        "F": {
+          "PASS": 18,
+          "FAIL": 6,
+          "requests": 232,
+          "tokens": 224645,
+          "blocks": 0
+        },
+        "S": {
+          "PASS": 19,
+          "FAIL": 5,
+          "requests": 234,
+          "tokens": 236245,
+          "blocks": 0
+        },
+        "P": {
+          "PASS": 19,
+          "FAIL": 5,
+          "requests": 243,
+          "tokens": 247330,
+          "blocks": 0
+        },
+        "H": {
+          "PASS": 17,
+          "FAIL": 7,
+          "requests": 244,
+          "tokens": 243366,
+          "blocks": 7
+        },
+        "D": {
+          "PASS": 20,
+          "FAIL": 4,
+          "requests": 235,
+          "tokens": 233293,
+          "blocks": 3
+        }
+      },
+      "paired": {
+        "coupled": {
+          "D-F": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "D-H": {
+            "win": 1,
+            "loss": 0,
+            "tie": 5,
+            "unknown": 0
+          },
+          "D-S": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "H-P": {
+            "win": 0,
+            "loss": 1,
+            "tie": 5,
+            "unknown": 0
+          },
+          "S-F": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          }
+        },
+        "partial": {
+          "D-F": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "D-H": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "D-S": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "H-P": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "S-F": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          }
+        },
+        "robust": {
+          "D-F": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "D-H": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "D-S": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "H-P": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          },
+          "S-F": {
+            "win": 0,
+            "loss": 0,
+            "tie": 6,
+            "unknown": 0
+          }
+        },
+        "tight": {
+          "D-F": {
+            "win": 2,
+            "loss": 0,
+            "tie": 4,
+            "unknown": 0
+          },
+          "D-H": {
+            "win": 2,
+            "loss": 0,
+            "tie": 4,
+            "unknown": 0
+          },
+          "D-S": {
+            "win": 2,
+            "loss": 1,
+            "tie": 3,
+            "unknown": 0
+          },
+          "H-P": {
+            "win": 0,
+            "loss": 1,
+            "tie": 5,
+            "unknown": 0
+          },
+          "S-F": {
+            "win": 1,
+            "loss": 0,
+            "tie": 5,
+            "unknown": 0
+          }
+        }
+      },
+      "fork_dfs": [],
+      "status": "PASS"
+    }
+  ],
+  "cross_checks": {
+    "first_eligible_SD_histories": 15,
+    "origin_counts": {
+      "S": 7,
+      "D": 8
+    },
+    "deduplicated_checkpoints": 14,
+    "unique_source_tasks": 13,
+    "selection_all_first_eligible_without_outcome_filter": "PASS",
+    "Rplus_vs_R_initial_request_only_one_call_diff_pairs": 14,
+    "fork_failures_unreachable_at_start": {
+      "G": 4,
+      "R": 1
+    },
+    "fork_failures_reachable_at_start": {
+      "R": 7,
+      "G": 1,
+      "Rplus": 2
+    },
+    "old24_new64_public_table_overlap": 0,
+    "old_pilot_noncompleted_reasons": {
+      "max_output_tokens": 96
+    }
+  }
+}

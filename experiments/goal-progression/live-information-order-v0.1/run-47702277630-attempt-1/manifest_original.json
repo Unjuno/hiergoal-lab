@@ -1,0 +1,43 @@
+{
+  "analysis": "exploratory paired pilot; retain all slots",
+  "arms": [
+    "F",
+    "P",
+    "H",
+    "D"
+  ],
+  "calibration_per_regime_state": 6,
+  "concurrency": 4,
+  "endpoint": "https://api.openai.com/v1/responses",
+  "evaluation_blocks_per_regime": 4,
+  "max_output_tokens": 384,
+  "max_requests": 196,
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "regimes": {
+    "costly": {
+      "calls": 4,
+      "inspect": 1,
+      "p": 0.5,
+      "repair": 3,
+      "ticks": 3
+    },
+    "recoverable": {
+      "calls": 4,
+      "inspect": 1,
+      "p": 0.5,
+      "repair": 2,
+      "ticks": 5
+    },
+    "tight": {
+      "calls": 2,
+      "inspect": 1,
+      "p": 0.75,
+      "repair": 3,
+      "ticks": 2
+    }
+  },
+  "retries": 0,
+  "seed": 20261207,
+  "version": "information-order-live-v0.1"
+}

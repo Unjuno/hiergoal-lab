@@ -1,0 +1,51 @@
+{
+  "analysis": "exploratory paired blocks, regime-specific outcomes, no pooled efficacy claim; H-P and D-S isolate enforcement, S-F includes public solver assistance; tight H is structural negative control",
+  "arms": [
+    "F",
+    "P",
+    "H",
+    "S",
+    "D"
+  ],
+  "blocks_per_regime": 6,
+  "concurrency": 4,
+  "costs": {
+    "allocate": 1,
+    "failed_allocation": 2,
+    "inspect": 1,
+    "release": 2
+  },
+  "endpoint": "https://api.openai.com/v1/responses",
+  "hidden_prior": "independent uniform binary profiles",
+  "hidden_seed": 2026120717,
+  "jobs": 5,
+  "max_output_tokens": 640,
+  "max_requests": 1320,
+  "model": "gpt-6-luna",
+  "order_seed": 2026120723,
+  "pools": "ABC",
+  "public_sampling": "condition only on public profile table and full-scenario feasibility; no model response used",
+  "public_seed": 20261207,
+  "reasoning": "low",
+  "regimes": {
+    "coupled": {
+      "calls": 12,
+      "ticks": 14
+    },
+    "partial": {
+      "calls": 12,
+      "ticks": 14
+    },
+    "robust": {
+      "calls": 12,
+      "ticks": 14
+    },
+    "tight": {
+      "calls": 8,
+      "ticks": 8
+    }
+  },
+  "retries": 0,
+  "selector": "maximize exact inspect-subset then fixed assignment success over all public scenarios under calls/ticks; tie: smallest subset then integer mask",
+  "version": "coupled-information-v0.1"
+}

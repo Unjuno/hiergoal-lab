@@ -1,0 +1,3319 @@
+[
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-000/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J2:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-060/A",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-032/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-046/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-046/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-034/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J4:B",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-072/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-051/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 6,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 7,
+      "unallocated_count": 5,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-109/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 5,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-085/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 6,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-002/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-009/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 5,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-124/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:C",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-105/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-028/A",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-028/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 2,
+    "blocks": 2,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J2",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-012/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": true,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": true
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-012/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-016/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J2:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-050/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 5,
+    "loss_action": "allocate:J3:B",
+    "loss_outcome": "tick_limit",
+    "loss_controller": {
+      "calls_after_rejection": 0,
+      "eligible": false,
+      "ideal_operation_lower_bound": 1,
+      "remaining_ticks": 1,
+      "unallocated_count": 1,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-016/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-026/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-020/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J3",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-020/A",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J3:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-035/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-006/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 1,
+      "remaining_ticks": 2,
+      "unallocated_count": 1,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-115/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 3,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 7,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-002/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:C",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-066/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 2,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J2:C",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-042/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 2,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J3:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 5,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-054/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-030/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-030/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J2:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-030/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-127/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "inspect:J1",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-063/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-047/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "inspect:J2",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-107/B",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "B",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J2:C",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-107/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "inspect:J4",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-048/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-013/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-013/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-059/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-038/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-036/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 2,
+    "blocks": 3,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "allocate:J1:C",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-007/A",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-005/B",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "B",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-044/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "release:J3",
+    "loss_outcome": "release",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 6,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-033/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "inspect:J1",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-096/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": null,
+    "loss_outcome": "invalid",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 7,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-017/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-056/B",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 5,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 3,
+      "unallocated_count": 3,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 14
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-043/B",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "B",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "inspect:J4",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-043/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J4:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-102/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 7,
+    "loss_action": "inspect:J4",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 0,
+      "eligible": false,
+      "ideal_operation_lower_bound": 1,
+      "remaining_ticks": 2,
+      "unallocated_count": 1,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-055/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-086/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-018/A",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J4:B",
+    "loss_outcome": "tick_limit",
+    "loss_controller": {
+      "calls_after_rejection": 0,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 1,
+      "unallocated_count": 1,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-018/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J3:B",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-018/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J4:B",
+    "loss_outcome": "tick_limit",
+    "loss_controller": {
+      "calls_after_rejection": 0,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 1,
+      "unallocated_count": 1,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-015/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "inspect:J1",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-024/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 4,
+      "unallocated_count": 3,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-024/A",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 5,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-019/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 4,
+      "unallocated_count": 3,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-120/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "inspect:J2",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-120/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 4,
+    "loss_action": "allocate:J5:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-099/A",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-031/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:C",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 4,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-037/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-021/D",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-060/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 7,
+    "loss_action": "allocate:J4:C",
+    "loss_outcome": "tick_limit",
+    "loss_controller": {
+      "calls_after_rejection": 0,
+      "eligible": false,
+      "ideal_operation_lower_bound": 1,
+      "remaining_ticks": 1,
+      "unallocated_count": 1,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-041/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:C",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 7,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-029/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J1:A",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": true,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": true
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-004/S",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "inspect:J2",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 7,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1",
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-014/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "inspect:J3",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 3,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-053/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 5,
+    "loss_action": "inspect:J2",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-053/S",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 5,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-062/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "inspect:J3",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-069/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J3:B",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-zero_slack-057/B",
+    "model": "gpt-6-luna",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J4:C",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": true,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": true
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-101/D",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J2:C",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 3,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-luna/budget-tight-031/B",
+    "model": "gpt-6-luna",
+    "regime": "tight",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 6,
+    "loss_action": "allocate:J3:A",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 1,
+      "eligible": false,
+      "ideal_operation_lower_bound": 2,
+      "remaining_ticks": 2,
+      "unallocated_count": 2,
+      "unmet_selected": [],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-001/D",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J5",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-001/A",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "A",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 3,
+    "loss_action": "allocate:J2:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 2,
+      "eligible": false,
+      "ideal_operation_lower_bound": 3,
+      "remaining_ticks": 3,
+      "unallocated_count": 2,
+      "unmet_selected": [
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-sol/budget-tight-007/D",
+    "model": "gpt-6-sol",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 3,
+    "blocks": 2,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J2:A",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-012/S",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-003/D",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J4",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 6,
+      "eligible": false,
+      "ideal_operation_lower_bound": 7,
+      "remaining_ticks": 7,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1",
+        "J2"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-007/S",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J4:B",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-014/S",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J5:B",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 5,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J5"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-015/B",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "B",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 0,
+    "waived": true,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J3:C",
+    "loss_outcome": "capacity_failure",
+    "loss_controller": {
+      "calls_after_rejection": 3,
+      "eligible": false,
+      "ideal_operation_lower_bound": 5,
+      "remaining_ticks": 4,
+      "unallocated_count": 4,
+      "unmet_selected": [
+        "J3"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-013/S",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "S",
+    "reason": "tick_limit",
+    "calls": 6,
+    "final_allocated": 4,
+    "blocks": 0,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 1,
+    "loss_action": "allocate:J2:C",
+    "loss_outcome": "allocate",
+    "loss_controller": {
+      "calls_after_rejection": 4,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 5,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 6
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-013/D",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 6,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J2",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J1"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 7
+  },
+  {
+    "slot": "gpt-6-sol/budget-tight-002/D",
+    "model": "gpt-6-sol",
+    "regime": "tight",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 8,
+    "final_allocated": 4,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 2,
+    "loss_action": "allocate:J1:B",
+    "loss_outcome": "gate_block",
+    "loss_controller": {
+      "calls_after_rejection": 5,
+      "eligible": false,
+      "ideal_operation_lower_bound": 6,
+      "remaining_ticks": 6,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 9
+  },
+  {
+    "slot": "gpt-6-sol/budget-zero_slack-004/D",
+    "model": "gpt-6-sol",
+    "regime": "zero_slack",
+    "arm": "D",
+    "reason": "call_limit",
+    "calls": 7,
+    "final_allocated": 3,
+    "blocks": 1,
+    "waived": false,
+    "first_ideal_reachability_loss_event": 0,
+    "loss_action": "inspect:J1",
+    "loss_outcome": "inspect",
+    "loss_controller": {
+      "calls_after_rejection": 6,
+      "eligible": false,
+      "ideal_operation_lower_bound": 7,
+      "remaining_ticks": 7,
+      "unallocated_count": 5,
+      "unmet_selected": [
+        "J3",
+        "J4"
+      ],
+      "waive": false
+    },
+    "reachable_boundaries": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "oracle_cached_states": 8
+  }
+]

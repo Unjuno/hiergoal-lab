@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "new_llm_api_requests": 0,
+  "run_id": "47771150056",
+  "source_commit": "b0959f321a56a18a861a6d167996f39f54be51be",
+  "primary_decision": "PASS",
+  "valid_response_ids": 6170,
+  "script_sha256": {
+    "build_budget_report.py": "79d2171173874f7347aae6cc3125fe0a7cd4d1d468fce25b4f285f9b4da76dab",
+    "independent_prior_audit.py": "3a1c93499e7fa781c209b47697a77bceb33a157125c17b628c4cabcf786a3454",
+    "independent_new_audit.py": "21294a1db016b1d3dfa581f3551723c72a69e7b5a202af94478a098946e6be6f",
+    "plot_budget_results.py": "4c6f06ba5a975c70f6b11e00aa07c118721069bc861f77351638cb1fdc2be32a",
+    "build_budget_overviews.py": "420b8e7c08babed7da9ba7634e8675027f1c10d6bc40f7d53c90360251834ae6",
+    "archive_and_reproduce.py": "99e9cb4259d941e0ced8726994d8db5d4c7a5ad393e6021d3d16b88ae9073869"
+  },
+  "derived_file_sha256": {
+    "prior_evidence_audit.json": "6c597b11f0cc98e5f60cce80d7e87d30a91e6927e7a285f397e6fb32a61eaba5",
+    "independent_audit.json": "57a7466a7cc9e0cd660fa7f5b0a01389d7ee557049c90cbef77c7daee37a5b8b",
+    "failure_analysis.json": "6c5c20be747719a2decca0adec352162487ce3fb2a4f22361a6a2e2a9db227cc",
+    "interventions.json": "f0bbbb0094d2ba72a7f0dc7d29efc03b4c8f58befbfa80f2fa42faf7568a734d",
+    "findings_ja.md": "12904c8a1730b64ce0ae45503c6674632a94863e3c18d9785fbebc8813a0c4d4",
+    "report_ja.md": "37d1ae56c0cfdef9837e5e16c36fe41f0f5aacd2d8ee2efefa37db1373efa736",
+    "trials_summary.csv": "ac99dff5dd33b8c78d9cd8345f76719cb334f7eb08ecfd7a93f8a43249b6a6d6",
+    "comparisons.csv": "c906e8ff212b40f3a6f07e635b1e82b3e0b93f009ed324db7bc86400695965d0",
+    "results.svg": "c778d8766037252acfd1184eeb1aea92fb778bb54dfe5686c69aabdde71ba627",
+    "results.png": "7a77b0b33f583bb8f220ada4532e4dd80e9ac1dbf78e189980a9875093324ef3",
+    "results.pdf": "78df790d8798fd8ed3883a0e1612b980d53263331056e1f739333228a980449e"
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "meaning": "Reproduced independently implemented analysis from the exact original ZIP; no additional model samples."
+}

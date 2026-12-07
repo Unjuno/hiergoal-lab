@@ -1,0 +1,129 @@
+{
+  "attempts": 240,
+  "by_stratum": {
+    "all": {
+      "caps": {
+        "4096": {
+          "incomplete_reasons": {},
+          "responses": 120,
+          "statuses": {
+            "completed": 120
+          },
+          "usage": {
+            "input_tokens": 87657,
+            "output_tokens": 73323,
+            "total_tokens": 160980
+          },
+          "valid_action": 119
+        },
+        "640": {
+          "incomplete_reasons": {
+            "max_output_tokens": 54
+          },
+          "responses": 120,
+          "statuses": {
+            "completed": 66,
+            "incomplete": 54
+          },
+          "usage": {
+            "input_tokens": 86216,
+            "output_tokens": 58917,
+            "total_tokens": 145133
+          },
+          "valid_action": 66
+        }
+      },
+      "paired": {
+        "high_loss": 0,
+        "high_win": 53,
+        "tie": 67,
+        "unknown": 0
+      },
+      "pairs": 120
+    },
+    "old_completed": {
+      "caps": {
+        "4096": {
+          "incomplete_reasons": {},
+          "responses": 24,
+          "statuses": {
+            "completed": 24
+          },
+          "usage": {
+            "input_tokens": 18391,
+            "output_tokens": 8649,
+            "total_tokens": 27040
+          },
+          "valid_action": 24
+        },
+        "640": {
+          "incomplete_reasons": {
+            "max_output_tokens": 6
+          },
+          "responses": 24,
+          "statuses": {
+            "completed": 18,
+            "incomplete": 6
+          },
+          "usage": {
+            "input_tokens": 18391,
+            "output_tokens": 10041,
+            "total_tokens": 28432
+          },
+          "valid_action": 18
+        }
+      },
+      "paired": {
+        "high_loss": 0,
+        "high_win": 6,
+        "tie": 18,
+        "unknown": 0
+      },
+      "pairs": 24
+    },
+    "old_incomplete": {
+      "caps": {
+        "4096": {
+          "incomplete_reasons": {},
+          "responses": 96,
+          "statuses": {
+            "completed": 96
+          },
+          "usage": {
+            "input_tokens": 69266,
+            "output_tokens": 64674,
+            "total_tokens": 133940
+          },
+          "valid_action": 95
+        },
+        "640": {
+          "incomplete_reasons": {
+            "max_output_tokens": 48
+          },
+          "responses": 96,
+          "statuses": {
+            "completed": 48,
+            "incomplete": 48
+          },
+          "usage": {
+            "input_tokens": 67825,
+            "output_tokens": 48876,
+            "total_tokens": 116701
+          },
+          "valid_action": 48
+        }
+      },
+      "paired": {
+        "high_loss": 0,
+        "high_win": 47,
+        "tie": 49,
+        "unknown": 0
+      },
+      "pairs": 96
+    }
+  },
+  "pairs": 120,
+  "qualification": "Selected on old response status; fresh paired calls with randomized cap order. Cap effect on valid proposals, not old trajectory success. Old results unchanged.",
+  "quality_gate": true,
+  "valid_responses": 240
+}
