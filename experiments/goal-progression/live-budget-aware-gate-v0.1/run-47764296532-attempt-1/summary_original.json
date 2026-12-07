@@ -1,0 +1,742 @@
+{
+  "actual_attempts": 6170,
+  "budget": {
+    "budget_assumptions_valid": true,
+    "budget_nano_usd": 12500000000,
+    "conservative_committed_nano_usd": 4561775875,
+    "conservative_committed_usd": 4.561775875,
+    "conservative_limit_violation_observed": false,
+    "pending_reservations_nano_usd": 0,
+    "requests_admitted": 6170,
+    "reservation_breach_count": 0,
+    "standard_usage_estimate_nano_usd": 4137620800,
+    "standard_usage_estimate_usd": 4.1376208,
+    "stop_reason": null,
+    "unknown_charge_count": 0
+  },
+  "cases_sha256": "6a23f0e5147faa8206974683168963e03d20e33a221bb781b548c2670b77946d",
+  "completed_responses": 6170,
+  "confirmatory": {
+    "budget_assumptions_valid": true,
+    "complete": true,
+    "contrast": {
+      "gain": 0.1015625,
+      "individual_conservative_95_interval": [
+        -0.017480799584239426,
+        0.2131768726105081
+      ],
+      "loss": 5,
+      "one_sided_exact_p": 0.005311012268066406,
+      "tie": 105,
+      "unknown": 0,
+      "win": 18
+    },
+    "decision": "PASS",
+    "min_gain": 0.05,
+    "primary": "gpt-6-luna/tight/B-D",
+    "quality_gate": true,
+    "scope": "this generator and fixed model only; FAIL rejects the practical five-point target, not all benefits"
+  },
+  "manifest_sha256": "c7bfbe43354fce361529c492d43a9fc1a40f204e52599681b85d4f3c01965c20",
+  "paired": {
+    "gpt-6-luna": {
+      "tight": {
+        "A-S": {
+          "gain": 0.0,
+          "individual_conservative_95_interval": [
+            -0.09265883263816554,
+            0.09265883263816554
+          ],
+          "loss": 6,
+          "one_sided_exact_p": 0.61279296875,
+          "tie": 116,
+          "unknown": 0,
+          "win": 6
+        },
+        "B-A": {
+          "gain": 0.015625,
+          "individual_conservative_95_interval": [
+            -0.07080135130389531,
+            0.10056572994489832
+          ],
+          "loss": 4,
+          "one_sided_exact_p": 0.376953125,
+          "tie": 118,
+          "unknown": 0,
+          "win": 6
+        },
+        "B-D": {
+          "gain": 0.1015625,
+          "individual_conservative_95_interval": [
+            -0.017480799584239426,
+            0.2131768726105081
+          ],
+          "loss": 5,
+          "one_sided_exact_p": 0.005311012268066406,
+          "tie": 105,
+          "unknown": 0,
+          "win": 18
+        },
+        "B-S": {
+          "gain": 0.015625,
+          "individual_conservative_95_interval": [
+            -0.07080135130389531,
+            0.10056572994489832
+          ],
+          "loss": 4,
+          "one_sided_exact_p": 0.376953125,
+          "tie": 118,
+          "unknown": 0,
+          "win": 6
+        },
+        "D-S": {
+          "gain": -0.0859375,
+          "individual_conservative_95_interval": [
+            -0.20455579661229895,
+            0.03874157905860143
+          ],
+          "loss": 18,
+          "one_sided_exact_p": 0.9926833510398865,
+          "tie": 103,
+          "unknown": 0,
+          "win": 7
+        }
+      },
+      "zero_slack": {
+        "A-S": {
+          "gain": 0.015625,
+          "individual_conservative_95_interval": [
+            -0.15756119602864715,
+            0.18649346880211748
+          ],
+          "loss": 5,
+          "one_sided_exact_p": 0.5,
+          "tie": 53,
+          "unknown": 0,
+          "win": 6
+        },
+        "B-A": {
+          "gain": -0.078125,
+          "individual_conservative_95_interval": [
+            -0.2524775012245723,
+            0.10747625958690132
+          ],
+          "loss": 9,
+          "one_sided_exact_p": 0.953857421875,
+          "tie": 51,
+          "unknown": 0,
+          "win": 4
+        },
+        "B-D": {
+          "gain": 0.15625,
+          "individual_conservative_95_interval": [
+            -0.09583113403715787,
+            0.3887979073566526
+          ],
+          "loss": 10,
+          "one_sided_exact_p": 0.04936857335269451,
+          "tie": 34,
+          "unknown": 0,
+          "win": 20
+        },
+        "B-S": {
+          "gain": -0.0625,
+          "individual_conservative_95_interval": [
+            -0.20546783146590852,
+            0.09092698219025497
+          ],
+          "loss": 6,
+          "one_sided_exact_p": 0.96484375,
+          "tie": 56,
+          "unknown": 0,
+          "win": 2
+        },
+        "D-S": {
+          "gain": -0.21875,
+          "individual_conservative_95_interval": [
+            -0.42024183156221256,
+            0.011221340496827104
+          ],
+          "loss": 19,
+          "one_sided_exact_p": 0.9992280602455139,
+          "tie": 40,
+          "unknown": 0,
+          "win": 5
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "tight": {
+        "A-S": {
+          "gain": 0.0,
+          "individual_conservative_95_interval": [
+            -0.23957414314634135,
+            0.23957414314634135
+          ],
+          "loss": 0,
+          "one_sided_exact_p": 1.0,
+          "tie": 16,
+          "unknown": 0,
+          "win": 0
+        },
+        "B-A": {
+          "gain": 0.0,
+          "individual_conservative_95_interval": [
+            -0.23957414314634135,
+            0.23957414314634135
+          ],
+          "loss": 0,
+          "one_sided_exact_p": 1.0,
+          "tie": 16,
+          "unknown": 0,
+          "win": 0
+        },
+        "B-D": {
+          "gain": 0.125,
+          "individual_conservative_95_interval": [
+            -0.22884517166677631,
+            0.4195360968189362
+          ],
+          "loss": 0,
+          "one_sided_exact_p": 0.25,
+          "tie": 14,
+          "unknown": 0,
+          "win": 2
+        },
+        "B-S": {
+          "gain": 0.0,
+          "individual_conservative_95_interval": [
+            -0.23957414314634135,
+            0.23957414314634135
+          ],
+          "loss": 0,
+          "one_sided_exact_p": 1.0,
+          "tie": 16,
+          "unknown": 0,
+          "win": 0
+        },
+        "D-S": {
+          "gain": -0.125,
+          "individual_conservative_95_interval": [
+            -0.4195360968189362,
+            0.22884517166677631
+          ],
+          "loss": 2,
+          "one_sided_exact_p": 1.0,
+          "tie": 14,
+          "unknown": 0,
+          "win": 0
+        }
+      },
+      "zero_slack": {
+        "A-S": {
+          "gain": 0.1875,
+          "individual_conservative_95_interval": [
+            -0.2788083731107049,
+            0.5577876663941117
+          ],
+          "loss": 1,
+          "one_sided_exact_p": 0.1875,
+          "tie": 11,
+          "unknown": 0,
+          "win": 4
+        },
+        "B-A": {
+          "gain": 0.0,
+          "individual_conservative_95_interval": [
+            -0.3371170055574025,
+            0.3371170055574025
+          ],
+          "loss": 1,
+          "one_sided_exact_p": 0.75,
+          "tie": 14,
+          "unknown": 0,
+          "win": 1
+        },
+        "B-D": {
+          "gain": 0.1875,
+          "individual_conservative_95_interval": [
+            -0.2788083731107049,
+            0.5577876663941117
+          ],
+          "loss": 1,
+          "one_sided_exact_p": 0.1875,
+          "tie": 11,
+          "unknown": 0,
+          "win": 4
+        },
+        "B-S": {
+          "gain": 0.1875,
+          "individual_conservative_95_interval": [
+            -0.2788083731107049,
+            0.5577876663941117
+          ],
+          "loss": 1,
+          "one_sided_exact_p": 0.1875,
+          "tie": 11,
+          "unknown": 0,
+          "win": 4
+        },
+        "D-S": {
+          "gain": 0.0,
+          "individual_conservative_95_interval": [
+            -0.4610158926498244,
+            0.4610158926498244
+          ],
+          "loss": 3,
+          "one_sided_exact_p": 0.65625,
+          "tie": 10,
+          "unknown": 0,
+          "win": 3
+        }
+      }
+    }
+  },
+  "response_models": {
+    "gpt-6-luna": 5325,
+    "gpt-6-sol": 845
+  },
+  "response_tiers": {
+    "default": 6170
+  },
+  "results": {
+    "gpt-6-luna": {
+      "tight": {
+        "A": {
+          "assigned": 128,
+          "calls": 923,
+          "failed_allocations": 3,
+          "failure_reasons": {
+            "call_limit": 1,
+            "tick_limit": 6
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 2,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 8406.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 2,
+          "parse_invalid_rate": 0.0021668472372697724,
+          "releases": 1,
+          "responses": 923,
+          "stage_first": 108,
+          "statuses": {
+            "FAIL": 7,
+            "PASS": 121
+          },
+          "ticks_used": 919,
+          "tokens": 1093022,
+          "waived_trials": 9
+        },
+        "B": {
+          "assigned": 128,
+          "calls": 932,
+          "failed_allocations": 2,
+          "failure_reasons": {
+            "call_limit": 3,
+            "tick_limit": 2
+          },
+          "gate_blocks": 13,
+          "invalid_actions": 3,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 8599.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 3,
+          "parse_invalid_rate": 0.003218884120171674,
+          "releases": 0,
+          "responses": 932,
+          "stage_first": 123,
+          "statuses": {
+            "FAIL": 5,
+            "PASS": 123
+          },
+          "ticks_used": 916,
+          "tokens": 1100735,
+          "waived_trials": 5
+        },
+        "D": {
+          "assigned": 128,
+          "calls": 937,
+          "failed_allocations": 4,
+          "failure_reasons": {
+            "call_limit": 15,
+            "tick_limit": 3
+          },
+          "gate_blocks": 24,
+          "invalid_actions": 6,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 8503.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 6,
+          "parse_invalid_rate": 0.0064034151547491995,
+          "releases": 1,
+          "responses": 937,
+          "stage_first": 128,
+          "statuses": {
+            "FAIL": 18,
+            "PASS": 110
+          },
+          "ticks_used": 909,
+          "tokens": 1117953,
+          "waived_trials": 0
+        },
+        "S": {
+          "assigned": 128,
+          "calls": 916,
+          "failed_allocations": 3,
+          "failure_reasons": {
+            "call_limit": 4,
+            "tick_limit": 3
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 1,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 8266.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 1,
+          "parse_invalid_rate": 0.001091703056768559,
+          "releases": 0,
+          "responses": 916,
+          "stage_first": 109,
+          "statuses": {
+            "FAIL": 7,
+            "PASS": 121
+          },
+          "ticks_used": 915,
+          "tokens": 1075402,
+          "waived_trials": 0
+        }
+      },
+      "zero_slack": {
+        "A": {
+          "assigned": 64,
+          "calls": 403,
+          "failed_allocations": 2,
+          "failure_reasons": {
+            "call_limit": 1,
+            "tick_limit": 5
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 7508.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 403,
+          "stage_first": 46,
+          "statuses": {
+            "FAIL": 6,
+            "PASS": 58
+          },
+          "ticks_used": 400,
+          "tokens": 486666,
+          "waived_trials": 18
+        },
+        "B": {
+          "assigned": 64,
+          "calls": 403,
+          "failed_allocations": 5,
+          "failure_reasons": {
+            "call_limit": 1,
+            "tick_limit": 10
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 7778.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 2,
+          "responses": 403,
+          "stage_first": 40,
+          "statuses": {
+            "FAIL": 11,
+            "PASS": 53
+          },
+          "ticks_used": 400,
+          "tokens": 499673,
+          "waived_trials": 24
+        },
+        "D": {
+          "assigned": 64,
+          "calls": 407,
+          "failed_allocations": 3,
+          "failure_reasons": {
+            "call_limit": 17,
+            "tick_limit": 4
+          },
+          "gate_blocks": 20,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 7554.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 407,
+          "stage_first": 64,
+          "statuses": {
+            "FAIL": 21,
+            "PASS": 43
+          },
+          "ticks_used": 386,
+          "tokens": 502272,
+          "waived_trials": 0
+        },
+        "S": {
+          "assigned": 64,
+          "calls": 404,
+          "failed_allocations": 3,
+          "failure_reasons": {
+            "call_limit": 1,
+            "tick_limit": 6
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 7826.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 404,
+          "stage_first": 41,
+          "statuses": {
+            "FAIL": 7,
+            "PASS": 57
+          },
+          "ticks_used": 401,
+          "tokens": 499441,
+          "waived_trials": 0
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "tight": {
+        "A": {
+          "assigned": 16,
+          "calls": 111,
+          "failed_allocations": 0,
+          "failure_reasons": {},
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 6144.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 111,
+          "stage_first": 12,
+          "statuses": {
+            "PASS": 16
+          },
+          "ticks_used": 111,
+          "tokens": 99961,
+          "waived_trials": 4
+        },
+        "B": {
+          "assigned": 16,
+          "calls": 114,
+          "failed_allocations": 0,
+          "failure_reasons": {},
+          "gate_blocks": 1,
+          "invalid_actions": 0,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 6063.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 114,
+          "stage_first": 15,
+          "statuses": {
+            "PASS": 16
+          },
+          "ticks_used": 113,
+          "tokens": 102046,
+          "waived_trials": 1
+        },
+        "D": {
+          "assigned": 16,
+          "calls": 115,
+          "failed_allocations": 0,
+          "failure_reasons": {
+            "call_limit": 2
+          },
+          "gate_blocks": 5,
+          "invalid_actions": 0,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 6308.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 115,
+          "stage_first": 16,
+          "statuses": {
+            "FAIL": 2,
+            "PASS": 14
+          },
+          "ticks_used": 110,
+          "tokens": 104714,
+          "waived_trials": 0
+        },
+        "S": {
+          "assigned": 16,
+          "calls": 110,
+          "failed_allocations": 0,
+          "failure_reasons": {},
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 7.0,
+          "median_trial_tokens": 6218.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 110,
+          "stage_first": 14,
+          "statuses": {
+            "PASS": 16
+          },
+          "ticks_used": 110,
+          "tokens": 99818,
+          "waived_trials": 0
+        }
+      },
+      "zero_slack": {
+        "A": {
+          "assigned": 16,
+          "calls": 99,
+          "failed_allocations": 1,
+          "failure_reasons": {
+            "tick_limit": 1
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 5741.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 99,
+          "stage_first": 12,
+          "statuses": {
+            "FAIL": 1,
+            "PASS": 15
+          },
+          "ticks_used": 99,
+          "tokens": 94192,
+          "waived_trials": 4
+        },
+        "B": {
+          "assigned": 16,
+          "calls": 99,
+          "failed_allocations": 1,
+          "failure_reasons": {
+            "tick_limit": 1
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 5531.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 99,
+          "stage_first": 11,
+          "statuses": {
+            "FAIL": 1,
+            "PASS": 15
+          },
+          "ticks_used": 99,
+          "tokens": 92797,
+          "waived_trials": 5
+        },
+        "D": {
+          "assigned": 16,
+          "calls": 99,
+          "failed_allocations": 0,
+          "failure_reasons": {
+            "call_limit": 4
+          },
+          "gate_blocks": 4,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 5360.5,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 99,
+          "stage_first": 16,
+          "statuses": {
+            "FAIL": 4,
+            "PASS": 12
+          },
+          "ticks_used": 95,
+          "tokens": 89036,
+          "waived_trials": 0
+        },
+        "S": {
+          "assigned": 16,
+          "calls": 98,
+          "failed_allocations": 3,
+          "failure_reasons": {
+            "tick_limit": 4
+          },
+          "gate_blocks": 0,
+          "invalid_actions": 0,
+          "median_trial_calls": 6.0,
+          "median_trial_tokens": 5566.0,
+          "noncompleted": 0,
+          "noncompleted_rate": 0.0,
+          "parse_invalid": 0,
+          "parse_invalid_rate": 0.0,
+          "releases": 0,
+          "responses": 98,
+          "stage_first": 10,
+          "statuses": {
+            "FAIL": 4,
+            "PASS": 12
+          },
+          "ticks_used": 97,
+          "tokens": 91088,
+          "waived_trials": 0
+        }
+      }
+    }
+  },
+  "slots_sha256": "e891e1088aa8e1fcf54a33c5847bfa656ccbe148d472d12b9eda15a4d7248d84",
+  "statuses": {
+    "FAIL": 94,
+    "PASS": 802
+  },
+  "usage": {
+    "input_tokens": 4715725,
+    "output_tokens": 2433091,
+    "total_tokens": 7148816
+  },
+  "valid_responses": 6170
+}

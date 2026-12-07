@@ -1,0 +1,11 @@
+{
+  "repository": "Unjuno/hiergoal-lab",
+  "run_id": "47764296532",
+  "run_attempt": "1",
+  "head_sha": "87f40503dd34ce2e59a2d89e1c146a9274eb930e",
+  "python": "3.13.5",
+  "client_platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "provider_hardware_clock_batch": "unobserved",
+  "max_concurrency": 8,
+  "recorded_at_utc": "2026-12-07T07:13:38.364467+00:00"
+}

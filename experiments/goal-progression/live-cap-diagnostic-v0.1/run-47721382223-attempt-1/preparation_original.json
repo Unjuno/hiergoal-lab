@@ -1,0 +1,10 @@
+{
+  "max_requests": 240,
+  "old_completed_controls": 24,
+  "old_incomplete": 96,
+  "old_new_public_table_overlap": 0,
+  "pairs": 120,
+  "slots_sha256": "88a484163552ddc1db664df8cef8d72e9f61a13288ea1037b4093663095e5c58",
+  "source_sha256": "89afa88cb7ddc431ae45fd1028b29d41bda2af7b221f313df4d696585624e83f",
+  "status": "PASS"
+}

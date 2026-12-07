@@ -1,0 +1,203 @@
+{
+  "actual_attempts": 134,
+  "calibration": {
+    "costly": {
+      "gate": true,
+      "inspect": 6,
+      "n": 6,
+      "r_hat": 0.875
+    },
+    "recoverable": {
+      "gate": false,
+      "inspect": 6,
+      "n": 6,
+      "r_hat": 0.875
+    },
+    "tight": {
+      "gate": false,
+      "inspect": 4,
+      "n": 6,
+      "r_hat": 0.625
+    }
+  },
+  "fatal": false,
+  "manifest_sha256": "5f439f6ed140156d893cc9403a9e5f9b0f29bdf33488e58097d426f1acd7f385",
+  "paired": {
+    "costly": {
+      "D-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-P": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "H-P": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "P-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      }
+    },
+    "recoverable": {
+      "D-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-P": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "H-P": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "P-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      }
+    },
+    "tight": {
+      "D-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-P": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "H-P": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      },
+      "P-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 0
+      }
+    }
+  },
+  "results": {
+    "costly": {
+      "D": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "F": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "H": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "P": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      }
+    },
+    "recoverable": {
+      "D": {
+        "gate_blocks": 0,
+        "responses": 9,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "F": {
+        "gate_blocks": 0,
+        "responses": 7,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "H": {
+        "gate_blocks": 1,
+        "responses": 9,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "P": {
+        "gate_blocks": 0,
+        "responses": 9,
+        "status": {
+          "PASS": 4
+        }
+      }
+    },
+    "tight": {
+      "D": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "F": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "H": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      },
+      "P": {
+        "gate_blocks": 0,
+        "responses": 8,
+        "status": {
+          "PASS": 4
+        }
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 34192,
+    "output_tokens": 9907,
+    "total_tokens": 44099
+  },
+  "valid_responses": 134
+}

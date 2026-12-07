@@ -1,0 +1,254 @@
+[
+  {
+    "action": "inspect",
+    "j": 0,
+    "kind": "initial",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 1,
+    "kind": "initial",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 2,
+    "kind": "initial",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 3,
+    "kind": "initial",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 4,
+    "kind": "initial",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 5,
+    "kind": "initial",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 0,
+    "kind": "rejected",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 1,
+    "kind": "rejected",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 2,
+    "kind": "rejected",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 3,
+    "kind": "rejected",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 4,
+    "kind": "rejected",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 5,
+    "kind": "rejected",
+    "regime": "costly",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 0,
+    "kind": "initial",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 1,
+    "kind": "initial",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 2,
+    "kind": "initial",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 3,
+    "kind": "initial",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 4,
+    "kind": "initial",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 5,
+    "kind": "initial",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 0,
+    "kind": "rejected",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "commit_A",
+    "j": 1,
+    "kind": "rejected",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 2,
+    "kind": "rejected",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "commit_A",
+    "j": 3,
+    "kind": "rejected",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 4,
+    "kind": "rejected",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 5,
+    "kind": "rejected",
+    "regime": "tight",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 0,
+    "kind": "initial",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 1,
+    "kind": "initial",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 2,
+    "kind": "initial",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "commit_A",
+    "j": 3,
+    "kind": "initial",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 4,
+    "kind": "initial",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "commit_A",
+    "j": 5,
+    "kind": "initial",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 0,
+    "kind": "rejected",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 1,
+    "kind": "rejected",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 2,
+    "kind": "rejected",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 3,
+    "kind": "rejected",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 4,
+    "kind": "rejected",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  },
+  {
+    "action": "inspect",
+    "j": 5,
+    "kind": "rejected",
+    "regime": "recoverable",
+    "status": "OBSERVED"
+  }
+]

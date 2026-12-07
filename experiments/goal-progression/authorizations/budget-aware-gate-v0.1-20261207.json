@@ -1,0 +1,16 @@
+{
+  "runner_blob": "a1af2622a582bd5cfb9e8e76e81d8db5b7594d91",
+  "protocol_blob": "d9ead0b4fb1251bf6974c41fd6e5c8a82c76dbae",
+  "exclusions_blob": "f420e08036c5259a1fb188791317ad3e0f177495",
+  "base_blob": "528ee64525674d8fe802dbdb2e4aa781cb963c92",
+  "workflow_blob": "1d042be6f01b83fbfa16594c4ea77fb38adf867c",
+  "manifest_sha256": "c7bfbe43354fce361529c492d43a9fc1a40f204e52599681b85d4f3c01965c20",
+  "cases_sha256": "6a23f0e5147faa8206974683168963e03d20e33a221bb781b548c2670b77946d",
+  "slots_sha256": "e891e1088aa8e1fcf54a33c5847bfa656ccbe148d472d12b9eda15a4d7248d84",
+  "max_requests": 6848,
+  "exact_request_cap": 6632,
+  "assigned": 896,
+  "budget_nano_usd": 12500000000,
+  "models": ["gpt-6-luna", "gpt-6-sol"],
+  "reason": "User explicitly requested using the expiring USD13.99 credit to complete the research; bounded new experiment capped at USD12.50 conservative estimated usage."
+}

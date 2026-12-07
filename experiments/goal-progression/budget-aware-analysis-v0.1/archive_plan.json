@@ -1,0 +1,104 @@
+{
+  "manifest_sha256": "c7bfbe43354fce361529c492d43a9fc1a40f204e52599681b85d4f3c01965c20",
+  "cases_sha256": "6a23f0e5147faa8206974683168963e03d20e33a221bb781b548c2670b77946d",
+  "slots_sha256": "e891e1088aa8e1fcf54a33c5847bfa656ccbe148d472d12b9eda15a4d7248d84",
+  "status": "READY",
+  "artifacts": [
+    {
+      "key": "information",
+      "run_id": 47702277630,
+      "artifact_id": 16010120343,
+      "name": "information-order-v01-47702277630-1.zip",
+      "bytes": 594453,
+      "sha256": "70d303f635b58b2a8e999694061274cbd48c5bb81f747addbdc4e1661e67e8c3",
+      "directory": "experiments/goal-progression/live-information-order-v0.1/run-47702277630-attempt-1",
+      "copy_json": [
+        "info-order-live/summary.json",
+        "info-order-live/audit.json",
+        "info-order-live/manifest.json",
+        "info-order-live/preparation.json",
+        "info-order-live/calibration.json",
+        "info-order-live/selector.json"
+      ]
+    },
+    {
+      "key": "pilot",
+      "run_id": 47709853065,
+      "artifact_id": 16013385585,
+      "name": "coupled-live-47709853065-1.zip",
+      "bytes": 7922076,
+      "sha256": "89afa88cb7ddc431ae45fd1028b29d41bda2af7b221f313df4d696585624e83f",
+      "directory": "experiments/goal-progression/live-coupled-information-v0.1/run-47709853065-attempt-1",
+      "copy_json": [
+        "summary.json",
+        "audit.json",
+        "manifest.json",
+        "preparation.json"
+      ]
+    },
+    {
+      "key": "diagnostic",
+      "run_id": 47721382223,
+      "artifact_id": 16017987697,
+      "name": "cap-diagnostic-47721382223-1.zip",
+      "bytes": 2474733,
+      "sha256": "586be1dffb6871b7c8748c2a7f1c1ea944c0e70a09d062095b8b19e4790af222",
+      "directory": "experiments/goal-progression/live-cap-diagnostic-v0.1/run-47721382223-attempt-1",
+      "copy_json": [
+        "summary.json",
+        "audit.json",
+        "preparation.json"
+      ]
+    },
+    {
+      "key": "replication",
+      "run_id": 47721382223,
+      "artifact_id": 16018438209,
+      "name": "cap-replication-live-47721382223-1.zip",
+      "bytes": 12479544,
+      "sha256": "eddac8bb3eef8949231a4b5ef9329ae6cfa99a86597009bb0892d607832fbaf4",
+      "directory": "experiments/goal-progression/live-cap-replication-v0.1/run-47721382223-attempt-1",
+      "copy_json": [
+        "summary.json",
+        "audit.json",
+        "manifest.json",
+        "preparation.json"
+      ]
+    },
+    {
+      "key": "fork",
+      "run_id": 47729967490,
+      "artifact_id": 16021332012,
+      "name": "gate-fork-live-47729967490-1.zip",
+      "bytes": 2578696,
+      "sha256": "88d771d0324d3b8b80484b57ad927ee86682e35628510333e2657dc611441935",
+      "directory": "experiments/goal-progression/live-gate-fork-v0.1/run-47729967490-attempt-1",
+      "copy_json": [
+        "summary.json",
+        "audit.json",
+        "manifest.json",
+        "preparation.json",
+        "oracle.json"
+      ]
+    },
+    {
+      "key": "budget",
+      "run_id": 47764296532,
+      "artifact_id": 16037901748,
+      "name": "budget-aware-live-47764296532-1.zip",
+      "bytes": 53820417,
+      "sha256": "04e4e984ddfb652861f7be0698cbde775b81f718434262fa9988a8e228f5a2a3",
+      "directory": "experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1",
+      "copy_json": [
+        "summary.json",
+        "audit.json",
+        "manifest.json",
+        "preparation.json",
+        "budget.json",
+        "execution.json"
+      ]
+    }
+  ],
+  "expected_primary_decision": "PASS",
+  "expected_valid_responses": 6170
+}

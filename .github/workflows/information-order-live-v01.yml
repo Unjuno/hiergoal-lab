@@ -1,0 +1,69 @@
+name: Information order live v0.1 — bounded mechanism pilot
+on:
+  push:
+    branches: [experiment/information-order-live-v01]
+    paths:
+      - 'experiments/goal-progression/authorizations/information-order-live-v0.1-20261207.json'
+permissions:
+  contents: read
+concurrency:
+  group: information-order-live-v01
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Offline acceptance and one-time authorization verification
+        run: |
+          set -euo pipefail
+          python experiments/goal-progression/information-order-live-v0.1/runner.py prepare --output "$RUNNER_TEMP/info-order-prepare"
+          python - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          auth_path = 'experiments/goal-progression/authorizations/information-order-live-v0.1-20261207.json'
+          source = 'experiments/goal-progression/information-order-live-v0.1/runner.py'
+          auth = json.loads(Path(auth_path).read_text())
+          assert auth == {"source_blob":"4b253cdcac487cf5aed5be4e6e13e960dd0b3494","manifest_sha256":"5f439f6ed140156d893cc9403a9e5f9b0f29bdf33488e58097d426f1acd7f385","max_requests":196,"model":"gpt-6-luna","reason":"User requested actual LLM verification of the new information-order theory."}
+          assert os.environ['GITHUB_REF'] == 'refs/heads/experiment/information-order-live-v01'
+          assert os.environ['GITHUB_RUN_ATTEMPT'] == '1'
+          assert subprocess.check_output(['git','hash-object',source],text=True).strip() == auth['source_blob']
+          assert subprocess.check_output(['git','diff','--name-status','--no-renames','HEAD^','HEAD'],text=True).strip() == 'A\t'+auth_path
+          prepared = json.loads((Path(os.environ['RUNNER_TEMP'])/'info-order-prepare'/'preparation.json').read_text())
+          assert prepared == {"apparatus":"PASS","manifest_sha256":auth["manifest_sha256"],"max_requests":196,"evaluation_slots":48,"calibration_slots":36}
+          print('Preflight and authorization verified; max 196 requests, no retries.')
+          PY
+      - name: Run bounded actual OpenAI Responses pilot
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "$OPENAI_API_KEY"
+          python experiments/goal-progression/information-order-live-v0.1/runner.py live --approve-paid-api --expected-manifest 5f439f6ed140156d893cc9403a9e5f9b0f29bdf33488e58097d426f1acd7f385 --output "$RUNNER_TEMP/info-order-live"
+      - name: Offline evidence replay
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/info-order-live/summary.json"; then
+            python experiments/goal-progression/information-order-live-v0.1/runner.py audit --output "$RUNNER_TEMP/info-order-live"
+            cat "$RUNNER_TEMP/info-order-live/summary.json"
+          else
+            echo 'No complete live summary; do not claim completed inference.'
+            exit 1
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: information-order-v01-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/info-order-prepare
+            ${{ runner.temp }}/info-order-live
+          if-no-files-found: warn
+          retention-days: 90

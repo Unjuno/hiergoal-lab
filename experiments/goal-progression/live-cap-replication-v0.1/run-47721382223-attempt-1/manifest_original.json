@@ -1,0 +1,61 @@
+{
+  "analysis": {
+    "fail": "complete all slots, response quality gate and at least one upper confidence bound below min_gain",
+    "min_observed_gain": 0.15,
+    "one_sided_exact_p_max_each": 0.025,
+    "otherwise": "UNCERTAIN",
+    "pass": "complete all slots, response quality gate and both contrasts meet exact p and observed gain",
+    "primary": [
+      "D-F",
+      "D-S"
+    ],
+    "quality_gate": "per arm incomplete response proportion <=0.05, noncompleted responses count as consumed calls",
+    "simultaneous_interval": "Bonferroni over 8 binomial tails, CP tail 0.00625, difference of win and loss marginal intervals",
+    "stop": "all 64 blocks or fatal API stop; no replacement or extension",
+    "unit": "paired public task block with independent hidden draw; iid-like generator assumption"
+  },
+  "arms": [
+    "F",
+    "S",
+    "D"
+  ],
+  "blocks_per_regime": 64,
+  "concurrency": 4,
+  "costs": {
+    "allocate": 1,
+    "failed_allocation": 2,
+    "inspect": 1,
+    "release": 2
+  },
+  "diagnostic": {
+    "caps": [
+      640,
+      4096
+    ],
+    "max_requests": 240,
+    "must_have_high_valid_action_at_least": 114,
+    "paired_old_inputs": 120
+  },
+  "endpoint": "https://api.openai.com/v1/responses",
+  "hidden_prior": "independent uniform binary profiles",
+  "hidden_seed": 202612071103,
+  "jobs": 5,
+  "max_output_tokens": 4096,
+  "max_requests": 1536,
+  "model": "gpt-6-luna",
+  "old_artifact_sha256": "89afa88cb7ddc431ae45fd1028b29d41bda2af7b221f313df4d696585624e83f",
+  "order_seed": 202612071107,
+  "pools": "ABC",
+  "public_sampling": "unique public tables; full-scenario feasible; no-information fixed assignment <=24/32; minimum sufficient inspect subset 1 or 2; fresh seeds; check disjoint original public tables before live",
+  "public_seed": 202612071101,
+  "reasoning": "low",
+  "regimes": {
+    "tight": {
+      "calls": 8,
+      "ticks": 8
+    }
+  },
+  "retries": 0,
+  "selector": "maximize exact inspect-subset then fixed assignment success over all public scenarios under calls/ticks; tie: smallest subset then integer mask; not globally optimal adaptive policy",
+  "version": "coupled-cap-replication-v0.1"
+}

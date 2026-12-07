@@ -1,0 +1,52 @@
+name: Preserve budget-aware research evidence and reproduce analysis (no inference)
+on:
+  push:
+    branches: [experiment/budget-aware-gate-v01]
+    paths:
+      - '.github/workflows/archive-budget-aware-47764296532.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: archive-budget-aware-47764296532
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.repository == 'Unjuno/hiergoal-lab' && github.run_attempt == 1 && github.event.before == 'f62f601480b2d66923415b2daef0be7bebac5231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Verify the fixed archive source and install analysis dependencies
+        env:
+          RUN_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch origin experiment/budget-aware-gate-v01
+          test "$(git rev-parse origin/experiment/budget-aware-gate-v01)" = "$RUN_HEAD"
+          test -z "$(git status --porcelain)"
+          python -m pip install --disable-pip-version-check -r experiments/goal-progression/budget-aware-analysis-v0.1/requirements.txt
+      - name: Verify exact original ZIPs and independently reproduce all reported results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python experiments/goal-progression/budget-aware-analysis-v0.1/archive_and_reproduce.py --plan experiments/goal-progression/budget-aware-analysis-v0.1/archive_plan.json
+      - name: Commit only preserved evidence and regenerated derivatives
+        env:
+          RUN_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch origin experiment/budget-aware-gate-v01
+          test "$(git rev-parse origin/experiment/budget-aware-gate-v01)" = "$RUN_HEAD"
+          test -s "$RUNNER_TEMP/hiergoal-archive-paths.txt"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --pathspec-from-file="$RUNNER_TEMP/hiergoal-archive-paths.txt"
+          git commit -m "Preserve six original research archives and independently reproduce budget-aware results"
+          git push origin HEAD:experiment/budget-aware-gate-v01

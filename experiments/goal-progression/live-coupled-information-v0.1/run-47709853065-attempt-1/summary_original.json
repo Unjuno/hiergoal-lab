@@ -1,0 +1,440 @@
+{
+  "actual_attempts": 1188,
+  "cases_sha256": "4de63c36afa7879fe5a601ba95829e4bcd7c3b1ff82a8b3574f5ce0a0070111a",
+  "completed_responses": 1092,
+  "manifest_sha256": "1f49648a5dfe86e814672b560ef1f1ac524b5cd57db48885c09cb03112f1124c",
+  "paired": {
+    "coupled": {
+      "D-F": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-H": {
+        "loss": 0,
+        "tie": 5,
+        "unknown": 0,
+        "win": 1
+      },
+      "D-S": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "H-P": {
+        "loss": 1,
+        "tie": 5,
+        "unknown": 0,
+        "win": 0
+      },
+      "S-F": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      }
+    },
+    "partial": {
+      "D-F": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-H": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-S": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "H-P": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "S-F": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      }
+    },
+    "robust": {
+      "D-F": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-H": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "D-S": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "H-P": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      },
+      "S-F": {
+        "loss": 0,
+        "tie": 6,
+        "unknown": 0,
+        "win": 0
+      }
+    },
+    "tight": {
+      "D-F": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 2
+      },
+      "D-H": {
+        "loss": 0,
+        "tie": 4,
+        "unknown": 0,
+        "win": 2
+      },
+      "D-S": {
+        "loss": 1,
+        "tie": 3,
+        "unknown": 0,
+        "win": 2
+      },
+      "H-P": {
+        "loss": 1,
+        "tie": 5,
+        "unknown": 0,
+        "win": 0
+      },
+      "S-F": {
+        "loss": 0,
+        "tie": 5,
+        "unknown": 0,
+        "win": 1
+      }
+    }
+  },
+  "results": {
+    "coupled": {
+      "D": {
+        "calls": 65,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 1,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 64,
+        "tokens": 64782
+      },
+      "F": {
+        "calls": 62,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 0,
+        "releases": 0,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 62,
+        "tokens": 56690
+      },
+      "H": {
+        "calls": 67,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 2,
+        "releases": 2,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "FAIL": 1,
+          "PASS": 5
+        },
+        "ticks_used": 67,
+        "tokens": 65877
+      },
+      "P": {
+        "calls": 66,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 1,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 65,
+        "tokens": 64059
+      },
+      "S": {
+        "calls": 64,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 1,
+        "releases": 1,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 64,
+        "tokens": 64440
+      }
+    },
+    "partial": {
+      "D": {
+        "calls": 63,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 2,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 61,
+        "tokens": 61971
+      },
+      "F": {
+        "calls": 61,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 0,
+        "releases": 0,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 61,
+        "tokens": 53013
+      },
+      "H": {
+        "calls": 64,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 2,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 62,
+        "tokens": 60900
+      },
+      "P": {
+        "calls": 67,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 1,
+        "releases": 1,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 67,
+        "tokens": 64013
+      },
+      "S": {
+        "calls": 59,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 0,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 59,
+        "tokens": 56783
+      }
+    },
+    "robust": {
+      "D": {
+        "calls": 63,
+        "failed_allocations": 1,
+        "gate_blocks": 0,
+        "invalid": 0,
+        "releases": 1,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 65,
+        "tokens": 55788
+      },
+      "F": {
+        "calls": 61,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 2,
+        "releases": 0,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 59,
+        "tokens": 55568
+      },
+      "H": {
+        "calls": 65,
+        "failed_allocations": 0,
+        "gate_blocks": 1,
+        "invalid": 0,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 64,
+        "tokens": 61418
+      },
+      "P": {
+        "calls": 62,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 0,
+        "releases": 0,
+        "stage_first": 4,
+        "stage_nonempty": 6,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 62,
+        "tokens": 58666
+      },
+      "S": {
+        "calls": 63,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 2,
+        "releases": 1,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "PASS": 6
+        },
+        "ticks_used": 62,
+        "tokens": 57375
+      }
+    },
+    "tight": {
+      "D": {
+        "calls": 44,
+        "failed_allocations": 1,
+        "gate_blocks": 3,
+        "invalid": 8,
+        "releases": 0,
+        "stage_first": 6,
+        "stage_nonempty": 6,
+        "statuses": {
+          "FAIL": 4,
+          "PASS": 2
+        },
+        "ticks_used": 34,
+        "tokens": 50752
+      },
+      "F": {
+        "calls": 48,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 25,
+        "releases": 0,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "FAIL": 6
+        },
+        "ticks_used": 23,
+        "tokens": 59374
+      },
+      "H": {
+        "calls": 48,
+        "failed_allocations": 0,
+        "gate_blocks": 6,
+        "invalid": 14,
+        "releases": 0,
+        "stage_first": 2,
+        "stage_nonempty": 6,
+        "statuses": {
+          "FAIL": 6
+        },
+        "ticks_used": 28,
+        "tokens": 55171
+      },
+      "P": {
+        "calls": 48,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 20,
+        "releases": 0,
+        "stage_first": 0,
+        "stage_nonempty": 6,
+        "statuses": {
+          "FAIL": 5,
+          "PASS": 1
+        },
+        "ticks_used": 28,
+        "tokens": 60592
+      },
+      "S": {
+        "calls": 48,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "invalid": 17,
+        "releases": 0,
+        "stage_first": 2,
+        "stage_nonempty": 6,
+        "statuses": {
+          "FAIL": 5,
+          "PASS": 1
+        },
+        "ticks_used": 31,
+        "tokens": 57647
+      }
+    }
+  },
+  "statuses": {
+    "FAIL": 27,
+    "PASS": 93
+  },
+  "usage": {
+    "input_tokens": 904461,
+    "output_tokens": 280418,
+    "total_tokens": 1184879
+  },
+  "valid_responses": 1188
+}

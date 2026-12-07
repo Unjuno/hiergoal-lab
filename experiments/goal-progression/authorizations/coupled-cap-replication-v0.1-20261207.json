@@ -1,0 +1,12 @@
+{
+  "runner_blob": "528ee64525674d8fe802dbdb2e4aa781cb963c92",
+  "diagnostic_blob": "3a3f9a3836dd50a9374d5286646df9e973e59b82",
+  "manifest_sha256": "0ea5c8c50afa62f0ca254b17438bf7e771e7c281af777ae84e159ace05255a62",
+  "cases_sha256": "bc2cba4560eb564406a91b030b305abeb6bf5be57ce713e339baa2f88add2909",
+  "diagnostic_slots_sha256": "88a484163552ddc1db664df8cef8d72e9f61a13288ea1037b4093663095e5c58",
+  "old_artifact_sha256": "89afa88cb7ddc431ae45fd1028b29d41bda2af7b221f313df4d696585624e83f",
+  "max_diagnostic_requests": 240,
+  "max_replication_requests": 1536,
+  "model": "gpt-6-luna",
+  "reason": "User approved proceeding with the cap diagnosis and independent preregistered replication."
+}

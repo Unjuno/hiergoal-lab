@@ -1,0 +1,148 @@
+{
+  "actual_attempts": 1416,
+  "cases_sha256": "bc2cba4560eb564406a91b030b305abeb6bf5be57ce713e339baa2f88add2909",
+  "completed_responses": 1416,
+  "confirmatory": {
+    "complete": true,
+    "contrasts": {
+      "D-F": {
+        "gain": -0.0625,
+        "loss": 8,
+        "one_sided_exact_p": 0.927001953125,
+        "simultaneous_interval": [
+          -0.2508857835114587,
+          0.13654039701228404
+        ],
+        "tie": 52,
+        "unknown": 0,
+        "win": 4
+      },
+      "D-S": {
+        "gain": -0.125,
+        "loss": 9,
+        "one_sided_exact_p": 0.9990234375,
+        "simultaneous_interval": [
+          -0.2814808590032733,
+          0.05413857328112626
+        ],
+        "tie": 54,
+        "unknown": 0,
+        "win": 1
+      }
+    },
+    "decision": "FAIL",
+    "quality_gate": true,
+    "scope": "Fixed tight-budget generator and protocol only; FAIL rejects practical 15-point target on at least one primary contrast, not every possible benefit."
+  },
+  "elapsed_seconds": {
+    "max": 11.235413832000063,
+    "median": 2.7454034684999726,
+    "min": 0.6070256860000427
+  },
+  "manifest_sha256": "0ea5c8c50afa62f0ca254b17438bf7e771e7c281af777ae84e159ace05255a62",
+  "paired": {
+    "tight": {
+      "D-F": {
+        "loss": 8,
+        "tie": 52,
+        "unknown": 0,
+        "win": 4
+      },
+      "D-S": {
+        "loss": 9,
+        "tie": 54,
+        "unknown": 0,
+        "win": 1
+      },
+      "S-F": {
+        "loss": 1,
+        "tie": 58,
+        "unknown": 0,
+        "win": 5
+      }
+    }
+  },
+  "response_models": {
+    "gpt-6-luna": 1416
+  },
+  "results": {
+    "tight": {
+      "D": {
+        "calls": 478,
+        "failed_allocations": 1,
+        "gate_blocks": 8,
+        "incomplete_reasons": {},
+        "invalid": 0,
+        "median_trial_calls": 8.0,
+        "median_trial_ticks": 7.0,
+        "median_trial_tokens": 9082.5,
+        "noncompleted": 0,
+        "noncompleted_rate": 0.0,
+        "releases": 1,
+        "stage_first": 64,
+        "stage_nonempty": 64,
+        "statuses": {
+          "FAIL": 9,
+          "PASS": 55
+        },
+        "ticks_used": 469,
+        "tokens": 566112,
+        "valid_proposals": 478
+      },
+      "F": {
+        "calls": 476,
+        "failed_allocations": 0,
+        "gate_blocks": 0,
+        "incomplete_reasons": {},
+        "invalid": 0,
+        "median_trial_calls": 8.0,
+        "median_trial_ticks": 7.5,
+        "median_trial_tokens": 8749.0,
+        "noncompleted": 0,
+        "noncompleted_rate": 0.0,
+        "releases": 0,
+        "stage_first": 0,
+        "stage_nonempty": 0,
+        "statuses": {
+          "FAIL": 5,
+          "PASS": 59
+        },
+        "ticks_used": 474,
+        "tokens": 564746,
+        "valid_proposals": 476
+      },
+      "S": {
+        "calls": 462,
+        "failed_allocations": 1,
+        "gate_blocks": 0,
+        "incomplete_reasons": {},
+        "invalid": 0,
+        "median_trial_calls": 7.0,
+        "median_trial_ticks": 7.0,
+        "median_trial_tokens": 8423.5,
+        "noncompleted": 0,
+        "noncompleted_rate": 0.0,
+        "releases": 0,
+        "stage_first": 57,
+        "stage_nonempty": 64,
+        "statuses": {
+          "FAIL": 1,
+          "PASS": 63
+        },
+        "ticks_used": 462,
+        "tokens": 541432,
+        "valid_proposals": 462
+      }
+    }
+  },
+  "statuses": {
+    "FAIL": 15,
+    "PASS": 177
+  },
+  "usage": {
+    "input_tokens": 1055870,
+    "output_tokens": 616420,
+    "total_tokens": 1672290
+  },
+  "valid_responses": 1416
+}

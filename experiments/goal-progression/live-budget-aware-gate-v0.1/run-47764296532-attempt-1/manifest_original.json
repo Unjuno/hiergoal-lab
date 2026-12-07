@@ -1,0 +1,84 @@
+{
+  "analysis": {
+    "fail": "all primary slots terminal, quality gate, primary interval upper bound <0.05",
+    "interval": "individual conservative 95% interval: four Clopper-Pearson marginal tails at 0.0125, win proportion minus loss proportion",
+    "min_observed_gain": 0.05,
+    "one_sided_exact_p_max": 0.05,
+    "otherwise": "UNCERTAIN",
+    "pass": "all primary slots terminal, quality gate, observed gain >=0.05 and one-sided exact discordance p <=0.05",
+    "pass_interpretation": "evidence of a positive paired difference plus observed gain >=5 percentage points; not a 95% lower bound of five points on the population effect",
+    "primary": "gpt-6-luna/tight/B-D",
+    "quality_gate": "within primary stratum, each arm noncompleted and parse-invalid response proportions each <=0.05",
+    "secondary": "B-A, A-S, D-S, B-S; all zero-slack and Sol contrasts descriptive; intervals individually 95%, not a simultaneous family",
+    "stop": "fixed slots; no outcome-based extension, retries or replacements; global API/budget/wall-time stop retains UNCERTAIN and NOT_RUN",
+    "unit": "paired independently generated public task and hidden draw; no pooling models or regimes"
+  },
+  "arms": [
+    "S",
+    "D",
+    "A",
+    "B"
+  ],
+  "base_blob": "528ee64525674d8fe802dbdb2e4aa781cb963c92",
+  "budget_assumptions": "reservation bounds are checked against returned integer usage; a breach is charged at its observed usage, explicitly flagged and stops the run; any reservation or conservative-cap breach forces the scientific decision to UNCERTAIN",
+  "budget_nano_usd": 12500000000,
+  "budget_policy": "reserve input guard plus maximum output before admitting request; include concurrent reservations; errors and unknown usage retain entire reservation; standard estimates are not account invoices",
+  "controller": {
+    "A": "budget-responsive advice, no rejections",
+    "B": "same budget-responsive advice plus rejection while stage remains active",
+    "D": "same fixed advice plus reject premature allocate proposals",
+    "S": "fixed selected-inspection advice only",
+    "relax_effect": "append identical public budget feedback in A/B, execute this proposed action, remove stage advice and gate on subsequent requests",
+    "relax_trigger": "only a valid allocate proposal for an unallocated job with unmet selected inspections; waive permanently if remaining_calls - 1 < unallocated_count + unmet_selected_count OR remaining_ticks < that sum",
+    "scope": "necessary ideal-operation lower bound; not a sufficient root-reachability certificate; no hidden truth access"
+  },
+  "counts_luna": {
+    "tight": 128,
+    "zero_slack": 64
+  },
+  "counts_sol": {
+    "tight": 16,
+    "zero_slack": 16
+  },
+  "endpoint": "https://api.openai.com/v1/responses",
+  "exclusions_sha256": "e732e89b07a00b818b8822f588ab0c393bff09e81f701215b6d6783acf963dd0",
+  "hidden_prior": "independent uniform binary profiles; drawn only after public acceptance",
+  "hidden_seed": 202612071603,
+  "input_reservation": "UTF-8 byte count of canonical request plus 2048 tokens; observed usage must fit bound",
+  "max_duration_seconds": 7200,
+  "max_output_tokens": 4096,
+  "max_requests": 6848,
+  "measurement_conditions": {
+    "client": "GitHub Ubuntu runner, Python standard library, at most eight concurrent requests; one request per API operation",
+    "provider_hardware_clock_batch": "unobserved"
+  },
+  "models_in_order": [
+    "gpt-6-luna",
+    "gpt-6-sol"
+  ],
+  "order_seed": 202612071607,
+  "public_sampling": "unique binary-profile five-job three-pool tables; every public world feasible; fixed no-inspection value <=24/32; minimum sufficient inspection subset has size 1 or 2; exact original selector tie-break",
+  "public_seed": 202612071601,
+  "rates_nano_usd_per_token": {
+    "gpt-6-luna": {
+      "guard_input": 125,
+      "input": 100,
+      "output": 500
+    },
+    "gpt-6-sol": {
+      "guard_input": 2500,
+      "input": 2000,
+      "output": 10000
+    }
+  },
+  "reasoning": "low",
+  "regimes": {
+    "tight": "8 calls and 8 ticks",
+    "zero_slack": "5 + selected inspection count calls and ticks"
+  },
+  "retries": 0,
+  "secondary_selection": "first 16 accepted public cases within each regime, fixed before execution; same cases, different model",
+  "service_tier": "default",
+  "version": "budget-aware-gate-v0.1",
+  "workers": 8
+}

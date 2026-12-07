@@ -1,0 +1,5 @@
+# Direct dependencies observed in the independent analysis environment.
+# Tested Python: CPython 3.12.16. This is not a complete transitive/hash lock.
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8

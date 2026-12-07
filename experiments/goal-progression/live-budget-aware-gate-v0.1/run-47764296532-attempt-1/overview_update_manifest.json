@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "new_model_calls": 0,
+  "github_writes": 0,
+  "independent_audit_sha256": "119de7cd272890e7bd790fb1ecc952507484db6664b8640116d0481ec2271044",
+  "primary_decision": "PASS",
+  "run_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47764296532",
+  "fixed_source_commit": "87f40503dd34ce2e59a2d89e1c146a9274eb930e",
+  "files": [
+    {
+      "path": "README.md",
+      "original_sha256": "059e7e6eddb7d44d07750e09e3e18ade01b31559c21b9fa4f0d661d68d9ca814",
+      "updated_sha256": "28e9cb0f4a61e71ecfabd786bddb51d5ac20e1f6450fb43787aa21ce4e0c3ac5",
+      "original_bytes": 14280,
+      "updated_bytes": 17374,
+      "insertion_offset_bytes": 54,
+      "inserted_bytes": 3094,
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "docs/research_status_ja.md",
+      "original_sha256": "cf45f98900d81e70b6f94d72cb9db792015c67314a645118b5f909fd8bb827f1",
+      "updated_sha256": "84f7ac81214fbb32f918354f32fe5cb492a89fd83e2019e5891ec1e1c8839979",
+      "original_bytes": 26178,
+      "updated_bytes": 29478,
+      "insertion_offset_bytes": 45,
+      "inserted_bytes": 3300,
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "docs/research_report_ja.md",
+      "original_sha256": "c98710186570faf0694dda07f9591ff318d52c83f50a7624dac76a22bbf97e98",
+      "updated_sha256": "dee3fbcbfb5745ed87226190eccd33b793162accc58dd8dcac0a7c8c46d6886d",
+      "original_bytes": 50960,
+      "updated_bytes": 54260,
+      "insertion_offset_bytes": 101,
+      "inserted_bytes": 3300,
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "experiments/goal-progression/README.md",
+      "original_sha256": "1a28cefbed5d12c79b77b7b9397b8475826f3242ffdfb564a656ffb4e9dae358",
+      "updated_sha256": "699cc593debe72b17c2ea22c2d81a1446e92776a59f4c6ca042dec112b2c204a",
+      "original_bytes": 8479,
+      "updated_bytes": 11662,
+      "insertion_offset_bytes": 42,
+      "inserted_bytes": 3183,
+      "original_bytes_preserved": true
+    }
+  ]
+}

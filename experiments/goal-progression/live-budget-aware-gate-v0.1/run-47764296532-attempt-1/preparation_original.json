@@ -1,0 +1,20 @@
+{
+  "apparatus": "PASS",
+  "assigned": 896,
+  "cases_sha256": "6a23f0e5147faa8206974683168963e03d20e33a221bb781b548c2670b77946d",
+  "checks": {
+    "all_prior_88_public_overlap": 0,
+    "hidden_truth_invariance_checks": 6144,
+    "initial_four_arm_equalities": 192,
+    "prior_64_public_overlap": 0,
+    "public_value_crosschecks": 48,
+    "root_witnesses": 768,
+    "zero_slack_initial_prefix_kernels": "PASS"
+  },
+  "exact_request_cap": 6632,
+  "manifest_sha256": "c7bfbe43354fce361529c492d43a9fc1a40f204e52599681b85d4f3c01965c20",
+  "max_requests": 6848,
+  "preparation_seconds": 10.932248681000004,
+  "python_version": "3.13.5",
+  "slots_sha256": "e891e1088aa8e1fcf54a33c5847bfa656ccbe148d472d12b9eda15a4d7248d84"
+}

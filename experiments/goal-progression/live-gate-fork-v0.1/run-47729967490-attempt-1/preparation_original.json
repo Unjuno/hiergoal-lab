@@ -1,0 +1,18 @@
+{
+  "apparatus": "PASS",
+  "assigned": 56,
+  "checkpoints": 14,
+  "first_allow_fits": 14,
+  "forks_sha256": "1d0f69a2bbd3e19ee511a7282e8b7476dc70f7d6ca1145281e5fbef7cfb042d3",
+  "manifest_sha256": "6cf08919dbaf0600412ba7d9cef2622a2f7f56ea84e5be5a7e6663ee38f76c07",
+  "max_requests": 334,
+  "oracle_reachable": {
+    "A": 14,
+    "G": 10,
+    "R": 13,
+    "Rplus": 14
+  },
+  "oracle_sha256": "dae90ece3afefb6fbbad7763e6de36f4990f9ef13e6c5b956e7c1d18203132f7",
+  "origins": 15,
+  "unique_tasks": 13
+}

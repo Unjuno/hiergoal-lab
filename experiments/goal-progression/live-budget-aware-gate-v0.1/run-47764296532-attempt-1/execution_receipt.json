@@ -1,0 +1,147 @@
+{
+  "status": "COMPLETE_AND_INDEPENDENTLY_AUDITED",
+  "identity": {
+    "launch_commit": "87f40503dd34ce2e59a2d89e1c146a9274eb930e",
+    "run_id": 47764296532,
+    "live_job_id": 146445986668,
+    "source_blob": "a1af2622a582bd5cfb9e8e76e81d8db5b7594d91",
+    "protocol_blob": "d9ead0b4fb1251bf6974c41fd6e5c8a82c76dbae",
+    "workflow_blob": "1d042be6f01b83fbfa16594c4ea77fb38adf867c",
+    "manifest_sha256": "c7bfbe43354fce361529c492d43a9fc1a40f204e52599681b85d4f3c01965c20",
+    "cases_sha256": "6a23f0e5147faa8206974683168963e03d20e33a221bb781b548c2670b77946d",
+    "slots_sha256": "e891e1088aa8e1fcf54a33c5847bfa656ccbe148d472d12b9eda15a4d7248d84",
+    "repository": "Unjuno/hiergoal-lab",
+    "branch": "experiment/budget-aware-gate-v01",
+    "main_base": "972631b12b2d579bdea030b70fa38ce5b68e160e",
+    "preflight_run_id": 47764169338,
+    "live_run_prepare_job_id": 146445780327
+  },
+  "execution": {
+    "repository": "Unjuno/hiergoal-lab",
+    "run_id": "47764296532",
+    "run_attempt": "1",
+    "head_sha": "87f40503dd34ce2e59a2d89e1c146a9274eb930e",
+    "python": "3.13.5",
+    "client_platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "provider_hardware_clock_batch": "unobserved",
+    "max_concurrency": 8,
+    "recorded_at_utc": "2026-12-07T07:13:38.364467+00:00"
+  },
+  "artifact": {
+    "id": 16037901748,
+    "name": "budget-aware-live-47764296532-1.zip",
+    "bytes": 53820417,
+    "sha256": "04e4e984ddfb652861f7be0698cbde775b81f718434262fa9988a8e228f5a2a3"
+  },
+  "counts": {
+    "assigned_trials": 896,
+    "terminal_pass": 802,
+    "terminal_fail": 94,
+    "api_attempts": 6170,
+    "completed_responses": 6170,
+    "parse_invalid_actions": 12
+  },
+  "primary": {
+    "decision": "PASS",
+    "complete": true,
+    "quality_gate": true,
+    "budget_assumptions_valid": true,
+    "contrast": {
+      "win": 18,
+      "loss": 5,
+      "tie": 105,
+      "unknown": 0,
+      "gain": 0.1015625,
+      "one_sided_exact_p": 0.005311012268066406,
+      "individual_conservative_95_interval": [
+        -0.017480799584239412,
+        0.21317687261050824
+      ]
+    },
+    "interpretation": "PASS combines an observed >=5pp difference with evidence against zero; it does not establish a lower confidence bound >=5pp. Any recorded reservation/cap assumption breach forces UNCERTAIN."
+  },
+  "usage": {
+    "input_tokens": 4715725,
+    "output_tokens": 2433091,
+    "total_tokens": 7148816
+  },
+  "model_costs": {
+    "gpt-6-luna": {
+      "standard_nano_usd": 1559196800,
+      "conservative_nano_usd": 1660970875,
+      "input_tokens": 4070963,
+      "output_tokens": 2304201,
+      "total_tokens": 6375164,
+      "requests": 5325
+    },
+    "gpt-6-sol": {
+      "standard_nano_usd": 2578424000,
+      "conservative_nano_usd": 2900805000,
+      "input_tokens": 644762,
+      "output_tokens": 128890,
+      "total_tokens": 773652,
+      "requests": 845
+    }
+  },
+  "budget": {
+    "budget_assumptions_valid": true,
+    "budget_nano_usd": 12500000000,
+    "conservative_committed_nano_usd": 4561775875,
+    "conservative_committed_usd": 4.561775875,
+    "conservative_limit_violation_observed": false,
+    "pending_reservations_nano_usd": 0,
+    "requests_admitted": 6170,
+    "reservation_breach_count": 0,
+    "standard_usage_estimate_nano_usd": 4137620800,
+    "standard_usage_estimate_usd": 4.1376208,
+    "stop_reason": null,
+    "unknown_charge_count": 0
+  },
+  "billing_scope": "Usage times official model prices; not an invoice, account balance, or verification that expiring credits were applied.",
+  "independent_local_checks": {
+    "public_value_tables": 192,
+    "public_prng_saved_accepted_tables": 192,
+    "hidden_draws": 192,
+    "all_slots": 896,
+    "terminal_inventory": 896,
+    "prior_public_overlap": 0,
+    "unique_valid_response_ids": 6170,
+    "physical_and_controller_transitions": 6170,
+    "initial_identical_four_arm_sets": 224,
+    "zero_slack_AB_same_kernel_replays": 1004,
+    "independent_primary_p_and_CI": "PASS",
+    "all_pairwise_CI_individual_only": "PASS",
+    "budget_accounting": "PASS"
+  },
+  "independent_local_runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "source_file_sha256": {
+    "budget_runner.py": "1a9c9d4394686998ac7b1ed37899e55e9266c659fb6ec0c1ea8867f450ca47f1",
+    "protocol_ja.md": "4d8686dd4b55aa3471be25a49812232caa566f57abb76bbc5e04c1ef25f76f15",
+    "exclusions.json": "e0be143d270702260440fcfccbc9d07584d40df4f384d9d6d118f991ebbd058f",
+    "prior_runner.py": "bcb81e8723253562c2efaf48f0d33c019594c31737b2d66dd76d85256d344283",
+    "independent_new_audit.py": "21294a1db016b1d3dfa581f3551723c72a69e7b5a202af94478a098946e6be6f",
+    "independent_prior_audit.py": "3a1c93499e7fa781c209b47697a77bceb33a157125c17b628c4cabcf786a3454",
+    "build_budget_report.py": "79d2171173874f7347aae6cc3125fe0a7cd4d1d468fce25b4f285f9b4da76dab",
+    "plot_budget_results.py": "4c6f06ba5a975c70f6b11e00aa07c118721069bc861f77351638cb1fdc2be32a",
+    "archive_and_reproduce.py": "99e9cb4259d941e0ced8726994d8db5d4c7a5ad393e6021d3d16b88ae9073869",
+    "build_budget_overviews.py": "420b8e7c08babed7da9ba7634e8675027f1c10d6bc40f7d53c90360251834ae6"
+  },
+  "local_derivative_sha256": {
+    "new_audit/failure_analysis.json": "6c5c20be747719a2decca0adec352162487ce3fb2a4f22361a6a2e2a9db227cc",
+    "new_audit/interventions.json": "f0bbbb0094d2ba72a7f0dc7d29efc03b4c8f58befbfa80f2fa42faf7568a734d",
+    "new_audit/audit.json": "119de7cd272890e7bd790fb1ecc952507484db6664b8640116d0481ec2271044",
+    "new_audit/findings_ja.md": "12904c8a1730b64ce0ae45503c6674632a94863e3c18d9785fbebc8813a0c4d4",
+    "final_report/trials_summary.csv": "ac99dff5dd33b8c78d9cd8345f76719cb334f7eb08ecfd7a93f8a43249b6a6d6",
+    "final_report/results.pdf": "39d2ef62cbb0a7b50b8a4ef89c672624a9c85af0fd3ea9c795ad4fa8c4c85242",
+    "final_report/comparisons.csv": "c906e8ff212b40f3a6f07e635b1e82b3e0b93f009ed324db7bc86400695965d0",
+    "final_report/report_ja.md": "21ea0da05c3eb86086dda90addfd3ccd575ff3d439c1fae0242ad1bde8f7ffde",
+    "final_report/results.svg": "d3da5c70cbc8b118d4c8a35d5badb603456c78ca31fcc3573bbb001dd4c36fd2",
+    "final_report/results.png": "7a77b0b33f583bb8f220ada4532e4dd80e9ac1dbf78e189980a9875093324ef3"
+  },
+  "new_model_requests_by_analysis_or_archival": 0,
+  "scope": "Externally selected inspection goals in a fixed finite allocation environment; primary Luna/tight B-D only. No confirmatory enforcement-only superiority or general self-generated-goal claim."
+}

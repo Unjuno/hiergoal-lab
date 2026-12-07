@@ -1,0 +1,20 @@
+{
+  "costly": {
+    "gate": true,
+    "inspect": 6,
+    "n": 6,
+    "r_hat": 0.875
+  },
+  "recoverable": {
+    "gate": false,
+    "inspect": 6,
+    "n": 6,
+    "r_hat": 0.875
+  },
+  "tight": {
+    "gate": false,
+    "inspect": 4,
+    "n": 6,
+    "r_hat": 0.625
+  }
+}
