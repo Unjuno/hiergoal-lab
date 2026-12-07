@@ -1,0 +1,141 @@
+name: Budget-aware goal gate prospective comparison v0.1
+on:
+  push:
+    branches: [experiment/budget-aware-gate-v01]
+    paths:
+      - '.github/workflows/budget-aware-gate-v01.yml'
+      - 'experiments/goal-progression/budget-aware-gate-v0.1/**'
+      - 'experiments/goal-progression/authorizations/budget-aware-gate-v0.1-20261207.json'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: budget-aware-gate-v01
+  cancel-in-progress: false
+env:
+  EXP_DIR: experiments/goal-progression/budget-aware-gate-v0.1
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      manifest: ${{ steps.verify.outputs.manifest }}
+      cases: ${{ steps.verify.outputs.cases }}
+      slots: ${{ steps.verify.outputs.slots }}
+      authorized: ${{ steps.verify.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Prepare fixed public tables and verify offline apparatus
+        run: |
+          set -euo pipefail
+          python "$EXP_DIR/runner.py" prepare --output "$RUNNER_TEMP/budget-aware-prepare"
+      - name: Verify immutable source and one-time authorization
+        id: verify
+        run: |
+          python - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          exp=Path(os.environ['EXP_DIR'])
+          prep=json.loads((Path(os.environ['RUNNER_TEMP'])/'budget-aware-prepare/preparation.json').read_text())
+          assert prep['apparatus']=='PASS' and prep['assigned']==896 and prep['exact_request_cap']==6632
+          assert prep['max_requests']==6848 and prep['checks']['all_prior_88_public_overlap']==0
+          def blob(path):
+              return subprocess.check_output(['git','hash-object',str(path)],text=True).strip()
+          expected={
+              'runner_blob':'a1af2622a582bd5cfb9e8e76e81d8db5b7594d91',
+              'protocol_blob':'d9ead0b4fb1251bf6974c41fd6e5c8a82c76dbae',
+              'exclusions_blob':'f420e08036c5259a1fb188791317ad3e0f177495',
+              'base_blob':'528ee64525674d8fe802dbdb2e4aa781cb963c92',
+              'workflow_blob':blob('.github/workflows/budget-aware-gate-v01.yml'),
+              'manifest_sha256':prep['manifest_sha256'],
+              'cases_sha256':prep['cases_sha256'],
+              'slots_sha256':prep['slots_sha256'],
+              'max_requests':6848,'exact_request_cap':6632,'assigned':896,
+              'budget_nano_usd':12500000000,
+              'models':['gpt-6-luna','gpt-6-sol'],
+              'reason':'User explicitly requested using the expiring USD13.99 credit to complete the research; bounded new experiment capped at USD12.50 conservative estimated usage.'
+          }
+          assert blob(exp/'runner.py')==expected['runner_blob']
+          assert blob(exp/'protocol_ja.md')==expected['protocol_blob']
+          assert blob(exp/'exclusions.json')==expected['exclusions_blob']
+          assert blob(exp.parent/'coupled-cap-replication-v0.1/runner.py')==expected['base_blob']
+          authpath=Path('experiments/goal-progression/authorizations/budget-aware-gate-v0.1-20261207.json')
+          authorized=False
+          if authpath.exists():
+              assert os.environ['GITHUB_REF']=='refs/heads/experiment/budget-aware-gate-v01'
+              assert os.environ['GITHUB_RUN_ATTEMPT']=='1'
+              assert json.loads(authpath.read_text())==expected
+              assert subprocess.check_output(['git','diff','--name-status','--no-renames','HEAD^','HEAD'],text=True).strip()=='A\t'+str(authpath)
+              authorized=True
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              for key in ('manifest','cases','slots'):
+                  f.write(key+'='+prep[key+'_sha256']+'\n')
+              f.write('authorized='+str(authorized).lower()+'\n')
+          print('AUTHORIZATION',authorized,'manifest',prep['manifest_sha256'],'cases',prep['cases_sha256'],'slots',prep['slots_sha256'])
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: budget-aware-prepare-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/budget-aware-prepare
+          if-no-files-found: warn
+          retention-days: 90
+  live:
+    needs: prepare
+    if: github.run_attempt == 1 && needs.prepare.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 135
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Run fixed real-API comparison with shared monetary cap
+        timeout-minutes: 125
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EXPECTED_MANIFEST: ${{ needs.prepare.outputs.manifest }}
+          EXPECTED_CASES: ${{ needs.prepare.outputs.cases }}
+          EXPECTED_SLOTS: ${{ needs.prepare.outputs.slots }}
+        run: |
+          set -euo pipefail
+          test -n "$OPENAI_API_KEY"
+          python "$EXP_DIR/runner.py" live --approve-paid-api --expected-manifest "$EXPECTED_MANIFEST" --expected-cases "$EXPECTED_CASES" --expected-slots "$EXPECTED_SLOTS" --output "$RUNNER_TEMP/budget-aware-live"
+      - name: Replay evidence and save execution identity
+        if: always()
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os,json,platform,datetime
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'budget-aware-live'
+          out.mkdir(parents=True,exist_ok=True)
+          r={'repository':os.environ['GITHUB_REPOSITORY'],'run_id':os.environ['GITHUB_RUN_ID'],
+             'run_attempt':os.environ['GITHUB_RUN_ATTEMPT'],'head_sha':os.environ['GITHUB_SHA'],
+             'python':platform.python_version(),'client_platform':platform.platform(),
+             'provider_hardware_clock_batch':'unobserved','max_concurrency':8,
+             'recorded_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+          (out/'execution.json').write_text(json.dumps(r,indent=2)+'\n')
+          PY
+          if test -f "$RUNNER_TEMP/budget-aware-live/summary.json"; then
+            python "$EXP_DIR/runner.py" audit --output "$RUNNER_TEMP/budget-aware-live"
+            cat "$RUNNER_TEMP/budget-aware-live/summary.json"
+          else
+            echo 'Incomplete evidence; retain all available records, no completed-performance claim.'
+            exit 1
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: budget-aware-live-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/budget-aware-live
+          if-no-files-found: warn
+          retention-days: 90
