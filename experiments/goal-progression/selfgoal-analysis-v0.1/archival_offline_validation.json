@@ -1,0 +1,17 @@
+{
+  "scope": "OFFLINE STRUCTURAL FIXTURES ONLY; no LLM measurements or network calls; final count bound also permits zero valid responses so outages are not excluded",
+  "new_llm_api_requests": 0,
+  "checks": {
+    "zip_crc_member_hashes": "PASS",
+    "unsplit_exact_bytes": "PASS",
+    "split_roundtrip_order_size_sha_crc": "PASS",
+    "overwrite_rejected": "PASS",
+    "tamper_rejected_without_partial_output": "PASS",
+    "unsafe_paths_rejected": "PASS",
+    "exact_new_plan_gate": "PASS",
+    "rerun_gate_rejected": "PASS",
+    "modified_plan_gate_rejected": "PASS",
+    "existing_result_rejected": "PASS"
+  },
+  "archive_source_sha256": "175b1873712e8b2cd37552ab7f892db0c5960df3ba1c406e01ebcae71a67649e"
+}

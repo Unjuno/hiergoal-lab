@@ -1,0 +1,22 @@
+{
+  "README.md": {
+    "blob": "cc8f5d370aa8653fdbea8d2ae1bfc64e71404a1b",
+    "sha256": "28e9cb0f4a61e71ecfabd786bddb51d5ac20e1f6450fb43787aa21ce4e0c3ac5",
+    "bytes": 17374
+  },
+  "docs/research_status_ja.md": {
+    "blob": "15329ec9054a06c77e5b3512ebea0e2aff596abf",
+    "sha256": "84f7ac81214fbb32f918354f32fe5cb492a89fd83e2019e5891ec1e1c8839979",
+    "bytes": 29478
+  },
+  "docs/research_report_ja.md": {
+    "blob": "afcb94253255d607021926ad0650a8fc720bdcf2",
+    "sha256": "dee3fbcbfb5745ed87226190eccd33b793162accc58dd8dcac0a7c8c46d6886d",
+    "bytes": 54260
+  },
+  "experiments/goal-progression/README.md": {
+    "blob": "fc323259afb2e067a17bc0234126b977c1422d21",
+    "sha256": "699cc593debe72b17c2ea22c2d81a1446e92776a59f4c6ca042dec112b2c204a",
+    "bytes": 11662
+  }
+}
