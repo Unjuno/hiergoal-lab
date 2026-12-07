@@ -1,0 +1,40 @@
+{
+  "status": "APPARATUS_PASS",
+  "new_model_calls": 0,
+  "source": {
+    "path": "/home/runner/work/_temp/selfgoal-preserve-mzze2g1m/prepare.zip",
+    "bytes": 268314,
+    "sha256": "3953cf9c10bc06dbfd0f36eed4beb531270cb7c7a2f5e7a57143682a6a58bd96",
+    "zip_crc": "PASS"
+  },
+  "manifest_sha256": "af81e5095090953dbbda10bb6f0550a674fd6a56e8e0738b8e65b3ab2652c399",
+  "cases_sha256": "429565ee309e2f9ccb594f94b275d699b218f3ebb219d65786821da58b20df0d",
+  "candidate_ledger_sha256": "b737e457b343ca983cb2740fee22d90e47b50fb981e3a92abef3b24eb8dcbee3",
+  "slots_sha256": "55a90d0985ba66ca12e543cf7c86163f8ed8ac8e664f83f1840a38efe449b3a4",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "sampling": {
+    "candidates_replayed": 4767,
+    "public_world_tables_enumerated": 4767,
+    "candidate_reasons": {
+      "v0_too_high": 1263,
+      "not_all_worlds_feasible": 2155,
+      "accepted": 512,
+      "stratum_mismatch": 629,
+      "minimum_outside_strata": 208
+    },
+    "case_values_recomputed": 512,
+    "hidden_draws": 512,
+    "prior_public_overlap": 0,
+    "stratum_counts": {
+      "k1": 258,
+      "k2": 254
+    },
+    "within_cohort_duplicate_public_tables": 0,
+    "all_eligible_candidates_accounted_for": true,
+    "with_replacement": true
+  }
+}

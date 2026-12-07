@@ -1,0 +1,12 @@
+{
+  "candidate_ledger_regenerated": true,
+  "complete_planning_inventory": true,
+  "complete_trial_inventory": true,
+  "identical_initial_A_B_pairs": 512,
+  "note": "internal semantic replay; independent external implementation should be reported separately",
+  "plans": 512,
+  "replay": "PASS",
+  "requests": 12358,
+  "terminal_checks": 1536,
+  "valid_responses": 12358
+}

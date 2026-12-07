@@ -1,0 +1,23 @@
+{
+  "assigned_trials": 1536,
+  "budget": {
+    "budget_assumptions_valid": true,
+    "budget_nano_usd": 8000000000,
+    "conservative_committed_nano_usd": 4115934500,
+    "conservative_committed_usd": 4.1159345,
+    "conservative_limit_violation_observed": false,
+    "pending_reservations_nano_usd": 0,
+    "requests_admitted": 12358,
+    "reservation_breach_count": 0,
+    "standard_usage_estimate_nano_usd": 3883988700,
+    "standard_usage_estimate_usd": 3.8839887,
+    "stop_reason": null,
+    "unknown_charge_count": 0
+  },
+  "finished_trials": 1536,
+  "phase": "execution",
+  "statuses": {
+    "FAIL": 175,
+    "PASS": 1361
+  }
+}

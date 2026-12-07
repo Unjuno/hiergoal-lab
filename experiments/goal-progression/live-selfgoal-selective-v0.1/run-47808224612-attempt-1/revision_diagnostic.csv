@@ -1,0 +1,4 @@
+﻿evidence_type,scope,eligible_cases,win,loss,tie,unknown,gain,one_sided_exact_p,lower_bound,upper_bound,interpretation,abstention_is_success
+SAVED_API_EVIDENCE,all,30,9,2,19,0,0.23333333333333334,0.03271484375,-0.1488939158356464,0.5390774205310487,conditional_descriptive_only,False
+SAVED_API_EVIDENCE,k1,13,5,1,7,0,0.3076923076923077,0.109375,-0.33844215835966135,0.7456525156413153,conditional_descriptive_only,False
+SAVED_API_EVIDENCE,k2,17,4,1,12,0,0.17647058823529413,0.1875,-0.30779459989398517,0.5635321830819424,conditional_descriptive_only,False

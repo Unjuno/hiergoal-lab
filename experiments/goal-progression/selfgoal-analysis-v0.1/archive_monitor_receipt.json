@@ -1,0 +1,126 @@
+{
+  "schema": "selfgoal-archive-monitor-receipt-v1",
+  "repository": "Unjuno/hiergoal-lab",
+  "branch": "experiment/selfgoal-selective-v01",
+  "launch_commit": "d859c7964199a12cb8bc5a60f04b7f035d14736f",
+  "run_id": 47826642743,
+  "workflow_name": "Preserve selfgoal evidence and reproduce analysis (no inference)",
+  "job_id": 146654590195,
+  "observed_terminal_utc": "2026-12-07T13:05:44Z",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "id": 146654590195,
+      "name": "archive",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_id": 47826642743,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Require one new plan file and all frozen source hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Install the fixed offline analysis environment",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Preserve exact ZIP bytes and reproduce self audit, independent audit and report",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6
+        },
+        {
+          "name": "Commit only the complete allowlisted new run directory",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        {
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17
+        }
+      ]
+    }
+  ],
+  "failure": {
+    "step_number": 6,
+    "step_name": "Preserve exact ZIP bytes and reproduce self audit, independent audit and report",
+    "exception": "ValueError",
+    "message": "Unexpected workflow token format",
+    "source_path": "experiments/goal-progression/selfgoal-analysis-v0.1/archive_and_publish.py",
+    "source_line": 143,
+    "check": "re.fullmatch(r'[A-Za-z0-9_]+', token) is not None",
+    "classification": "local format validation failed before this download call; not evidence of API authentication rejection",
+    "secret_value_observed": false,
+    "safe_log_lines": [
+      "2026-12-07T13:05:25.9211765Z Traceback (most recent call last):",
+      "2026-12-07T13:05:25.9322776Z ValueError: Unexpected workflow token format",
+      "2026-12-07T13:05:25.9397105Z ##[error]Process completed with exit code 1."
+    ]
+  },
+  "archive_commit": null,
+  "archive_commit_step": "skipped",
+  "committed_file_count": 0,
+  "ci_created_file_count": null,
+  "raw_sha_bytes_and_two_part_reconstruction": "not completed by failed workflow",
+  "independent_reproduction": "not completed by failed workflow",
+  "scientific_decision": "not recomputed by failed workflow",
+  "artifacts": [],
+  "actions_taken": {
+    "read_only": true,
+    "retry": false,
+    "source_edit": false,
+    "branch_write": false,
+    "cancel": false
+  },
+  "previous_live_artifact_remains_available": {
+    "local_path": "/workspace/scratch/974c56f5888f/selfgoal_v01/selfgoal-live-47808224612-1.zip",
+    "size_in_bytes": 120322944,
+    "sha256": "986a6bf4881c5070c023e0d5d1272da4c45575ff7403265a19671a93413dd387",
+    "previous_local_crc_check": "PASS"
+  }
+}

@@ -1,6 +1,47 @@
 # HierGoal Lab — Hierarchical Goal Control Research
 
 
+<!-- selfgoal-selective-v0.1:47808224612:start -->
+
+## 2026-12-07 JST追加：実LLMの自己選択目標と選択的強制
+
+**今回の事前登録主要判定：FAIL。** 少なくとも一つの主要比較で、同時保守区間の上限が事前の実用目標5ポイントを下回った。全領域で効果がないという判定ではない。
+
+[実API run 47808224612](https://github.com/Unjuno/hiergoal-lab/actions/runs/47808224612)は、12,358実要求、IDを確認した12,358件のAPI応答、15,190,243 tokensを記録した。新しい512課題、F/A/Bの全1,536枠を保持し、終端PASS/FAILは1,536、UNCERTAINは0、NOT_RUNは0。独立整合性監査はPASSであり、科学的な主要判定とは別である。実行出力の形式不適合はF 17件、A 14件、B 12件を保持している。API応答の取得と有効行動は区別する。
+
+| 方式 | 根目標成功 / 割当 | FAIL | UNCERTAIN / NOT_RUN | ゲート拒否数 | 目標撤回軌道 |
+|---|---:|---:|---:|---:|---:|
+| F：自由実行 | 443/512 | 69 | 0 / 0 | 0 | 0 |
+| A：認定目標を助言 | 465/512 | 47 | 0 / 0 | 0 | 1 |
+| B：同じ助言＋選択的強制 | 453/512 | 59 | 0 / 0 | 16 | 1 |
+
+| 比較 | 勝ち / 負け / 同率 / 未確定 | 観測差 pp | 同時保守区間 pp | 片側 exact p | 判定 |
+|---|---:|---:|---|---:|---|
+| B-A | 35 / 47 / 430 / 0 | -2.344 | [-8.492, +3.851] | 0.9246624 | FAIL |
+| B-F | 53 / 43 / 416 / 0 | +1.953 | [-4.684, +8.552] | 0.1791988 | UNCERTAIN |
+
+**B−Aは同じ目標・認定・助言・撤回・生成費に拒否を追加する効果、B−Fは生成費を含む方法全体の比較である。** 二つの主要比較を各片側0.025で評価し、二効果の区間は標本モデルのもとで同時に少なくとも95%の被覆を持つ。PASSに用いる検定と保守区間は互いの反転ではない。
+
+最終採用目標が空の場合、A/Bは同じ政策であるが、独立に生成されるAPI応答の実現は異なり得る。全体の観測差の符号だけを、拒否による害や個別の救済に帰属させない。空・非空の部分群、実際の拒否ケース、修正診断の記述集計は[結果の解釈に関する補足](experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1/interpretation_ja.md)に示す。
+
+今回の中間目標は実LLMが0〜2ジョブのinspect集合として提出した。初回の非空認定は150/512応答、公開feedback後の採用は20課題、最終的な非空採用は170/512課題。空のabstainと不認定からの退避は成功した目標生成に数えない。外部の公開証明器は提出集合の32世界への十分性を検査するが、最適集合へ差し替えない。診断用controlの目標は実行へ採用しない。
+
+測定条件：gpt-6-luna、Responses API、reasoning low、service_tier default、最大出力4,096 tokens、最大8並列。各方式は合計10論理呼出・8物理ticks。Fは10回を行動に使え、A/Bは実際の目標生成1〜2回をそこから差し引く。実tokens・USD・証明器CPU費が同一という意味ではない。提供側HW・クロック・内部batchは未観測。
+
+追加の実usageからの標準単価推計は **$3.883989**、保守計上は **$4.115934**。共有plannerを一度だけ数える研究実費と、A/Bそれぞれへ帰属するstandalone政策費を区別する。これらは確定請求額・残高・失効クレジットの充当確認ではない。
+
+**適用範囲：5ジョブの公開有限配置環境、固定50/50混合、今回のモデルと予算に限定する。** 自由な自然言語の目標木や、任意領域でのHierGoal一般の優越へ拡張しない。以前の外部選択目標によるB−DのPASS、他のFAIL・未完記録・条件付き成立例を変更せず残す。
+
+[完全報告](experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1/report_ja.md)・[結果の解釈](experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1/interpretation_ja.md)・[元証拠・集計・独立監査](experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1)・[API追加なしの再現手順](experiments/goal-progression/selfgoal-analysis-v0.1/README_ja.md)・[凍結プロトコル](experiments/goal-progression/selfgoal-selective-v0.1/protocol_ja.md)・[限定保証・反例・変数表・完全証明](experiments/goal-progression/selfgoal-selective-v0.1/theory_scope_ja.md)。
+
+実行source commit: `fa3f21075acf31276fa0280d59340822d667a006`。
+
+**以下は過去時点の記録である。** 過去の条件・判定・研究方向を原文のまま保持し、今回の結果で遡及的に再採点しない。
+
+<!-- selfgoal-selective-v0.1:47808224612:end -->
+
+
+
 <!-- budget-aware-gate-v0.1:47764296532:start -->
 
 ## Latest budget-aware comparison — 2026-12-07 JST

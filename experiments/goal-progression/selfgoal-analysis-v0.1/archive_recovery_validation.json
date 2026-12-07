@@ -1,0 +1,39 @@
+{
+  "schema": "selfgoal-archive-recovery-validation-v1",
+  "status": "PASS",
+  "date_jst": "2026-12-07",
+  "failed_archive_run_id": 47826642743,
+  "failed_launch_commit": "d859c7964199a12cb8bc5a60f04b7f035d14736f",
+  "failure": "Local workflow-token character-class validation rejected the token before download. No provider authentication failure is asserted.",
+  "failed_attempt_saved_files": 0,
+  "failed_attempt_result_commits": 0,
+  "recovery_plan_path": "experiments/goal-progression/selfgoal-analysis-v0.1/archive_recovery_plan.json",
+  "changes": [
+    "Replace guessed token-format restrictions with empty/control-character rejection and escaped curl configuration supplied on stdin.",
+    "Preserve the original archive_plan.json and require a new one-file A commit for the fixed recovery plan path.",
+    "Preserve all study, response, scientific-decision, provenance and output-absence checks."
+  ],
+  "reported_transport_regression": {
+    "fake_header_round_trips_through_real_curl_and_loopback": 4,
+    "rejected_control_character_cases": 11,
+    "failure_diagnostic_contains_token_value": false,
+    "real_token_read_or_printed": false,
+    "external_network_calls": 0,
+    "new_model_calls": 0
+  },
+  "independent_read_only_review": {
+    "blocking_findings": 0,
+    "control_character_and_quote_handling": "PASS",
+    "no_shell_interpolation_or_diagnostic_token_output": "PASS",
+    "same_repository_branch_push_attempt_one": "PASS",
+    "single_added_plan_and_matching_parent_event": "PASS",
+    "clean_checkout_and_output_directory_absence": "PASS",
+    "unchanged_frozen_study_source_hashes": "PASS",
+    "all_source_and_artifact_hash_gates": "PASS"
+  },
+  "source_sha256": {
+    "experiments/goal-progression/selfgoal-analysis-v0.1/archive_and_publish.py": "c1a74e81c7f2c7be016500baa99565eb92a95d65d75c74f2712f48f54847c716",
+    ".github/workflows/archive-selfgoal-v01.yml": "906bf4506212cb864184425afe72c4ad57b74e8f09993e9f3c3bee32d11f5a9e",
+    "experiments/goal-progression/selfgoal-analysis-v0.1/README_ja.md": "3f02e603d1b9600040e93aaf5659339c36f0197709ab5def369ceab1ee6cbcac"
+  }
+}

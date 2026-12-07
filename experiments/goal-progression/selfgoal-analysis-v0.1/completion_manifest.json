@@ -1,0 +1,109 @@
+{
+  "schema": "selfgoal-completion-v1",
+  "created_jst": "2026-12-07T22:22:27.597330+09:00",
+  "study_run_id": 47808224612,
+  "study_source_commit": "fa3f21075acf31276fa0280d59340822d667a006",
+  "archive_run_id": 47828193582,
+  "archive_commit": "6963a6314a54812b9d15e0da51d70cf3e321ac47",
+  "original_archive_sha256": "986a6bf4881c5070c023e0d5d1272da4c45575ff7403265a19671a93413dd387",
+  "original_archive_bytes": 120322944,
+  "independent_audit_sha256": "63b9340a35a0ba0830077860b16951c5ec6d000955b970b9cd9491def954343e",
+  "reproduction_receipt_sha256": "f13cec5a29923d83759b4be99134f3b2e3c4e62b40db64c0adca91ef5ba315e3",
+  "report_generator_sha256": "411847231b79caf7397091b27cf934b8de1c9dc480b03b60401923e5f92016bb",
+  "scientific_primary": {
+    "decision": "FAIL",
+    "complete": true,
+    "quality_gate": true,
+    "executor_quality_gate": true,
+    "planner_quality_gate": true,
+    "budget_assumptions_valid": true,
+    "contrasts": {
+      "B-A": {
+        "decision": "FAIL",
+        "contrast": {
+          "win": 35,
+          "loss": 47,
+          "tie": 430,
+          "unknown": 0,
+          "gain": -0.0234375,
+          "one_sided_exact_p": 0.9246623961868481,
+          "conservative_interval": [
+            -0.08491644062314876,
+            0.038508695994622186
+          ]
+        }
+      },
+      "B-F": {
+        "decision": "UNCERTAIN",
+        "contrast": {
+          "win": 53,
+          "loss": 43,
+          "tie": 416,
+          "unknown": 0,
+          "gain": 0.01953125,
+          "one_sided_exact_p": 0.17919881609581315,
+          "conservative_interval": [
+            -0.04683534038815676,
+            0.08551751158569323
+          ]
+        }
+      }
+    },
+    "scope": "fixed public-task mixture, Luna low and protocol only; observed-gain and exact-test rules do not prove the true benefit is at least five percentage points"
+  },
+  "counts": {
+    "plans": 512,
+    "trials": 1536,
+    "api_attempts": 12358,
+    "completed_responses": 12358,
+    "input_tokens": 9277832,
+    "output_tokens": 5912411,
+    "total_tokens": 15190243
+  },
+  "usage_estimates_usd": {
+    "standard": 3.8839887,
+    "conservative": 4.1159345,
+    "invoice_or_balance_verified": false
+  },
+  "postprocessing_new_model_calls": 0,
+  "historical_docs_preserved": true,
+  "supplement_does_not_change_primary_analysis": true,
+  "final_document_and_supplement_files": {
+    "README.md": {
+      "bytes": 22237,
+      "sha256": "642eead10684c257b887d029d585af8e89929f85ec2604b7bb9602034575fb4f"
+    },
+    "docs/research_status_ja.md": {
+      "bytes": 34362,
+      "sha256": "930f736d3d87999de6d71e45708a77857b1c850ccc9cf2a6f72e16967313c56c"
+    },
+    "docs/research_report_ja.md": {
+      "bytes": 59144,
+      "sha256": "837a609a8326a35cd21c1edc24244c0f9e767be061f356f6ded87f507cc4f570"
+    },
+    "experiments/goal-progression/README.md": {
+      "bytes": 16322,
+      "sha256": "874e64fa99d939cd1a3dec5ff1593141c5b0d01bf5b6a459c8f0709414dad01c"
+    },
+    "experiments/goal-progression/selfgoal-analysis-v0.1/build_overviews.py": {
+      "bytes": 11542,
+      "sha256": "0f6d222847cd16a5e15929941e3c4302c34c6a326e84a436e11c83ed32c5982e"
+    },
+    "experiments/goal-progression/selfgoal-analysis-v0.1/overview_update_manifest.json": {
+      "bytes": 1332,
+      "sha256": "192b31a9fbec0d8022914aae6ddf997f18915802250bd91999a2612f4df69ea5"
+    },
+    "experiments/goal-progression/selfgoal-analysis-v0.1/archive_recovery_monitor_receipt.json": {
+      "bytes": 46921,
+      "sha256": "ba86c10ff7ca79d84c6af6fdbfc14ec237ee68e7f4d8e1f2fdd50fb6a6954bc1"
+    },
+    "experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1/interpretation_ja.md": {
+      "bytes": 7499,
+      "sha256": "7c4148bf3637c1fdbfadb0e09ef3b13046cd4ef81d1bd333a4e11f96320ad473"
+    },
+    "experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1/interpretation_data.json": {
+      "bytes": 39217,
+      "sha256": "0c3d28de4710981dc741aaa01b430ec099c717d8264ad0de3086c441dfa5a955"
+    }
+  }
+}

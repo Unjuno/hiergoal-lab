@@ -1,0 +1,15 @@
+{
+  "format": "hiergoal-binary-archive-v1",
+  "logical_filename": "prepare_evidence.zip",
+  "bytes": 268314,
+  "sha256": "3953cf9c10bc06dbfd0f36eed4beb531270cb7c7a2f5e7a57143682a6a58bd96",
+  "zip_crc": "PASS",
+  "part_limit_bytes": 83886080,
+  "parts": [
+    {
+      "name": "prepare_evidence.zip",
+      "bytes": 268314,
+      "sha256": "3953cf9c10bc06dbfd0f36eed4beb531270cb7c7a2f5e7a57143682a6a58bd96"
+    }
+  ]
+}

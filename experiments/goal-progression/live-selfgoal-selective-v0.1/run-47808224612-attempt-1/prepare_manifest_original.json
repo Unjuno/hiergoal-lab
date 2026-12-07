@@ -1,0 +1,78 @@
+{
+  "accounting": "actual billed-usage estimate counts each shared planning/control response once; standalone policy usage charges the initial and feedback planner responses to each A and B once, excludes diagnostic control, and charges F no planner response",
+  "analysis": {
+    "contrast_fail": "complete cohort and quality/budget checks; upper simultaneous confidence bound <0.05",
+    "contrast_pass": "complete cohort and quality/budget checks; observed gain >=0.05 and one-sided exact discordance p <=0.025",
+    "min_observed_gain": 0.05,
+    "one_sided_exact_p_max_each": 0.025,
+    "overall": "PASS if both primary contrasts PASS; FAIL if at least one FAIL; otherwise UNCERTAIN; incomplete or failed validity checks force UNCERTAIN",
+    "population": "pooled independent fair-coin mixture of the two target strata",
+    "primary": [
+      "B-A",
+      "B-F"
+    ],
+    "quality": "each executor arm noncompleted and parse-invalid response rates <=5%; policy planner initial plus feedback responses noncompleted <=5%, excluding diagnostic control; report control quality separately; planner schema failures are capability outcomes, not exclusions",
+    "secondary": "A-F, strata, goal quality, and conditional feedback-control revision comparison are descriptive; no outcome-based sample extension",
+    "simultaneous_interval": "two win-minus-loss intervals, eight Clopper-Pearson tails each 0.00625; joint coverage at least 95% under the stated independent sampling assumptions"
+  },
+  "arms": [
+    "F",
+    "A",
+    "B"
+  ],
+  "arms_description": {
+    "A": "shared model-generated certified goal as advice, original budget-responsive waiver, no rejection; charge one or two planning calls",
+    "B": "same plan, charge and waiver as A; reject premature allocation only while the goal is active",
+    "F": "root-only free execution; all ten calls available for operations; no dummy planning charge"
+  },
+  "budget_nano_usd": 8000000000,
+  "budget_policy": "settle known usage at observed token counts; retain entire reserve for unknown usage; any reservation breach, model/tier/usage/API exception or cap exhaustion stops admission; preserve evidence; no account balance or invoice is claimed",
+  "case_count": 512,
+  "certificate": "sum over observed-profile groups of maximum successful worlds among fixed complete assignments; denominator 32; only a nonempty goal with value_count 32 is adopted",
+  "costs": {
+    "failed_allocate_ticks": 2,
+    "inspect_ticks": 1,
+    "rejected_proposal_calls": 1,
+    "release_ticks": 2,
+    "successful_allocate_ticks": 1
+  },
+  "endpoint": "https://api.openai.com/v1/responses",
+  "exclusions_sha256": "9693d1551273600552c1efa392fc2de132758b2281035dfc6456235c29e274ff",
+  "freeze": "finish all planner slots and freeze the plans digest before the first executor request; all planned cases require complete observed planning responses before any executor is admitted",
+  "goal_schema": "exactly one JSON object key inspect; list of zero to two distinct strings from J1..J5; input order arbitrary, normalize to job order; empty list is abstention",
+  "goal_semantics": "goal achievement means explicitly completed inspect operations; allocation cost observations do not update the inspect-completion set; waiver uses a necessary ideal-operation lower bound, not sufficient root reachability",
+  "hidden_seed": 202612071953,
+  "input_reservation": "canonical request UTF-8 bytes plus 2048 tokens; reserve input at 1.25x Standard and maximum output; include concurrent reservations",
+  "legacy_controller_blob": "a1af2622a582bd5cfb9e8e76e81d8db5b7594d91",
+  "max_duration_seconds": 7200,
+  "max_output_tokens": 4096,
+  "max_requests": 14848,
+  "measurement": {
+    "client": "Python standard library, at most eight concurrent requests, one response per request",
+    "provider_hardware_clock_internal_batch": "unobserved"
+  },
+  "model": "gpt-6-luna",
+  "no_leakage": "task id and stratum are metadata only; prompt whitelist excludes truth, optimal goal and all unsubmitted subset values",
+  "order_seed": 202612071957,
+  "physical_environment_blob": "528ee64525674d8fe802dbdb2e4aa781cb963c92",
+  "physical_ticks_each_arm": 8,
+  "planning": "one public-only proposal; initial abstention terminates planning; a nonempty uncertified, invalid, or noncompleted initial response receives exactly one planned feedback revision; adopt a certified initial or feedback proposal only, otherwise empty; no transport retries",
+  "public_seed": 202612071951,
+  "rates_nano_usd_per_token": {
+    "gpt-6-luna": {
+      "guard_input": 125,
+      "input": 100,
+      "output": 500
+    }
+  },
+  "reasoning": "low",
+  "retries": 0,
+  "revision_diagnostic": "first min(128, realized count) cases in each target stratum; when initial requires revision, also request one reconsideration without diagnostic feedback; case-frozen randomized revision order; control result never affects execution or logical policy charge",
+  "revision_feedback": "only the submitted subset's value_count out of 32, or schema error; no optimal subset or hidden truth",
+  "sampling": "for each case independently choose target minimum sufficient inspection count 1 or 2 by a fair coin, then rejection-sample a public table in that stratum; every world feasible and no-inspection fixed assignment value <=24/32; exclude only the fixed prior 280 public tables; retain within-cohort duplicate public tables; independent hidden draw after acceptance",
+  "service_tier": "default",
+  "stratum_seed": 202612071959,
+  "total_logical_calls_each_arm": 10,
+  "version": "selfgoal-selective-v0.1",
+  "workers": 8
+}

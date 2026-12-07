@@ -1,0 +1,97 @@
+name: Preserve selfgoal evidence and reproduce analysis (no inference)
+on:
+  push:
+    branches: [experiment/selfgoal-selective-v01]
+    paths:
+      - 'experiments/goal-progression/selfgoal-analysis-v0.1/archive_recovery_plan.json'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: archive-selfgoal-selective-v01
+  cancel-in-progress: false
+env:
+  ANALYSIS_DIR: experiments/goal-progression/selfgoal-analysis-v0.1
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  archive:
+    if: github.repository == 'Unjuno/hiergoal-lab' && github.run_attempt == 1 && github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Require one new plan file and all frozen source hashes
+        env:
+          RUN_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch origin experiment/selfgoal-selective-v01
+          test "$(git rev-parse origin/experiment/selfgoal-selective-v01)" = "$RUN_HEAD"
+          python "$ANALYSIS_DIR/archive_and_publish.py" --plan "$ANALYSIS_DIR/archive_recovery_plan.json" --verify-plan-only
+      - name: Install the fixed offline analysis environment
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0' 'matplotlib==3.10.8'
+          python - <<'PY'
+          import platform,numpy,scipy,matplotlib
+          assert platform.python_version() == '3.13.5'
+          assert (numpy.__version__,scipy.__version__,matplotlib.__version__)==('2.3.5','1.17.0','3.10.8')
+          print('Fixed offline dependencies verified')
+          PY
+      - name: Preserve exact ZIP bytes and reproduce self audit, independent audit and report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python "$ANALYSIS_DIR/archive_and_publish.py" --plan "$ANALYSIS_DIR/archive_recovery_plan.json"
+      - name: Commit only the complete allowlisted new run directory
+        env:
+          RUN_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch origin experiment/selfgoal-selective-v01
+          test "$(git rev-parse origin/experiment/selfgoal-selective-v01)" = "$RUN_HEAD"
+          test -s "$RUNNER_TEMP/hiergoal-selfgoal-archive-paths.txt"
+          git diff --exit-code
+          git diff --cached --exit-code
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          plan=json.loads((Path(os.environ['ANALYSIS_DIR'])/'archive_recovery_plan.json').read_text())
+          prefix=plan['directory']+'/'
+          paths=(Path(os.environ['RUNNER_TEMP'])/'hiergoal-selfgoal-archive-paths.txt').read_text().splitlines()
+          assert paths and len(paths)==len(set(paths))
+          assert all(p.startswith(prefix) and Path(p).is_file() and not Path(p).is_symlink() for p in paths)
+          assert all(Path(p).stat().st_size<=80*1024*1024 for p in paths)
+          untracked=subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines()
+          assert set(untracked)==set(paths), 'Unexpected untracked content outside the explicit new result allowlist'
+          receipt=json.loads((Path(plan['directory'])/'reproduction_receipt.json').read_text())
+          assert receipt['status']=='PASS' and receipt['new_llm_api_requests']==0
+          assert receipt['primary_decision']==plan['expected_primary_decision']
+          PY
+          git add --pathspec-from-file="$RUNNER_TEMP/hiergoal-selfgoal-archive-paths.txt"
+          python - <<'PY'
+          import os,subprocess
+          from pathlib import Path
+          paths=set((Path(os.environ['RUNNER_TEMP'])/'hiergoal-selfgoal-archive-paths.txt').read_text().splitlines())
+          changed=subprocess.check_output(['git','diff','--cached','--name-status','--no-renames'],text=True).splitlines()
+          assert all(line.startswith('A\t') for line in changed), 'Existing research records must not be changed'
+          assert {line[2:] for line in changed}==paths
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Preserve selfgoal original evidence and independently reproduce the registered result"
+          git push origin HEAD:experiment/selfgoal-selective-v01
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: selfgoal-preservation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: experiments/goal-progression/live-selfgoal-selective-v0.1/run-*/
+          if-no-files-found: ignore
+          compression-level: 0
+          retention-days: 90

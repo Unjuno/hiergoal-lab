@@ -1,0 +1,85 @@
+{
+  "generated_jst": "2026-12-07T22:15:17+09:00",
+  "evidence_type": "SAVED_API_EVIDENCE",
+  "run_id": "47808224612",
+  "workflow_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47808224612",
+  "source_commit": "fa3f21075acf31276fa0280d59340822d667a006",
+  "source_blob": "e3920fdb5cd7d2ce6a827645063009bb948517a7",
+  "archive_sha256": "986a6bf4881c5070c023e0d5d1272da4c45575ff7403265a19671a93413dd387",
+  "archive_bytes": 120322944,
+  "audit_sha256": "63b9340a35a0ba0830077860b16951c5ec6d000955b970b9cd9491def954343e",
+  "independent_audit_status": "PASS",
+  "report_generator_sha256": "411847231b79caf7397091b27cf934b8de1c9dc480b03b60401923e5f92016bb",
+  "new_model_calls": 0,
+  "imports_experimental_runner": false,
+  "prior_evidence": [
+    {
+      "kind": "budget-aware",
+      "path": "/home/runner/work/hiergoal-lab/hiergoal-lab/experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/independent_audit.json",
+      "sha256": "57a7466a7cc9e0cd660fa7f5b0a01389d7ee557049c90cbef77c7daee37a5b8b",
+      "run_id": "47764296532",
+      "primary": {
+        "decision": "PASS",
+        "complete": true,
+        "quality_gate": true,
+        "budget_assumptions_valid": true,
+        "contrast": {
+          "win": 18,
+          "loss": 5,
+          "tie": 105,
+          "unknown": 0,
+          "gain": 0.1015625,
+          "one_sided_exact_p": 0.005311012268066406,
+          "individual_conservative_95_interval": [
+            -0.017480799584239412,
+            0.21317687261050824
+          ]
+        },
+        "interpretation": "PASS combines an observed >=5pp difference with evidence against zero; it does not establish a lower confidence bound >=5pp. Any recorded reservation/cap assumption breach forces UNCERTAIN."
+      },
+      "luna_tight_B_A": {
+        "win": 6,
+        "loss": 4,
+        "tie": 118,
+        "unknown": 0,
+        "gain": 0.015625,
+        "one_sided_exact_p": 0.376953125,
+        "individual_conservative_95_interval": [
+          -0.07080135130389527,
+          0.10056572994489828
+        ]
+      },
+      "source": {
+        "path": "/home/runner/work/hiergoal-lab/hiergoal-lab/experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/evidence.zip",
+        "bytes": 53820417,
+        "sha256": "04e4e984ddfb652861f7be0698cbde775b81f718434262fa9988a8e228f5a2a3",
+        "zip_crc": "PASS"
+      }
+    },
+    {
+      "kind": "earlier-three-archives",
+      "path": "/home/runner/work/hiergoal-lab/hiergoal-lab/experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/prior_evidence_audit.json",
+      "sha256": "6c597b11f0cc98e5f60cce80d7e87d30a91e6927e7a285f397e6fb32a61eaba5"
+    }
+  ],
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "plot_backend": "Agg"
+  },
+  "recalculation": "raw saved requests/trials/plans plus independently audited oracle boundaries; integer and decision equality exact, floats absolute tolerance 1e-12",
+  "command_arguments": {
+    "archive": "/home/runner/work/_temp/selfgoal-preserve-mzze2g1m/raw.zip",
+    "audit_dir": "/home/runner/work/_temp/selfgoal-preserve-mzze2g1m/independent",
+    "output": "/home/runner/work/_temp/selfgoal-preserve-mzze2g1m/report",
+    "run_id": "47808224612",
+    "workflow_url": "https://github.com/Unjuno/hiergoal-lab/actions/runs/47808224612",
+    "source_commit": "fa3f21075acf31276fa0280d59340822d667a006",
+    "source_blob": "e3920fdb5cd7d2ce6a827645063009bb948517a7",
+    "prior_budget_audit": "/home/runner/work/hiergoal-lab/hiergoal-lab/experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/independent_audit.json",
+    "prior_evidence_audit": "/home/runner/work/hiergoal-lab/hiergoal-lab/experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/prior_evidence_audit.json",
+    "allow_mock": false
+  }
+}
