@@ -1,0 +1,32 @@
+{
+  "source_commit": "1e00ff95e26e142d40a87ec74479db6ac308dc1c",
+  "run_id": 47808224612,
+  "live_head": "fa3f21075acf31276fa0280d59340822d667a006",
+  "mock_only": false,
+  "files": {
+    "README.md": {
+      "before_sha256": "28e9cb0f4a61e71ecfabd786bddb51d5ac20e1f6450fb43787aa21ce4e0c3ac5",
+      "after_sha256": "642eead10684c257b887d029d585af8e89929f85ec2604b7bb9602034575fb4f",
+      "historical_bytes_preserved": true,
+      "bytes": 22237
+    },
+    "docs/research_status_ja.md": {
+      "before_sha256": "84f7ac81214fbb32f918354f32fe5cb492a89fd83e2019e5891ec1e1c8839979",
+      "after_sha256": "930f736d3d87999de6d71e45708a77857b1c850ccc9cf2a6f72e16967313c56c",
+      "historical_bytes_preserved": true,
+      "bytes": 34362
+    },
+    "docs/research_report_ja.md": {
+      "before_sha256": "dee3fbcbfb5745ed87226190eccd33b793162accc58dd8dcac0a7c8c46d6886d",
+      "after_sha256": "837a609a8326a35cd21c1edc24244c0f9e767be061f356f6ded87f507cc4f570",
+      "historical_bytes_preserved": true,
+      "bytes": 59144
+    },
+    "experiments/goal-progression/README.md": {
+      "before_sha256": "699cc593debe72b17c2ea22c2d81a1446e92776a59f4c6ca042dec112b2c204a",
+      "after_sha256": "874e64fa99d939cd1a3dec5ff1593141c5b0d01bf5b6a459c8f0709414dad01c",
+      "historical_bytes_preserved": true,
+      "bytes": 16322
+    }
+  }
+}

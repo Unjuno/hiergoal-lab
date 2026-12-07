@@ -54,6 +54,7 @@ def block(source, summary, audit, run_id, head, mock):
     result_dir = f'experiments/goal-progression/live-selfgoal-selective-v0.1/run-{run_id}-attempt-1'
     exp_dir = 'experiments/goal-progression/selfgoal-selective-v0.1'
     report = relation(result_dir + '/report_ja.md', source)
+    interpretation_note = relation(result_dir + '/interpretation_ja.md', source)
     data = relation(result_dir, source)
     protocol = relation(exp_dir + '/protocol_ja.md', source)
     theory = relation(exp_dir + '/theory_scope_ja.md', source)
@@ -77,10 +78,13 @@ def block(source, summary, audit, run_id, head, mock):
     lines = [label + f'## 2026-12-07 JST追加：実LLMの自己選択目標と選択的強制',
              '', f'**今回の事前登録主要判定：{decision}。** {interpretation}',
              '', f'[実API run {run_id}](https://github.com/Unjuno/hiergoal-lab/actions/runs/{run_id})は、'
-             f"{summary['actual_attempts']:,}実要求、{summary['valid_responses']:,}有効応答、"
+             f"{summary['actual_attempts']:,}実要求、IDを確認した{summary['valid_responses']:,}件のAPI応答、"
              f"{summary['usage']['total_tokens']:,} tokensを記録した。新しい512課題、F/A/Bの全1,536枠を保持し、"
              f'終端PASS/FAILは{terminal:,}、UNCERTAINは{unresolved:,}、NOT_RUNは{missing:,}。'
-             f"独立整合性監査は{audit['status']}であり、科学的な主要判定とは別である。",
+             f"独立整合性監査は{audit['status']}であり、科学的な主要判定とは別である。"
+             f"実行出力の形式不適合はF {summary['results']['all']['F']['parse_invalid']}件、"
+             f"A {summary['results']['all']['A']['parse_invalid']}件、"
+             f"B {summary['results']['all']['B']['parse_invalid']}件を保持している。API応答の取得と有効行動は区別する。",
              '', '| 方式 | 根目標成功 / 割当 | FAIL | UNCERTAIN / NOT_RUN | ゲート拒否数 | 目標撤回軌道 |',
              '|---|---:|---:|---:|---:|---:|']
     labels = {'F': 'F：自由実行', 'A': 'A：認定目標を助言', 'B': 'B：同じ助言＋選択的強制'}
@@ -93,6 +97,9 @@ def block(source, summary, audit, run_id, head, mock):
               '**B−Aは同じ目標・認定・助言・撤回・生成費に拒否を追加する効果、B−Fは生成費を含む方法全体の比較である。** '
               '二つの主要比較を各片側0.025で評価し、二効果の区間は標本モデルのもとで同時に少なくとも95%の被覆を持つ。'
               'PASSに用いる検定と保守区間は互いの反転ではない。', '',
+              '最終採用目標が空の場合、A/Bは同じ政策であるが、独立に生成されるAPI応答の実現は異なり得る。'
+              '全体の観測差の符号だけを、拒否による害や個別の救済に帰属させない。'
+              f'空・非空の部分群、実際の拒否ケース、修正診断の記述集計は[結果の解釈に関する補足]({interpretation_note})に示す。', '',
               f"今回の中間目標は実LLMが0〜2ジョブのinspect集合として提出した。初回の非空認定は{first}/{initial['responses']}応答、"
               f"公開feedback後の採用は{revised}課題、最終的な非空採用は{planning['adopted_nonempty']}/512課題。"
               '空のabstainと不認定からの退避は成功した目標生成に数えない。外部の公開証明器は提出集合の32世界への十分性を検査するが、'
@@ -107,7 +114,7 @@ def block(source, summary, audit, run_id, head, mock):
               '**適用範囲：5ジョブの公開有限配置環境、固定50/50混合、今回のモデルと予算に限定する。** '
               '自由な自然言語の目標木や、任意領域でのHierGoal一般の優越へ拡張しない。'
               '以前の外部選択目標によるB−DのPASS、他のFAIL・未完記録・条件付き成立例を変更せず残す。', '',
-              f'[完全報告]({report})・[元証拠・集計・独立監査]({data})・[API追加なしの再現手順]({reproducible})・'
+              f'[完全報告]({report})・[結果の解釈]({interpretation_note})・[元証拠・集計・独立監査]({data})・[API追加なしの再現手順]({reproducible})・'
               f'[凍結プロトコル]({protocol})・[限定保証・反例・変数表・完全証明]({theory})。', '',
               f'実行source commit: `{head}`。', '',
               '**以下は過去時点の記録である。** 過去の条件・判定・研究方向を原文のまま保持し、今回の結果で遡及的に再採点しない。']
