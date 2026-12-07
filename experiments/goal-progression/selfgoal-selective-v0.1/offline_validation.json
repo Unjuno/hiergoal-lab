@@ -1,0 +1,78 @@
+{
+  "status": "APPARATUS_PASS_ONLY",
+  "actual_model_api_calls": 0,
+  "note": "Offline mock responses check apparatus and are not evidence of model performance or actual billing.",
+  "preparation": {
+    "apparatus": "PASS",
+    "assigned_executor_trials": 1536,
+    "candidate_ledger_sha256": "b737e457b343ca983cb2740fee22d90e47b50fb981e3a92abef3b24eb8dcbee3",
+    "cases_sha256": "429565ee309e2f9ccb594f94b275d699b218f3ebb219d65786821da58b20df0d",
+    "checks": {
+      "candidate_reason_counts": {
+        "accepted": 512,
+        "minimum_outside_strata": 208,
+        "not_all_worlds_feasible": 2155,
+        "stratum_mismatch": 629,
+        "v0_too_high": 1263
+      },
+      "diagnostic_cases": 256,
+      "prior_public_overlap": 0,
+      "public_value_crosschecks": 632,
+      "root_witnesses": 1536,
+      "stratum_counts": {
+        "k1": 258,
+        "k2": 254
+      },
+      "truth_and_task_metadata_invariance_checks": 16384,
+      "within_cohort_duplicate_public_tables": 0
+    },
+    "manifest_sha256": "af81e5095090953dbbda10bb6f0550a674fd6a56e8e0738b8e65b3ab2652c399",
+    "max_requests": 14848,
+    "preparation_seconds": 47.99691452400293,
+    "python_version": "3.12.16",
+    "slots_sha256": "55a90d0985ba66ca12e543cf7c86163f8ed8ac8e664f83f1840a38efe449b3a4"
+  },
+  "complete_mock": {
+    "source_sha256": "6b5d677aef7aed676c668de4dee6bf8ccf91015ff2b8fb0dc5df7c9db588a7b1",
+    "status": "MOCK_ONLY",
+    "checks": {
+      "plans_checked": 512,
+      "nonempty_certified_adoptions": 258,
+      "planner_records": 904,
+      "control_never_adopted": true,
+      "freeze_precedes_every_executor_request": true,
+      "terminal_inventory": 1536,
+      "physical_and_controller_transitions": 8526,
+      "identical_initial_A_B_pairs": 512,
+      "empty_goal_AB_same_kernel_observed_replays": 2574,
+      "F_A_gate_blocks_zero": true,
+      "full_slot_inventory": 1536,
+      "all_response_usage_and_reservations": "PASS",
+      "summary_fields_independently_recomputed": "PASS",
+      "Scipy_exact_p_and_simultaneous_CP_intervals": "PASS"
+    }
+  },
+  "fatal_mock": {
+    "source_sha256": "ffc5c5b5cec237058914c4a6d845002d1c34328c19da7bcdb3270dcb238ed3d5",
+    "status": "MOCK_ONLY",
+    "checks": {
+      "plans_checked": 512,
+      "nonempty_certified_adoptions": 0,
+      "planner_records": 1,
+      "control_never_adopted": true,
+      "freeze_precedes_every_executor_request": true,
+      "terminal_inventory": 1536,
+      "physical_and_controller_transitions": 0,
+      "identical_initial_A_B_pairs": 0,
+      "empty_goal_AB_same_kernel_observed_replays": 0,
+      "F_A_gate_blocks_zero": true,
+      "full_slot_inventory": 1536,
+      "all_response_usage_and_reservations": "PASS",
+      "summary_fields_independently_recomputed": "PASS",
+      "Scipy_exact_p_and_simultaneous_CP_intervals": "PASS"
+    },
+    "primary_decision": "UNCERTAIN",
+    "not_run_trials": 1536,
+    "unknown_charge_reservations": 1
+  }
+}
