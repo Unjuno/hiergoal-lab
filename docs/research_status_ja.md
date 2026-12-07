@@ -1,5 +1,36 @@
 # HierGoal 研究の現在地と未解決点
 
+
+<!-- budget-aware-gate-v0.1:47764296532:start -->
+
+## 2026-12-07 JST追加：予算を考慮した中間目標の比較
+
+**主要判定は PASS。** 正差の検定と観測差5ポイント以上という運用基準を満たした。母効果の95%下限が5ポイント以上であるという保証ではない。
+
+[今回の実API run](https://github.com/Unjuno/hiergoal-lab/actions/runs/47764296532)は **6,170要求、独立再生した有効応答6,170件、7,148,816 tokens** を記録した。全896割当の台帳を保持し、PASS/FAILまで終端したものは896、UNCERTAINは0、NOT_RUNは0。記録の独立整合性監査はPASSであり、研究の主要判定とは別である。
+
+唯一の確認的比較 **Luna / tight / B−D** は観測差 **+10.16 pp**、保守的95%区間 **[-1.75, +21.32] pp**、片側exact McNemar **p=0.00531101**。勝ち・負け・同率・未確定は18・5・105・0対だった。
+
+| モデル | 条件 | S固定助言 | D固定ゲート | A予算撤回助言 | B予算撤回ゲート | 未確定＋未実行 |
+| --- | --- | --- | --- | --- | --- | --- |
+| gpt-6-luna | tight | 121/128 | 110/128 | 121/128 | 123/128 | 0 |
+| gpt-6-luna | zero_slack | 57/64 | 43/64 | 58/64 | 53/64 | 0 |
+| gpt-6-sol | tight | 16/16 | 14/16 | 16/16 | 16/16 | 0 |
+| gpt-6-sol | zero_slack | 12/16 | 12/16 | 15/16 | 15/16 | 0 |
+
+表は根目標成功数／割当数。Lunaは新しい公開課題、Solは事前指定した同じ課題の一部を再測定し、モデルや条件を合算しない。測定はResponses API、reasoning low、最大出力4,096 tokens、最大8軌道並列。提供側HW・クロック・内部batchは未観測である。
+
+今回のusageからの標準単価推計は **$4.137621**、保守計上は **$4.561776**。確定請求額、残高、失効予定クレジットの充当確認ではない。
+
+**適用範囲：今回の観測中間目標は外部の有限探索で選択しており、モデル自己生成goal一般の実証ではない。HierGoal一般の優越へ拡張しない。**B−Aは強制そのものの効果を探索する副次比較であり、記述的な差を強制固有利益の確認へ格上げしない。空の初期配置と十分な選択観測という限定条件では、Bが拒否した後にも理想的な成功経路が残るが、LLMがその経路を選ぶ保証ではない。
+
+[完全な追加研究報告](../experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/report_ja.md)・[原証拠ZIP](../experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/evidence.zip)・[集計と独立監査](../experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1)・[API追加なしの再現手順](../experiments/goal-progression/budget-aware-analysis-v0.1/README_ja.md)・[限定保証の完全証明と反例](budget_aware_gate_theory_ja.md)。
+
+**以下は過去時点の記録である。** 旧replicationのFAIL、旧pilotのincomplete、条件付きforkやcheckpointの結果と当時の研究方向を原文のまま保持する。今回の追加比較によって遡及的に採点し直したり、過去の負の結果を置換したりしない。
+
+<!-- budget-aware-gate-v0.1:47764296532:end -->
+
+
 **2026-12-06 JST統合整理。キー更新後の選択的回復試験48継続は完了。比較優位性は未実証。**
 
 | 研究上の区分 | 現在の判定 | 根拠 |
