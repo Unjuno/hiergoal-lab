@@ -1,0 +1,26 @@
+{
+  "assigned_executor_trials": 1536,
+  "auditor_blob": "92bae0f5f3ec48feb87ed4e89eb6008ed2044b93",
+  "base_blob": "528ee64525674d8fe802dbdb2e4aa781cb963c92",
+  "budget_nano_usd": 8000000000,
+  "candidate_ledger_sha256": "b737e457b343ca983cb2740fee22d90e47b50fb981e3a92abef3b24eb8dcbee3",
+  "cases_sha256": "429565ee309e2f9ccb594f94b275d699b218f3ebb219d65786821da58b20df0d",
+  "diagnostic_cases": 256,
+  "exclusions_blob": "8f9e839a72deb955c5f539dfd8a794c3ae459909",
+  "legacy_blob": "a1af2622a582bd5cfb9e8e76e81d8db5b7594d91",
+  "manifest_sha256": "af81e5095090953dbbda10bb6f0550a674fd6a56e8e0738b8e65b3ab2652c399",
+  "max_duration_seconds": 7200,
+  "max_requests": 14848,
+  "model": "gpt-6-luna",
+  "protocol_blob": "506309cdc99de0d7b97a32706bfbdd4f8e4ab44f",
+  "reason": "The user explicitly requested further real API experiments to complete the research and stated that credits expire in a few hours today. This new frozen experiment has an USD8 conservative usage-estimate ceiling and a 7200-second API-admission limit; the ceiling is not a verified account balance and no credit-expiration timestamp is asserted.",
+  "runner_blob": "e3920fdb5cd7d2ce6a827645063009bb948517a7",
+  "slots_sha256": "55a90d0985ba66ca12e543cf7c86163f8ed8ac8e664f83f1840a38efe449b3a4",
+  "stratum_counts": {
+    "k1": 258,
+    "k2": 254
+  },
+  "test_blob": "8d3e0e813a9d738cbad4643013bad0b2418c46e2",
+  "theory_blob": "c6a830ab27307d3a450f5cce71cd1bdf89c63c28",
+  "workflow_blob": "bb136a3a7b15e55f978a1c59781357ab749483ff"
+}
