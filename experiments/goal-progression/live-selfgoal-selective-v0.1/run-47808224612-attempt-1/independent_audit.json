@@ -1,0 +1,1318 @@
+{
+  "status": "PASS",
+  "new_model_calls": 0,
+  "source": {
+    "path": "/home/runner/work/_temp/selfgoal-preserve-mzze2g1m/raw.zip",
+    "bytes": 120322944,
+    "sha256": "986a6bf4881c5070c023e0d5d1272da4c45575ff7403265a19671a93413dd387",
+    "zip_crc": "PASS"
+  },
+  "manifest_sha256": "af81e5095090953dbbda10bb6f0550a674fd6a56e8e0738b8e65b3ab2652c399",
+  "cases_sha256": "429565ee309e2f9ccb594f94b275d699b218f3ebb219d65786821da58b20df0d",
+  "candidate_ledger_sha256": "b737e457b343ca983cb2740fee22d90e47b50fb981e3a92abef3b24eb8dcbee3",
+  "slots_sha256": "55a90d0985ba66ca12e543cf7c86163f8ed8ac8e664f83f1840a38efe449b3a4",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "sampling": {
+    "candidates_replayed": 4767,
+    "public_world_tables_enumerated": 4767,
+    "candidate_reasons": {
+      "v0_too_high": 1263,
+      "not_all_worlds_feasible": 2155,
+      "accepted": 512,
+      "stratum_mismatch": 629,
+      "minimum_outside_strata": 208
+    },
+    "case_values_recomputed": 512,
+    "hidden_draws": 512,
+    "prior_public_overlap": 0,
+    "stratum_counts": {
+      "k1": 258,
+      "k2": 254
+    },
+    "within_cohort_duplicate_public_tables": 0,
+    "all_eligible_candidates_accounted_for": true,
+    "with_replacement": true
+  },
+  "checks": {
+    "plans_checked": 512,
+    "nonempty_certified_adoptions": 170,
+    "planner_records": 613,
+    "control_never_adopted": true,
+    "freeze_precedes_every_executor_request": true,
+    "terminal_inventory": 1536,
+    "physical_and_controller_transitions": 11745,
+    "identical_initial_A_B_pairs": 512,
+    "empty_goal_AB_same_kernel_observed_replays": 5296,
+    "F_A_gate_blocks_zero": true,
+    "full_slot_inventory": 1536,
+    "all_response_usage_and_reservations": "PASS",
+    "summary_fields_independently_recomputed": "PASS",
+    "Scipy_exact_p_and_simultaneous_CP_intervals": "PASS"
+  },
+  "plans_sha256": "4434008cbc13dd3e2a748b78c93ea1bf74a17d38f083827be2ef883ddbfd5768",
+  "response_statuses": {
+    "completed": 12358
+  },
+  "trial_statuses": {
+    "PASS": 1361,
+    "FAIL": 175
+  },
+  "costs": {
+    "standard_usd": 3.8839887,
+    "conservative_usd": 4.1159345,
+    "known_usage": {
+      "input_tokens": 9277832,
+      "output_tokens": 5912411,
+      "total_tokens": 15190243
+    },
+    "unknown_charge_count": 0,
+    "measured_response_count": 12358,
+    "model_costs_and_tokens": {
+      "gpt-6-luna": {
+        "input_tokens": 9277832,
+        "output_tokens": 5912411,
+        "total_tokens": 15190243,
+        "requests": 12358,
+        "standard_usd": 3.8839887,
+        "conservative_usd": 4.1159345
+      }
+    },
+    "unique_all_response_ids": 12358,
+    "reservation_breach_count": 0
+  },
+  "phase_costs": {
+    "planner_actual_standard_usd": 0.4186116,
+    "shared_policy_planning_actual_standard_usd": 0.3986816,
+    "diagnostic_control_research_only_standard_usd": 0.01993,
+    "planner_response_seconds": {
+      "0": 3.8075101350000295,
+      "25": 8.037442685999963,
+      "50": 9.149099630000023,
+      "75": 10.102515340000082,
+      "90": 11.084254197200005,
+      "95": 11.626361909799982,
+      "100": 28.740253967000058
+    },
+    "virtual_standalone_policy_sums_are_not_actual_billing": true
+  },
+  "budget": {
+    "budget_assumptions_valid": true,
+    "budget_nano_usd": 8000000000,
+    "conservative_committed_nano_usd": 4115934500,
+    "conservative_committed_usd": 4.1159345,
+    "conservative_limit_violation_observed": false,
+    "pending_reservations_nano_usd": 0,
+    "requests_admitted": 12358,
+    "reservation_breach_count": 0,
+    "standard_usage_estimate_nano_usd": 3883988700,
+    "standard_usage_estimate_usd": 3.8839887,
+    "stop_reason": null,
+    "unknown_charge_count": 0
+  },
+  "planning": {
+    "statuses": {
+      "COMPLETE": 512
+    },
+    "responses": 613,
+    "noncompleted": 0,
+    "noncompleted_rate": 0.0,
+    "policy_responses": 583,
+    "policy_noncompleted": 0,
+    "policy_noncompleted_rate": 0.0,
+    "control_responses": 30,
+    "control_noncompleted": 0,
+    "control_noncompleted_rate": 0.0,
+    "actual_usage": {
+      "input_tokens": 341981,
+      "output_tokens": 768827,
+      "total_tokens": 1110808
+    },
+    "adopted_nonempty": 170,
+    "adopted_from": {
+      "fallback_unproved": 40,
+      "abstain_initial": 291,
+      "initial": 150,
+      "feedback": 20,
+      "abstain_feedback": 11
+    },
+    "logical_call_counts": {
+      "2": 71,
+      "1": 441
+    },
+    "by_phase": {
+      "initial": {
+        "responses": 512,
+        "categories": {
+          "nonempty-certified": 150,
+          "nonempty-uncertified": 71,
+          "abstain": 291,
+          "invalid": 0,
+          "noncompleted": 0
+        }
+      },
+      "feedback": {
+        "responses": 71,
+        "categories": {
+          "nonempty-certified": 20,
+          "nonempty-uncertified": 40,
+          "abstain": 11,
+          "invalid": 0,
+          "noncompleted": 0
+        }
+      },
+      "control": {
+        "responses": 30,
+        "categories": {
+          "nonempty-certified": 3,
+          "nonempty-uncertified": 18,
+          "abstain": 9,
+          "invalid": 0,
+          "noncompleted": 0
+        }
+      }
+    },
+    "by_stratum": {
+      "k1": {
+        "cases": 258,
+        "adopted_nonempty": 115,
+        "by_phase": {
+          "initial": {
+            "responses": 258,
+            "categories": {
+              "nonempty-certified": 104,
+              "nonempty-uncertified": 22,
+              "abstain": 132,
+              "invalid": 0,
+              "noncompleted": 0
+            }
+          },
+          "feedback": {
+            "responses": 22,
+            "categories": {
+              "nonempty-certified": 11,
+              "nonempty-uncertified": 8,
+              "abstain": 3,
+              "invalid": 0,
+              "noncompleted": 0
+            }
+          },
+          "control": {
+            "responses": 13,
+            "categories": {
+              "nonempty-certified": 2,
+              "nonempty-uncertified": 4,
+              "abstain": 7,
+              "invalid": 0,
+              "noncompleted": 0
+            }
+          }
+        }
+      },
+      "k2": {
+        "cases": 254,
+        "adopted_nonempty": 55,
+        "by_phase": {
+          "initial": {
+            "responses": 254,
+            "categories": {
+              "nonempty-certified": 46,
+              "nonempty-uncertified": 49,
+              "abstain": 159,
+              "invalid": 0,
+              "noncompleted": 0
+            }
+          },
+          "feedback": {
+            "responses": 49,
+            "categories": {
+              "nonempty-certified": 9,
+              "nonempty-uncertified": 32,
+              "abstain": 8,
+              "invalid": 0,
+              "noncompleted": 0
+            }
+          },
+          "control": {
+            "responses": 17,
+            "categories": {
+              "nonempty-certified": 1,
+              "nonempty-uncertified": 14,
+              "abstain": 2,
+              "invalid": 0,
+              "noncompleted": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "all": {
+      "F": {
+        "assigned": 512,
+        "statuses": {
+          "PASS": 443,
+          "FAIL": 69
+        },
+        "executor_responses": 3927,
+        "executor_usage": {
+          "input_tokens": 2751584,
+          "output_tokens": 1788868,
+          "total_tokens": 4540452
+        },
+        "noncompleted": 0,
+        "parse_invalid": 17,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.004329004329004329,
+        "gate_blocks": 0,
+        "waived_trials": 0,
+        "failed_allocations": 11,
+        "releases": 4,
+        "invalid_actions": 17,
+        "ticks_used": 3856,
+        "stage_first": 0,
+        "goal_nonempty_trials": 0,
+        "failure_reasons": {
+          "tick_limit": 69
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 2751584,
+          "output_tokens": 1788868,
+          "total_tokens": 4540452
+        },
+        "standalone_policy_standard_usd": 1.1695924,
+        "standalone_policy_logical_calls": 3927,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 8.0,
+        "median_standalone_policy_tokens": 8859.0
+      },
+      "A": {
+        "assigned": 512,
+        "statuses": {
+          "PASS": 465,
+          "FAIL": 47
+        },
+        "executor_responses": 3900,
+        "executor_usage": {
+          "input_tokens": 3084383,
+          "output_tokens": 1653563,
+          "total_tokens": 4737946
+        },
+        "noncompleted": 0,
+        "parse_invalid": 14,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.0035897435897435897,
+        "gate_blocks": 0,
+        "waived_trials": 1,
+        "failed_allocations": 10,
+        "releases": 3,
+        "invalid_actions": 18,
+        "ticks_used": 3849,
+        "stage_first": 157,
+        "goal_nonempty_trials": 170,
+        "failure_reasons": {
+          "tick_limit": 46,
+          "call_limit": 1
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 3408154,
+          "output_tokens": 2386172,
+          "total_tokens": 5794326
+        },
+        "standalone_policy_standard_usd": 1.5339014,
+        "standalone_policy_logical_calls": 4483,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 9.0,
+        "median_standalone_policy_tokens": 11230.0
+      },
+      "B": {
+        "assigned": 512,
+        "statuses": {
+          "PASS": 453,
+          "FAIL": 59
+        },
+        "executor_responses": 3918,
+        "executor_usage": {
+          "input_tokens": 3099884,
+          "output_tokens": 1701153,
+          "total_tokens": 4801037
+        },
+        "noncompleted": 0,
+        "parse_invalid": 12,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.0030627871362940277,
+        "gate_blocks": 16,
+        "waived_trials": 1,
+        "failed_allocations": 12,
+        "releases": 3,
+        "invalid_actions": 13,
+        "ticks_used": 3846,
+        "stage_first": 169,
+        "goal_nonempty_trials": 170,
+        "failure_reasons": {
+          "tick_limit": 58,
+          "call_limit": 1
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 3423655,
+          "output_tokens": 2433762,
+          "total_tokens": 5857417
+        },
+        "standalone_policy_standard_usd": 1.5592465,
+        "standalone_policy_logical_calls": 4501,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 9.0,
+        "median_standalone_policy_tokens": 11400.0
+      }
+    },
+    "k1": {
+      "F": {
+        "assigned": 258,
+        "statuses": {
+          "PASS": 236,
+          "FAIL": 22
+        },
+        "executor_responses": 1934,
+        "executor_usage": {
+          "input_tokens": 1353484,
+          "output_tokens": 829657,
+          "total_tokens": 2183141
+        },
+        "noncompleted": 0,
+        "parse_invalid": 8,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.004136504653567736,
+        "gate_blocks": 0,
+        "waived_trials": 0,
+        "failed_allocations": 5,
+        "releases": 1,
+        "invalid_actions": 8,
+        "ticks_used": 1910,
+        "stage_first": 0,
+        "goal_nonempty_trials": 0,
+        "failure_reasons": {
+          "tick_limit": 22
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 1353484,
+          "output_tokens": 829657,
+          "total_tokens": 2183141
+        },
+        "standalone_policy_standard_usd": 0.5501769,
+        "standalone_policy_logical_calls": 1934,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 8.0,
+        "median_standalone_policy_tokens": 8307.5
+      },
+      "A": {
+        "assigned": 258,
+        "statuses": {
+          "PASS": 240,
+          "FAIL": 18
+        },
+        "executor_responses": 1933,
+        "executor_usage": {
+          "input_tokens": 1543349,
+          "output_tokens": 761490,
+          "total_tokens": 2304839
+        },
+        "noncompleted": 0,
+        "parse_invalid": 8,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.004138644593895499,
+        "gate_blocks": 0,
+        "waived_trials": 1,
+        "failed_allocations": 4,
+        "releases": 2,
+        "invalid_actions": 9,
+        "ticks_used": 1912,
+        "stage_first": 106,
+        "goal_nonempty_trials": 115,
+        "failure_reasons": {
+          "tick_limit": 18
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 1698317,
+          "output_tokens": 1110549,
+          "total_tokens": 2808866
+        },
+        "standalone_policy_standard_usd": 0.7251062,
+        "standalone_policy_logical_calls": 2213,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 9.0,
+        "median_standalone_policy_tokens": 10707.5
+      },
+      "B": {
+        "assigned": 258,
+        "statuses": {
+          "PASS": 238,
+          "FAIL": 20
+        },
+        "executor_responses": 1946,
+        "executor_usage": {
+          "input_tokens": 1554692,
+          "output_tokens": 774465,
+          "total_tokens": 2329157
+        },
+        "noncompleted": 0,
+        "parse_invalid": 5,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.0025693730729701952,
+        "gate_blocks": 14,
+        "waived_trials": 1,
+        "failed_allocations": 4,
+        "releases": 1,
+        "invalid_actions": 6,
+        "ticks_used": 1911,
+        "stage_first": 114,
+        "goal_nonempty_trials": 115,
+        "failure_reasons": {
+          "tick_limit": 20
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 1709660,
+          "output_tokens": 1123524,
+          "total_tokens": 2833184
+        },
+        "standalone_policy_standard_usd": 0.732728,
+        "standalone_policy_logical_calls": 2226,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 9.0,
+        "median_standalone_policy_tokens": 10811.0
+      }
+    },
+    "k2": {
+      "F": {
+        "assigned": 254,
+        "statuses": {
+          "PASS": 207,
+          "FAIL": 47
+        },
+        "executor_responses": 1993,
+        "executor_usage": {
+          "input_tokens": 1398100,
+          "output_tokens": 959211,
+          "total_tokens": 2357311
+        },
+        "noncompleted": 0,
+        "parse_invalid": 9,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.004515805318615153,
+        "gate_blocks": 0,
+        "waived_trials": 0,
+        "failed_allocations": 6,
+        "releases": 3,
+        "invalid_actions": 9,
+        "ticks_used": 1946,
+        "stage_first": 0,
+        "goal_nonempty_trials": 0,
+        "failure_reasons": {
+          "tick_limit": 47
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 1398100,
+          "output_tokens": 959211,
+          "total_tokens": 2357311
+        },
+        "standalone_policy_standard_usd": 0.6194155,
+        "standalone_policy_logical_calls": 1993,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 8.0,
+        "median_standalone_policy_tokens": 9239.5
+      },
+      "A": {
+        "assigned": 254,
+        "statuses": {
+          "PASS": 225,
+          "FAIL": 29
+        },
+        "executor_responses": 1967,
+        "executor_usage": {
+          "input_tokens": 1541034,
+          "output_tokens": 892073,
+          "total_tokens": 2433107
+        },
+        "noncompleted": 0,
+        "parse_invalid": 6,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.003050330452465684,
+        "gate_blocks": 0,
+        "waived_trials": 0,
+        "failed_allocations": 6,
+        "releases": 1,
+        "invalid_actions": 9,
+        "ticks_used": 1937,
+        "stage_first": 51,
+        "goal_nonempty_trials": 55,
+        "failure_reasons": {
+          "tick_limit": 28,
+          "call_limit": 1
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 1709837,
+          "output_tokens": 1275623,
+          "total_tokens": 2985460
+        },
+        "standalone_policy_standard_usd": 0.8087952,
+        "standalone_policy_logical_calls": 2270,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 9.0,
+        "median_standalone_policy_tokens": 11629.0
+      },
+      "B": {
+        "assigned": 254,
+        "statuses": {
+          "PASS": 215,
+          "FAIL": 39
+        },
+        "executor_responses": 1972,
+        "executor_usage": {
+          "input_tokens": 1545192,
+          "output_tokens": 926688,
+          "total_tokens": 2471880
+        },
+        "noncompleted": 0,
+        "parse_invalid": 7,
+        "noncompleted_rate": 0.0,
+        "parse_invalid_rate": 0.0035496957403651115,
+        "gate_blocks": 2,
+        "waived_trials": 0,
+        "failed_allocations": 8,
+        "releases": 2,
+        "invalid_actions": 7,
+        "ticks_used": 1935,
+        "stage_first": 55,
+        "goal_nonempty_trials": 55,
+        "failure_reasons": {
+          "tick_limit": 38,
+          "call_limit": 1
+        },
+        "standalone_policy_usage": {
+          "input_tokens": 1713995,
+          "output_tokens": 1310238,
+          "total_tokens": 3024233
+        },
+        "standalone_policy_standard_usd": 0.8265185,
+        "standalone_policy_logical_calls": 2275,
+        "median_executor_calls": 8.0,
+        "median_standalone_policy_calls": 9.0,
+        "median_standalone_policy_tokens": 11838.5
+      }
+    }
+  },
+  "paired": {
+    "all": {
+      "B-A": {
+        "win": 35,
+        "loss": 47,
+        "tie": 430,
+        "unknown": 0,
+        "gain": -0.0234375,
+        "one_sided_exact_p": 0.9246623961868481,
+        "conservative_interval": [
+          -0.08491644062314876,
+          0.038508695994622186
+        ]
+      },
+      "B-F": {
+        "win": 53,
+        "loss": 43,
+        "tie": 416,
+        "unknown": 0,
+        "gain": 0.01953125,
+        "one_sided_exact_p": 0.17919881609581315,
+        "conservative_interval": [
+          -0.04683534038815676,
+          0.08551751158569323
+        ]
+      },
+      "A-F": {
+        "win": 54,
+        "loss": 32,
+        "tie": 426,
+        "unknown": 0,
+        "gain": 0.04296875,
+        "one_sided_exact_p": 0.01149129595357852,
+        "conservative_interval": [
+          -0.02005950461723756,
+          0.10514433295525137
+        ]
+      }
+    },
+    "k1": {
+      "B-A": {
+        "win": 13,
+        "loss": 15,
+        "tie": 230,
+        "unknown": 0,
+        "gain": -0.007751937984496124,
+        "one_sided_exact_p": 0.7142059057950974,
+        "conservative_interval": [
+          -0.08225807372131605,
+          0.06710344554324674
+        ]
+      },
+      "B-F": {
+        "win": 17,
+        "loss": 15,
+        "tie": 226,
+        "unknown": 0,
+        "gain": 0.007751937984496124,
+        "one_sided_exact_p": 0.4300250329542905,
+        "conservative_interval": [
+          -0.07153933106903496,
+          0.0867066196505872
+        ]
+      },
+      "A-F": {
+        "win": 19,
+        "loss": 15,
+        "tie": 224,
+        "unknown": 0,
+        "gain": 0.015503875968992248,
+        "one_sided_exact_p": 0.30379568063654006,
+        "conservative_interval": [
+          -0.06593867981156895,
+          0.09628277381607359
+        ]
+      }
+    },
+    "k2": {
+      "B-A": {
+        "win": 22,
+        "loss": 32,
+        "tie": 200,
+        "unknown": 0,
+        "gain": -0.03937007874015748,
+        "one_sided_exact_p": 0.9331628823179474,
+        "conservative_interval": [
+          -0.13843476591941417,
+          0.0612607539426414
+        ]
+      },
+      "B-F": {
+        "win": 36,
+        "loss": 28,
+        "tie": 190,
+        "unknown": 0,
+        "gain": 0.031496062992125984,
+        "one_sided_exact_p": 0.19086639739666886,
+        "conservative_interval": [
+          -0.07646843304241349,
+          0.13823627012904927
+        ]
+      },
+      "A-F": {
+        "win": 35,
+        "loss": 17,
+        "tie": 202,
+        "unknown": 0,
+        "gain": 0.07086614173228346,
+        "one_sided_exact_p": 0.008766617649542452,
+        "conservative_interval": [
+          -0.02758248009678209,
+          0.16646424346480573
+        ]
+      }
+    }
+  },
+  "primary": {
+    "decision": "FAIL",
+    "complete": true,
+    "quality_gate": true,
+    "executor_quality_gate": true,
+    "planner_quality_gate": true,
+    "budget_assumptions_valid": true,
+    "contrasts": {
+      "B-A": {
+        "decision": "FAIL",
+        "contrast": {
+          "win": 35,
+          "loss": 47,
+          "tie": 430,
+          "unknown": 0,
+          "gain": -0.0234375,
+          "one_sided_exact_p": 0.9246623961868481,
+          "conservative_interval": [
+            -0.08491644062314876,
+            0.038508695994622186
+          ]
+        }
+      },
+      "B-F": {
+        "decision": "UNCERTAIN",
+        "contrast": {
+          "win": 53,
+          "loss": 43,
+          "tie": 416,
+          "unknown": 0,
+          "gain": 0.01953125,
+          "one_sided_exact_p": 0.17919881609581315,
+          "conservative_interval": [
+            -0.04683534038815676,
+            0.08551751158569323
+          ]
+        }
+      }
+    },
+    "scope": "fixed public-task mixture, Luna low and protocol only; observed-gain and exact-test rules do not prove the true benefit is at least five percentage points"
+  },
+  "revision_diagnostic": {
+    "all": {
+      "eligible_cases": 30,
+      "feedback_minus_control": {
+        "win": 9,
+        "loss": 2,
+        "tie": 19,
+        "unknown": 0,
+        "gain": 0.23333333333333334,
+        "one_sided_exact_p": 0.03271484375,
+        "conservative_interval": [
+          -0.1488939158356464,
+          0.5390774205310487
+        ]
+      },
+      "interpretation": "secondary conditional comparison; certification is nonempty value_count 32, not abstention; no control plan is adopted"
+    },
+    "k1": {
+      "eligible_cases": 13,
+      "feedback_minus_control": {
+        "win": 5,
+        "loss": 1,
+        "tie": 7,
+        "unknown": 0,
+        "gain": 0.3076923076923077,
+        "one_sided_exact_p": 0.109375,
+        "conservative_interval": [
+          -0.33844215835966135,
+          0.7456525156413153
+        ]
+      },
+      "interpretation": "secondary conditional comparison; certification is nonempty value_count 32, not abstention; no control plan is adopted"
+    },
+    "k2": {
+      "eligible_cases": 17,
+      "feedback_minus_control": {
+        "win": 4,
+        "loss": 1,
+        "tie": 12,
+        "unknown": 0,
+        "gain": 0.17647058823529413,
+        "one_sided_exact_p": 0.1875,
+        "conservative_interval": [
+          -0.30779459989398517,
+          0.5635321830819424
+        ]
+      },
+      "interpretation": "secondary conditional comparison; certification is nonempty value_count 32, not abstention; no control plan is adopted"
+    }
+  },
+  "revision_details": {
+    "all": {
+      "feedback_category_by_control_category": {
+        "nonempty-uncertified / nonempty-uncertified": 11,
+        "nonempty-certified / nonempty-uncertified": 5,
+        "nonempty-certified / abstain": 4,
+        "nonempty-uncertified / abstain": 3,
+        "abstain / nonempty-uncertified": 2,
+        "abstain / abstain": 2,
+        "nonempty-uncertified / nonempty-certified": 2,
+        "nonempty-certified / nonempty-certified": 1
+      },
+      "observed_revision_orders": {
+        "control/feedback": 20,
+        "feedback/control": 10
+      },
+      "nonempty_certification_and_abstention_separate": true
+    },
+    "k1": {
+      "feedback_category_by_control_category": {
+        "nonempty-uncertified / nonempty-uncertified": 2,
+        "nonempty-certified / nonempty-uncertified": 2,
+        "nonempty-uncertified / abstain": 2,
+        "abstain / abstain": 2,
+        "nonempty-certified / abstain": 3,
+        "nonempty-uncertified / nonempty-certified": 1,
+        "nonempty-certified / nonempty-certified": 1
+      },
+      "observed_revision_orders": {
+        "control/feedback": 9,
+        "feedback/control": 4
+      },
+      "nonempty_certification_and_abstention_separate": true
+    },
+    "k2": {
+      "feedback_category_by_control_category": {
+        "nonempty-uncertified / nonempty-uncertified": 9,
+        "nonempty-certified / abstain": 1,
+        "abstain / nonempty-uncertified": 2,
+        "nonempty-uncertified / abstain": 1,
+        "nonempty-certified / nonempty-uncertified": 3,
+        "nonempty-uncertified / nonempty-certified": 1
+      },
+      "observed_revision_orders": {
+        "control/feedback": 11,
+        "feedback/control": 6
+      },
+      "nonempty_certification_and_abstention_separate": true
+    }
+  },
+  "distributions": {
+    "all": {
+      "F": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 9.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 9.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_tokens": {
+          "0": 5666.0,
+          "25": 7751.5,
+          "50": 8859.0,
+          "75": 9768.5,
+          "90": 10758.7,
+          "95": 11368.25,
+          "100": 13949.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0011726,
+          "25": 0.0018964,
+          "50": 0.00223875,
+          "75": 0.0026039,
+          "90": 0.0030070599999999998,
+          "95": 0.0032796749999999997,
+          "100": 0.0044561
+        },
+        "request_seconds": {
+          "0": 0.5078824930001247,
+          "25": 2.0412426174998473,
+          "50": 3.3553290580002795,
+          "75": 5.060905909999747,
+          "90": 6.866500183599965,
+          "95": 8.072251018800214,
+          "100": 18.540746944000148
+        },
+        "success_rate_with_assigned_denominator": 0.865234375
+      },
+      "A": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 8.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 7.0,
+          "25": 8.0,
+          "50": 9.0,
+          "75": 9.0,
+          "90": 10.0,
+          "95": 10.0,
+          "100": 10.0
+        },
+        "policy_tokens": {
+          "0": 7915.0,
+          "25": 10172.0,
+          "50": 11230.0,
+          "75": 12304.25,
+          "90": 13410.0,
+          "95": 14233.7,
+          "100": 15912.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0017579,
+          "25": 0.00252905,
+          "50": 0.0029415500000000002,
+          "75": 0.003356375,
+          "90": 0.003835250000000001,
+          "95": 0.004244115,
+          "100": 0.0050388
+        },
+        "request_seconds": {
+          "0": 0.6060877299996719,
+          "25": 1.7682826577501487,
+          "50": 3.0743765235001774,
+          "75": 4.792304229999672,
+          "90": 6.625740022699664,
+          "95": 7.842057354799976,
+          "100": 14.027944804999606
+        },
+        "success_rate_with_assigned_denominator": 0.908203125
+      },
+      "B": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 7.0,
+          "25": 8.0,
+          "50": 9.0,
+          "75": 9.0,
+          "90": 10.0,
+          "95": 10.0,
+          "100": 10.0
+        },
+        "policy_tokens": {
+          "0": 7630.0,
+          "25": 10272.5,
+          "50": 11400.0,
+          "75": 12404.25,
+          "90": 13718.200000000003,
+          "95": 14132.1,
+          "100": 16247.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0016154,
+          "25": 0.00255355,
+          "50": 0.0029983,
+          "75": 0.00345695,
+          "90": 0.003974699999999999,
+          "95": 0.00430443,
+          "100": 0.0051363
+        },
+        "request_seconds": {
+          "0": 0.605201692999799,
+          "25": 1.8488964504999217,
+          "50": 3.0611107144998186,
+          "75": 4.9280497282496185,
+          "90": 6.838615572800473,
+          "95": 7.959239466999905,
+          "100": 16.06476063500031
+        },
+        "success_rate_with_assigned_denominator": 0.884765625
+      }
+    },
+    "k1": {
+      "F": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_tokens": {
+          "0": 5666.0,
+          "25": 7419.75,
+          "50": 8307.5,
+          "75": 9345.5,
+          "90": 10325.6,
+          "95": 10907.75,
+          "100": 13217.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0011726,
+          "25": 0.001740025,
+          "50": 0.0020734,
+          "75": 0.002461375,
+          "90": 0.0027849700000000003,
+          "95": 0.003026129999999998,
+          "100": 0.0040649
+        },
+        "request_seconds": {
+          "0": 0.6252774500001124,
+          "25": 1.9785140759998967,
+          "50": 3.1822437915000137,
+          "75": 4.745576472499749,
+          "90": 6.417307951399744,
+          "95": 7.628052058849879,
+          "100": 18.540746944000148
+        },
+        "success_rate_with_assigned_denominator": 0.9147286821705426
+      },
+      "A": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 8.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 7.0,
+          "25": 8.0,
+          "50": 9.0,
+          "75": 9.0,
+          "90": 9.0,
+          "95": 10.0,
+          "100": 10.0
+        },
+        "policy_tokens": {
+          "0": 7915.0,
+          "25": 9777.25,
+          "50": 10707.5,
+          "75": 11829.25,
+          "90": 12684.4,
+          "95": 13415.8,
+          "100": 15298.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0017579,
+          "25": 0.0023942,
+          "50": 0.00271215,
+          "75": 0.0031461749999999998,
+          "90": 0.0035360400000000003,
+          "95": 0.0038396249999999997,
+          "100": 0.0049698
+        },
+        "request_seconds": {
+          "0": 0.6060877299996719,
+          "25": 1.7281594570004017,
+          "50": 2.845305544000439,
+          "75": 4.3232153949998064,
+          "90": 6.095158663399979,
+          "95": 7.219113429800107,
+          "100": 13.343917983999745
+        },
+        "success_rate_with_assigned_denominator": 0.9302325581395349
+      },
+      "B": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 7.0,
+          "25": 8.0,
+          "50": 9.0,
+          "75": 9.0,
+          "90": 9.0,
+          "95": 10.0,
+          "100": 10.0
+        },
+        "policy_tokens": {
+          "0": 7630.0,
+          "25": 9937.0,
+          "50": 10811.0,
+          "75": 11796.0,
+          "90": 12756.5,
+          "95": 13791.599999999999,
+          "100": 16097.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0016154,
+          "25": 0.002425725,
+          "50": 0.00275405,
+          "75": 0.00315105,
+          "90": 0.0035871300000000004,
+          "95": 0.00401129,
+          "100": 0.0051317
+        },
+        "request_seconds": {
+          "0": 0.6336350009999023,
+          "25": 1.7147965482500922,
+          "50": 2.8540552364997893,
+          "75": 4.346482401250228,
+          "90": 6.312936154499766,
+          "95": 7.4800482732498494,
+          "100": 16.06476063500031
+        },
+        "success_rate_with_assigned_denominator": 0.9224806201550387
+      }
+    },
+    "k2": {
+      "F": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 9.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 9.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_tokens": {
+          "0": 5847.0,
+          "25": 8322.0,
+          "50": 9239.5,
+          "75": 10106.25,
+          "90": 11186.900000000001,
+          "95": 11753.1,
+          "100": 13949.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0012631,
+          "25": 0.0020961,
+          "50": 0.0023736,
+          "75": 0.002728725,
+          "90": 0.0031328500000000004,
+          "95": 0.0034489999999999994,
+          "100": 0.0044561
+        },
+        "request_seconds": {
+          "0": 0.5078824930001247,
+          "25": 2.1069449960000384,
+          "50": 3.5432573739999498,
+          "75": 5.458036617000289,
+          "90": 7.1954836771998085,
+          "95": 8.412968259400255,
+          "100": 13.77914841799975
+        },
+        "success_rate_with_assigned_denominator": 0.8149606299212598
+      },
+      "A": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 7.0,
+          "25": 9.0,
+          "50": 9.0,
+          "75": 9.0,
+          "90": 10.0,
+          "95": 10.0,
+          "100": 10.0
+        },
+        "policy_tokens": {
+          "0": 8479.0,
+          "25": 10752.25,
+          "50": 11629.0,
+          "75": 12634.75,
+          "90": 13838.800000000001,
+          "95": 14428.35,
+          "100": 15912.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0017969,
+          "25": 0.00277595,
+          "50": 0.00312155,
+          "75": 0.0035632249999999997,
+          "90": 0.004097090000000001,
+          "95": 0.0044037,
+          "100": 0.0050388
+        },
+        "request_seconds": {
+          "0": 0.6288601000001108,
+          "25": 1.812808714500079,
+          "50": 3.309773621000204,
+          "75": 5.1752055235001535,
+          "90": 7.1677913210000055,
+          "95": 8.151324624400056,
+          "100": 14.027944804999606
+        },
+        "success_rate_with_assigned_denominator": 0.8858267716535433
+      },
+      "B": {
+        "executor_calls": {
+          "0": 6.0,
+          "25": 7.0,
+          "50": 8.0,
+          "75": 8.0,
+          "90": 8.0,
+          "95": 9.0,
+          "100": 9.0
+        },
+        "policy_calls": {
+          "0": 7.0,
+          "25": 9.0,
+          "50": 9.0,
+          "75": 9.0,
+          "90": 10.0,
+          "95": 10.0,
+          "100": 10.0
+        },
+        "policy_tokens": {
+          "0": 8635.0,
+          "25": 10713.25,
+          "50": 11838.5,
+          "75": 13178.75,
+          "90": 13977.5,
+          "95": 14613.9,
+          "100": 16247.0
+        },
+        "policy_standard_usd": {
+          "0": 0.0017839,
+          "25": 0.0027768750000000003,
+          "50": 0.00323385,
+          "75": 0.0037155749999999996,
+          "90": 0.00408299,
+          "95": 0.004455665,
+          "100": 0.0051363
+        },
+        "request_seconds": {
+          "0": 0.605201692999799,
+          "25": 1.959280335250014,
+          "50": 3.3499731660001544,
+          "75": 5.442768783499901,
+          "90": 7.1846014993000615,
+          "95": 8.231680338100546,
+          "100": 13.24929034700017
+        },
+        "success_rate_with_assigned_denominator": 0.8464566929133859
+      }
+    }
+  },
+  "intervention_count": 18,
+  "failed_trials_oracle_analyzed": 175,
+  "oracle_scope": "Existential true-cost full-information root completion under the actual recorded controller and finite budgets; not an implementable hidden-information strategy or a model guarantee.",
+  "limitations": [
+    "The task population is the prespecified synthetic two-stratum mixture with previous 280 public tables excluded, not arbitrary tasks or broader model families.",
+    "The method combines model proposals, an external public certificate, one diagnostic revision, and selective enforcement; success does not isolate unconstrained model goal generation.",
+    "PASS combines observed >=5pp with a test against zero; it does not establish a population benefit >=5pp.",
+    "The simultaneous primary intervals assume independent sampled task pairs and stable sampling of the specified API policies; provider temporal dependence is not measured.",
+    "Goal adoption is selected by the prespecified certificate, but all 512 cases remain in the primary analysis; certified-only subgroups are descriptive.",
+    "Unique response identities, CRC/hash and independent replay verify saved evidence consistency; they do not cryptographically authenticate provider responses or invoices.",
+    "Price estimates are not account balance or settled billing. The saved records lack a full timestamped concurrent reservation-admission ledger.",
+    "Conditional revision-control comparisons are secondary; abstention is not counted as successful nonempty goal repair.",
+    "MOCK_ONLY data verify apparatus only and must not be cited as LLM performance."
+  ]
+}

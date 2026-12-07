@@ -1,0 +1,148 @@
+{
+  "evidence_type": "SAVED_API_EVIDENCE",
+  "new_model_calls": 0,
+  "files": [
+    {
+      "file": "01_primary.pdf",
+      "bytes": 28456,
+      "sha256": "dfc5f724f5255ea20c863fc8d10c0b7860789f5f1b320db2dfe4d2ee3cd5a825"
+    },
+    {
+      "file": "01_primary.png",
+      "bytes": 151012,
+      "sha256": "e1ca58d33912054a6a196778be8275c9927e6607a4f74fdbabfa9401ab079022"
+    },
+    {
+      "file": "02_goal_generation.pdf",
+      "bytes": 28110,
+      "sha256": "3022a0a217221e493593669307021233c62d3cffb7b284c15329c3aa80ab16f7"
+    },
+    {
+      "file": "02_goal_generation.png",
+      "bytes": 204540,
+      "sha256": "40b5949e6f53d44872d071e85dc29b0ee008a109234d081ba65272fdf9321967"
+    },
+    {
+      "file": "03_costs.pdf",
+      "bytes": 27140,
+      "sha256": "388444e83bf357d992edcccaaafa9585551df3cc3a9f10bd1e621fa8f4cbfc13"
+    },
+    {
+      "file": "03_costs.png",
+      "bytes": 180452,
+      "sha256": "804c8841c7e48fb153a1fbf4dbf5207e8bf99995d778108c3fc04932fa05938b"
+    },
+    {
+      "file": "04_mechanism.pdf",
+      "bytes": 27194,
+      "sha256": "84d87963cf0b59ab4dac180674b3e13e3888c3d2299eb5625f974b3e5e624f6e"
+    },
+    {
+      "file": "04_mechanism.png",
+      "bytes": 138641,
+      "sha256": "b6375a436fd150bf6badf42ab191382934a37405b410c5e47b9d9b4caa957f48"
+    },
+    {
+      "file": "cases.csv",
+      "bytes": 117899,
+      "sha256": "9e531ee830729daee7275683997ebf4fe3d74a16e6d45e4d2ede1b2f0152eda6"
+    },
+    {
+      "file": "comparisons.csv",
+      "bytes": 1334,
+      "sha256": "5dc25bc0b727c906c9c69f1948d21b5a9bbcf7b4a8bff87ae1f8e6e007255ef3"
+    },
+    {
+      "file": "failure_analysis.csv",
+      "bytes": 60717,
+      "sha256": "7f41e82c2a3e6692d9f02b27882ab38a921741f75e2372bc29e26558bae476d9"
+    },
+    {
+      "file": "generation.csv",
+      "bytes": 3587,
+      "sha256": "1d9c37be6ddfd30195ee97a1ed068f0490425ba9a56f30af3d6c8b888cde83f1"
+    },
+    {
+      "file": "generation_execution.csv",
+      "bytes": 1178,
+      "sha256": "eac65e53b0e364ad8d1d4624095fb4b53a66d7e7f9e38fdbc6c6539f18ff3f08"
+    },
+    {
+      "file": "groups.csv",
+      "bytes": 3599,
+      "sha256": "4c9423526d4c327527d727f5ff9696e17f2f567157cfc2bd21a91797f55afc4f"
+    },
+    {
+      "file": "interventions.csv",
+      "bytes": 2123,
+      "sha256": "208bef48f9ec97e77c5f234c5e0ec77462b069ab2c08c7654f34facd6c701d60"
+    },
+    {
+      "file": "planner_events.csv",
+      "bytes": 120047,
+      "sha256": "0a2a0720b235d69052315136a2f8d424ebaaa3fb85595d128b2515cfed91afa2"
+    },
+    {
+      "file": "prior_results.csv",
+      "bytes": 4058,
+      "sha256": "83e9d0fcc71e0356179710c117f70d9e2cb9291e266fc3ab9d668c6e9c2e9300"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 3928,
+      "sha256": "ab7cbce651460c5b225ca8d7149b405757bc9ef0a242e2aae93d489722752ced"
+    },
+    {
+      "file": "report_data.json",
+      "bytes": 59963,
+      "sha256": "39f1ffd1d388e90849adfd395e007177914933626c04301191ca475a95ec2a16"
+    },
+    {
+      "file": "report_ja.md",
+      "bytes": 28340,
+      "sha256": "7f1d65eaf9388cc7709c2b904db0e78811857cdd0e9544cad019583615781560"
+    },
+    {
+      "file": "requests.csv",
+      "bytes": 2828835,
+      "sha256": "56597da6067018903abbd52ba3a9ac986fa2b44a7cf7fe18dbe8f770012cdd35"
+    },
+    {
+      "file": "revision_diagnostic.csv",
+      "bytes": 562,
+      "sha256": "4208d26dd32e2d5128815327df95e94eff3ebb584eb16dd0b544cc6e017b5311"
+    },
+    {
+      "file": "revision_matrix.csv",
+      "bytes": 1299,
+      "sha256": "af37913f60497768b28f26ffdeee79872f4b3ab4ceadbde9116d36101988eef0"
+    },
+    {
+      "file": "trials.csv",
+      "bytes": 372510,
+      "sha256": "37d21a2fe858970b50e17494fd3ac3324eac514039222427fc1c519bdda072e0"
+    }
+  ],
+  "csv_rows": {
+    "cases": 512,
+    "trials": 1536,
+    "requests": 12358,
+    "planner_events": 613,
+    "groups": 9,
+    "comparisons": 9,
+    "generation": 45,
+    "revision_diagnostic": 3,
+    "revision_matrix": 21,
+    "generation_execution": 12,
+    "failure_analysis": 175,
+    "interventions": 18,
+    "prior_results": 28
+  },
+  "figure_pairs": [
+    "01_primary",
+    "02_goal_generation",
+    "03_costs",
+    "04_mechanism"
+  ],
+  "note": "manifest excludes its own hash; CSV historical rows retain their separate evidence label"
+}

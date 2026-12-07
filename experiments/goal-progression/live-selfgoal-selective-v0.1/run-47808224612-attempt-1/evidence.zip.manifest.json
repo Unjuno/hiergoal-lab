@@ -1,0 +1,20 @@
+{
+  "format": "hiergoal-binary-archive-v1",
+  "logical_filename": "evidence.zip",
+  "bytes": 120322944,
+  "sha256": "986a6bf4881c5070c023e0d5d1272da4c45575ff7403265a19671a93413dd387",
+  "zip_crc": "PASS",
+  "part_limit_bytes": 83886080,
+  "parts": [
+    {
+      "name": "evidence.zip.part-00001",
+      "bytes": 83886080,
+      "sha256": "402c91580843b6c113e41d33dde1bcb44bc8bb270fa29b06301d0b1fab04f772"
+    },
+    {
+      "name": "evidence.zip.part-00002",
+      "bytes": 36436864,
+      "sha256": "431ebd94ef9f0b96128913bdcf83809886b9de8f6bc0a3ae20cb6bcfb918bdcd"
+    }
+  ]
+}

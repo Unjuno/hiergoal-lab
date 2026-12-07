@@ -1,0 +1,13 @@
+﻿evidence_type,arm,adopted_from,cases,pass,fail,uncertain,not_run,success_pct,causal_interpretation
+SAVED_API_EVIDENCE,A,initial,150,141,9,0,0,94.0,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,A,feedback,20,19,1,0,0,95.0,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,A,abstain_initial,291,256,35,0,0,87.97250859106529,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,A,abstain_feedback,11,11,0,0,0,100.0,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,A,fallback_unproved,40,38,2,0,0,95.0,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,A,unavailable,0,0,0,0,0,,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,B,initial,150,145,5,0,0,96.66666666666667,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,B,feedback,20,20,0,0,0,100.0,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,B,abstain_initial,291,243,48,0,0,83.50515463917526,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,B,abstain_feedback,11,10,1,0,0,90.9090909090909,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,B,fallback_unproved,40,35,5,0,0,87.5,not_identified_selected_subgroup
+SAVED_API_EVIDENCE,B,unavailable,0,0,0,0,0,,not_identified_selected_subgroup

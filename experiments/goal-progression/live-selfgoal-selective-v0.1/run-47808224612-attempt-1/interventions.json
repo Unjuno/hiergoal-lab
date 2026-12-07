@@ -1,0 +1,380 @@
+[
+  {
+    "case": "selfgoal-494",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J4"
+    ]
+  },
+  {
+    "case": "selfgoal-317",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:A",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J2"
+    ]
+  },
+  {
+    "case": "selfgoal-340",
+    "stratum": "k1",
+    "arm": "A",
+    "event_index": 3,
+    "action": "allocate:J1:A",
+    "outcome": "allocate",
+    "waive": true,
+    "before_calls": 5,
+    "before_ticks": 6,
+    "after_calls": 4,
+    "after_ticks": 5,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 2,
+    "adopted_goal": [
+      "J1",
+      "J3"
+    ]
+  },
+  {
+    "case": "selfgoal-074",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 2,
+    "action": "allocate:J1:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 7,
+    "before_ticks": 6,
+    "after_calls": 6,
+    "after_ticks": 6,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J2"
+    ]
+  },
+  {
+    "case": "selfgoal-026",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J2:B",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J2",
+      "J4"
+    ]
+  },
+  {
+    "case": "selfgoal-201",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J2:A",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J2",
+      "J5"
+    ]
+  },
+  {
+    "case": "selfgoal-442",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J3:B",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J3",
+      "J5"
+    ]
+  },
+  {
+    "case": "selfgoal-221",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J2",
+      "J3"
+    ]
+  },
+  {
+    "case": "selfgoal-375",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:B",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J2"
+    ]
+  },
+  {
+    "case": "selfgoal-106",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 2,
+    "action": "allocate:J1:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 7,
+    "before_ticks": 6,
+    "after_calls": 6,
+    "after_ticks": 6,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J4"
+    ]
+  },
+  {
+    "case": "selfgoal-106",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 3,
+    "action": "allocate:J1:C",
+    "outcome": "allocate",
+    "waive": true,
+    "before_calls": 6,
+    "before_ticks": 6,
+    "after_calls": 5,
+    "after_ticks": 5,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J4"
+    ]
+  },
+  {
+    "case": "selfgoal-339",
+    "stratum": "k2",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:B",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 7,
+    "before_ticks": 7,
+    "after_calls": 6,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 2,
+    "adopted_goal": [
+      "J1",
+      "J2"
+    ]
+  },
+  {
+    "case": "selfgoal-135",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J4:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J4",
+      "J5"
+    ]
+  },
+  {
+    "case": "selfgoal-093",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:A",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J3"
+    ]
+  },
+  {
+    "case": "selfgoal-265",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:B",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J2"
+    ]
+  },
+  {
+    "case": "selfgoal-039",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J2:A",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J2",
+      "J5"
+    ]
+  },
+  {
+    "case": "selfgoal-313",
+    "stratum": "k1",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J1:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J1",
+      "J4"
+    ]
+  },
+  {
+    "case": "selfgoal-367",
+    "stratum": "k2",
+    "arm": "B",
+    "event_index": 1,
+    "action": "allocate:J3:C",
+    "outcome": "gate_block",
+    "waive": false,
+    "before_calls": 8,
+    "before_ticks": 7,
+    "after_calls": 7,
+    "after_ticks": 7,
+    "unallocated": 5,
+    "unmet": 1,
+    "trial_status": "PASS",
+    "planning_calls_charged": 1,
+    "adopted_goal": [
+      "J3",
+      "J4"
+    ]
+  }
+]
