@@ -1,0 +1,39 @@
+{
+  "status": "DESIGN_CALCULATION_NOT_PERFORMANCE",
+  "n": 512,
+  "minimum_observed_gain": 0.05,
+  "one_sided_alpha_per_contrast": 0.025,
+  "assumptions": "IID paired multinomial outcomes and a fixed stable population; per-contrast calculation only.",
+  "rows": [
+    {
+      "population_difference": 0.05,
+      "discordant_probability": 0.1,
+      "per_contrast_power": 0.50222119397054
+    },
+    {
+      "population_difference": 0.05,
+      "discordant_probability": 0.2,
+      "per_contrast_power": 0.5032884157102729
+    },
+    {
+      "population_difference": 0.05,
+      "discordant_probability": 0.3,
+      "per_contrast_power": 0.49710309229191096
+    },
+    {
+      "population_difference": 0.1,
+      "discordant_probability": 0.1,
+      "per_contrast_power": 0.9999819978308386
+    },
+    {
+      "population_difference": 0.1,
+      "discordant_probability": 0.2,
+      "per_contrast_power": 0.9957013216011263
+    },
+    {
+      "population_difference": 0.1,
+      "discordant_probability": 0.3,
+      "per_contrast_power": 0.982314431614866
+    }
+  ]
+}

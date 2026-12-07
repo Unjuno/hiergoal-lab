@@ -415,7 +415,7 @@ def write_report(data,prior,provenance,out,plot_captions):
  if data['mock']:
   lines+=['**この文書・CSV・図の新データはすべて MOCK_ONLY。決定論的な疑似応答による装置確認であり、LLM の能力や新手法の有効性を示す証拠ではない。実 API の報告は新しい原 ZIP と独立監査から再生成する。**','']
  lines += [f"事前登録規則の総合判定は **{primary['decision']}**。全主要枠完了: **{primary['complete']}**、応答品質条件: **{primary['quality_gate']}**、予算前提: **{primary['budget_assumptions_valid']}**。判定と研究工程の完了は別であり、負結果・不確定結果を含めて固定計画を終える。",
-  '',f"初回の LLM 提案で非空 goal が公開認定を通過したのは **{initial['nonempty-certified']}/512 ({percent(initial['nonempty-certified'],512):.2f}%)**。診断 feedback 後に初めて採用されたのは **{adoption['feedback']}/512 ({percent(adoption['feedback'],512):.2f}%)**。両者を混ぜた最終非空採用は **{goal}/512**、空 goal は **{no_goal}/512**。空リストは辞退であり、認定成功に数えない。",
+  '',f"全512割当を分母にすると、初回の LLM 提案で非空 goal が公開認定を通過したのは **{initial['nonempty-certified']}/512 ({percent(initial['nonempty-certified'],512):.2f}%)**。診断 feedback 後に初めて採用されたのは **{adoption['feedback']}/512 ({percent(adoption['feedback'],512):.2f}%)**。両者を混ぜた最終非空採用は **{goal}/512**、最終 empty goal は **{no_goal}/512**。最終 empty goal には、モデルの辞退、未認定からの退避、計画未取得を含む。モデル自身が提出した空リストだけを辞退と分類し、いずれも非空の認定成功に数えない。",
   '', '評価対象は **LLM による有限語彙の観察 goal 提案＋公開情報による外部認定＋一度の診断修正＋選択的強制**。目標木一般の自律生成や、認定器なしの LLM 単独の能力を実証したとは解釈しない。',
   '',table(['群','内容','計画費用','最大論理 calls / 物理 ticks'],[
    ['F','root だけを与える自由実行','なし','10 / 8'],
@@ -488,14 +488,14 @@ def write_report(data,prior,provenance,out,plot_captions):
    ['論理予算 / 物理予算','各方法 10 calls / 8 ticks。tick は模擬操作資源で、秒ではない。'],
    ['provider HW / clock / internal batch','API から非公開・未観測。client の workers=8 を provider batch size と同一視しない。'],
    ['集計環境',f"Python {platform.python_version()}, NumPy {np.__version__}, SciPy {scipy.__version__}, Matplotlib {matplotlib.__version__}; plotting backend Agg"],
-   ['母集団','5 jobs × 2 profiles × 3 pools。全 32 世界が配置可能、無 inspect の固定配置の価値は 24/32 以下、必要 inspect 数は 1 または 2。'],
+   ['母集団','5 jobs × 2 profiles × 3 pools。全 32 世界が配置可能、無 inspect の固定配置の価値は 24/32 以下。inspect 対象を先に固定し、観測後に固定配置を選ぶ政策族で、全32世界に成功する最小 inspect 数は 1 または 2。任意の適応政策の最小必要数ではない。'],
    ['iid 抽出','各ケースごとに独立公平 coin で k1/k2 を選び、その層の表を棄却抽出。過去 280 表だけ除外。新 cohort 内の同一表は除外しない。'],
    ['実現した層・重複',f"k1={sampling['stratum_counts'].get('k1',0)}, k2={sampling['stratum_counts'].get('k2',0)}, cohort 内重複={sampling['within_cohort_duplicate_public_tables']}"],
    ['候補ログ',f"全 {sampling['candidates_replayed']} 候補の採否と棄却理由を独立に再計算。適格候補の省略なし。"]]),
   '', '停止上限は新しい要求の admission を止める条件であり、すでに送信済みの最大 8 要求の応答待ち・保存・監査はその後まで続き得る。会計は観測使用量で精算し、予約前提の超過時は主要判定を UNCERTAIN とする。',
   '', '### 7.1 統計式と変数表','',
   table(['記号','意味','SI 単位 / 次元','定義・範囲・前提','型'],[
-   ['n','有効な paired ケース数','1（件数）','主要解析で未知がなければ 512','非負整数スカラー'],
+   ['n','有効な paired ケース数','1（件数）','式を評価するときは正整数、主要完了時512。n=0または未知ありでは差・区間を計算しない','正整数スカラー（式の適用時）'],
    ['w, l, t','B のみ成功、相手のみ成功、同値の件数','1','w+l+t=n','非負整数スカラー'],
    ['δ̂','観測成功率差','1','(w−l)/n、表示は ×100 pp','実数スカラー'],
    ['q_w, q_l','母集団の勝・敗の確率','1','[0,1]、q_w+q_l≤1','確率'],
@@ -533,7 +533,7 @@ def write_report(data,prior,provenance,out,plot_captions):
   '', '## 10. 〈応用・転用例〉','',
   table(['関連分野','今回から転用できる設計','未解決の点'],[
    ['因果推論・実験計画','同じ計画を共有する A/B と、計画費込みの自由基準 F を分離し、介入機構と総合便益を切り分ける','API 時系列依存と自然課題への外挿'],
-   ['制約充足・形式検証','モデルが提出した有限の候補だけを公開情報で認定し、拒否前に成功政策の存在を検査する','巨大・連続・未完備モデルへの拡張'],
+   ['制約充足・形式検証','モデルが提出した有限の候補だけを公開情報で認定し、公開認定と残予算条件から初回割付前の限定状態で成功政策の存在を保証する','巨大・連続・未完備モデルへの拡張'],
    ['ソフトウェア信頼性・運用研究','生成失敗、実行失敗、予算停止を分けて保存し、実費と policy 比較費を別計上する','より現実的な tokens/遅延/失敗コストの共同制約']]),
   '', '## 11. 〈次に考える問い〉','', '観測された差を支配したのは、初回の有用な goal 生成率、診断修正の価値、拒否が発生する頻度、それとも計画が消費した実行資源のどれか。全ケース表と失敗境界を使って説明できるか。これは今回のデータからの解釈課題であり、追加の有料実験はこの計画に含めない。',
   '', '## ERROR CHECK','',
