@@ -1,0 +1,51 @@
+{
+  "schema": "selfgoal-archive-v1",
+  "status": "READY",
+  "repository": "Unjuno/hiergoal-lab",
+  "branch": "experiment/selfgoal-selective-v01",
+  "expected_before": "79a7cf2531458efcd97feefa18adf218415ac48a",
+  "source_commit": "fa3f21075acf31276fa0280d59340822d667a006",
+  "run_id": 47808224612,
+  "run_attempt": 1,
+  "directory": "experiments/goal-progression/live-selfgoal-selective-v0.1/run-47808224612-attempt-1",
+  "manifest_sha256": "af81e5095090953dbbda10bb6f0550a674fd6a56e8e0738b8e65b3ab2652c399",
+  "cases_sha256": "429565ee309e2f9ccb594f94b275d699b218f3ebb219d65786821da58b20df0d",
+  "candidate_ledger_sha256": "b737e457b343ca983cb2740fee22d90e47b50fb981e3a92abef3b24eb8dcbee3",
+  "slots_sha256": "55a90d0985ba66ca12e543cf7c86163f8ed8ac8e664f83f1840a38efe449b3a4",
+  "source_sha256": {
+    "experiments/goal-progression/selfgoal-analysis-v0.1/archive_and_publish.py": "c1a74e81c7f2c7be016500baa99565eb92a95d65d75c74f2712f48f54847c716",
+    "experiments/goal-progression/selfgoal-selective-v0.1/runner.py": "799953643ce585511b39fcfcfeccf4c48dce02884bdb55a3f69e36c964a335d8",
+    "experiments/goal-progression/selfgoal-selective-v0.1/independent_audit.py": "c9e375f12519df376186106b705d0563ee57b137cd97708e6b14a938e20f0aef",
+    "experiments/goal-progression/selfgoal-analysis-v0.1/build_report.py": "411847231b79caf7397091b27cf934b8de1c9dc480b03b60401923e5f92016bb",
+    "experiments/goal-progression/selfgoal-selective-v0.1/exclusions.json": "05143b210eace633f76bfe68f953025035b921bb0f7360f4bb5cd9dfbfb3f387",
+    "experiments/goal-progression/selfgoal-selective-v0.1/protocol_ja.md": "0d7681518a217a8802faf51327b39206130b31aae0575ac5d9f022f1cdb563db",
+    "experiments/goal-progression/selfgoal-selective-v0.1/theory_scope_ja.md": "692c6826f8bb20081f46773054b44c814b02ff24339f3c63a6a8c0715356246e",
+    "experiments/goal-progression/budget-aware-gate-v0.1/runner.py": "1a9c9d4394686998ac7b1ed37899e55e9266c659fb6ec0c1ea8867f450ca47f1",
+    "experiments/goal-progression/coupled-cap-replication-v0.1/runner.py": "bcb81e8723253562c2efaf48f0d33c019594c31737b2d66dd76d85256d344283",
+    ".github/workflows/archive-selfgoal-v01.yml": "906bf4506212cb864184425afe72c4ad57b74e8f09993e9f3c3bee32d11f5a9e",
+    "experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/independent_audit.json": "57a7466a7cc9e0cd660fa7f5b0a01389d7ee557049c90cbef77c7daee37a5b8b",
+    "experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/prior_evidence_audit.json": "6c597b11f0cc98e5f60cce80d7e87d30a91e6927e7a285f397e6fb32a61eaba5"
+  },
+  "artifacts": [
+    {
+      "key": "raw",
+      "run_id": 47808224612,
+      "artifact_id": 16062069781,
+      "name": "selfgoal-live-47808224612-1",
+      "bytes": 120322944,
+      "sha256": "986a6bf4881c5070c023e0d5d1272da4c45575ff7403265a19671a93413dd387"
+    },
+    {
+      "key": "prepare",
+      "run_id": 47808224612,
+      "artifact_id": 16054383680,
+      "name": "selfgoal-prepare-47808224612-1",
+      "bytes": 268314,
+      "sha256": "3953cf9c10bc06dbfd0f36eed4beb531270cb7c7a2f5e7a57143682a6a58bd96"
+    }
+  ],
+  "expected_primary_decision": "FAIL",
+  "expected_valid_responses": 12358,
+  "prior_budget_audit": "experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/independent_audit.json",
+  "prior_evidence_audit": "experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/prior_evidence_audit.json"
+}
