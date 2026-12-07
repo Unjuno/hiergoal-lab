@@ -1,5 +1,36 @@
 # HierGoal Lab — Hierarchical Goal Control Research
 
+
+<!-- budget-aware-gate-v0.1:47764296532:start -->
+
+## Latest budget-aware comparison — 2026-12-07 JST
+
+**Prespecified primary decision: PASS.** The positive-difference test and the observed five-percentage-point practical criterion passed. This does not establish a population lower confidence bound of five points.
+
+The new [real-API run](https://github.com/Unjuno/hiergoal-lab/actions/runs/47764296532) recorded **6,170 API attempts, 6,170 independently replayed valid responses and 7,148,816 tokens**. The final inventory contains 896 assigned trajectories: 896 terminal PASS/FAIL, 0 UNCERTAIN and 0 NOT_RUN. Integrity replay is PASS; that is distinct from the scientific decision above.
+
+The sole confirmatory contrast, **Luna / tight / B−D**, has observed difference **+10.16 pp**, conservative 95% interval **[-1.75, +21.32] pp**, and one-sided exact McNemar **p = 0.00531101**. Wins/losses/ties/unresolved: 18/5/105/0.
+
+| Model | Regime | S: fixed advice | D: fixed gate | A: budget advice | B: budget gate | Unresolved slots |
+| --- | --- | --- | --- | --- | --- | --- |
+| gpt-6-luna | tight | 121/128 | 110/128 | 121/128 | 123/128 | 0 |
+| gpt-6-luna | zero_slack | 57/64 | 43/64 | 58/64 | 53/64 | 0 |
+| gpt-6-sol | tight | 16/16 | 14/16 | 16/16 | 16/16 | 0 |
+| gpt-6-sol | zero_slack | 12/16 | 12/16 | 15/16 | 15/16 | 0 |
+
+Counts are root successes / assigned trajectories. Luna uses fresh tasks; Sol remeasures a frozen subset, so models and regimes are not pooled. All conditions use the Responses API, low reasoning, a 4,096-output-token cap and up to eight concurrent trajectories. Provider hardware, clock and internal batch are unobserved.
+
+Usage-based standard-price estimate: **$4.137621**; conservative accounting: **$4.561776**. These are estimates from recorded usage, not invoices, account balance, or confirmation that expiring credits were applied.
+
+**Scope:** the intermediate observation goals in this study were selected by an external finite search. This is not a new demonstration of model-generated goals or of general HierGoal superiority. B−A and the model/stress analyses remain descriptive; they do not establish a general benefit from enforcement. The earlier negative replication, incomplete pilot responses, and conditional checkpoint results remain part of the evidence.
+
+[Full Japanese report](experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/report_ja.md) · [Raw evidence ZIP](experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1/evidence.zip) · [Results and audit](experiments/goal-progression/live-budget-aware-gate-v0.1/run-47764296532-attempt-1) · [Reproduction instructions](experiments/goal-progression/budget-aware-analysis-v0.1/README_ja.md) · [Scoped theory and limits](docs/budget_aware_gate_theory_ja.md)
+
+**Historical record below:** the dated findings and research directions retained below describe their original experiments. They are preserved verbatim and are not retrospectively rescored by the new comparison.
+
+<!-- budget-aware-gate-v0.1:47764296532:end -->
+
+
 [![Offline CI](https://github.com/Unjuno/hiergoal-lab/actions/workflows/offline.yml/badge.svg)](https://github.com/Unjuno/hiergoal-lab/actions/workflows/offline.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
