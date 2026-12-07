@@ -1,0 +1,149 @@
+name: Self-generated selective goal comparison v0.1
+on:
+  push:
+    branches: [experiment/selfgoal-selective-v01]
+    paths:
+      - '.github/workflows/selfgoal-selective-v01.yml'
+      - 'experiments/goal-progression/selfgoal-selective-v0.1/**'
+      - 'experiments/goal-progression/authorizations/selfgoal-selective-v0.1-20261207.json'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: selfgoal-selective-v01
+  cancel-in-progress: false
+env:
+  EXP_DIR: experiments/goal-progression/selfgoal-selective-v0.1
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      manifest: ${{ steps.verify.outputs.manifest }}
+      cases: ${{ steps.verify.outputs.cases }}
+      candidates: ${{ steps.verify.outputs.candidates }}
+      slots: ${{ steps.verify.outputs.slots }}
+      authorized: ${{ steps.verify.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Prepare fixed public sampling and verify the offline apparatus
+        run: |
+          set -euo pipefail
+          python "$EXP_DIR/runner.py" prepare --output "$RUNNER_TEMP/selfgoal-prepare"
+      - name: Verify all frozen inputs and the one-time authorization
+        id: verify
+        run: |
+          python - <<'PY'
+          import os,json,subprocess
+          from pathlib import Path
+          exp=Path(os.environ['EXP_DIR'])
+          root=Path(os.environ['RUNNER_TEMP'])/'selfgoal-prepare'
+          prep=json.loads((root/'preparation.json').read_text())
+          manifest=json.loads((root/'manifest.json').read_text())
+          def blob(path):
+              return subprocess.check_output(['git','hash-object',str(path)],text=True).strip()
+          expected={'runner_blob': 'e3920fdb5cd7d2ce6a827645063009bb948517a7', 'protocol_blob': '506309cdc99de0d7b97a32706bfbdd4f8e4ab44f', 'theory_blob': 'c6a830ab27307d3a450f5cce71cd1bdf89c63c28', 'exclusions_blob': '8f9e839a72deb955c5f539dfd8a794c3ae459909', 'test_blob': '8d3e0e813a9d738cbad4643013bad0b2418c46e2', 'auditor_blob': '92bae0f5f3ec48feb87ed4e89eb6008ed2044b93', 'legacy_blob': 'a1af2622a582bd5cfb9e8e76e81d8db5b7594d91', 'base_blob': '528ee64525674d8fe802dbdb2e4aa781cb963c92', 'manifest_sha256': 'af81e5095090953dbbda10bb6f0550a674fd6a56e8e0738b8e65b3ab2652c399', 'cases_sha256': '429565ee309e2f9ccb594f94b275d699b218f3ebb219d65786821da58b20df0d', 'candidate_ledger_sha256': 'b737e457b343ca983cb2740fee22d90e47b50fb981e3a92abef3b24eb8dcbee3', 'slots_sha256': '55a90d0985ba66ca12e543cf7c86163f8ed8ac8e664f83f1840a38efe449b3a4', 'assigned_executor_trials': 1536, 'max_requests': 14848, 'budget_nano_usd': 8000000000, 'max_duration_seconds': 7200, 'stratum_counts': {'k1': 258, 'k2': 254}, 'diagnostic_cases': 256, 'model': 'gpt-6-luna', 'reason': 'The user explicitly requested further real API experiments to complete the research and stated that credits expire in a few hours today. This new frozen experiment has an USD8 conservative usage-estimate ceiling and a 7200-second API-admission limit; the ceiling is not a verified account balance and no credit-expiration timestamp is asserted.'}
+          expected['workflow_blob']=blob('.github/workflows/selfgoal-selective-v01.yml')
+          files={'runner_blob':exp/'runner.py','protocol_blob':exp/'protocol_ja.md',
+                 'theory_blob':exp/'theory_scope_ja.md','exclusions_blob':exp/'exclusions.json',
+                 'test_blob':exp/'test_offline.py','auditor_blob':exp/'independent_audit.py',
+                 'legacy_blob':exp.parent/'budget-aware-gate-v0.1/runner.py',
+                 'base_blob':exp.parent/'coupled-cap-replication-v0.1/runner.py'}
+          for key,path in files.items():
+              assert blob(path)==expected[key],('source mismatch',key)
+          for key in ('manifest_sha256','cases_sha256','candidate_ledger_sha256','slots_sha256'):
+              assert prep[key]==expected[key],('preparation mismatch',key)
+          assert prep['apparatus']=='PASS'
+          assert prep['assigned_executor_trials']==expected['assigned_executor_trials']==1536
+          assert prep['max_requests']==expected['max_requests']==14848
+          assert prep['checks']['prior_public_overlap']==0
+          assert prep['checks']['stratum_counts']==expected['stratum_counts']
+          assert prep['checks']['diagnostic_cases']==expected['diagnostic_cases']
+          assert manifest['budget_nano_usd']==expected['budget_nano_usd']==8000000000
+          assert manifest['max_duration_seconds']==expected['max_duration_seconds']==7200
+          assert manifest['model']==expected['model']=='gpt-6-luna'
+          assert manifest['workers']==8 and manifest['retries']==0
+          authpath=Path('experiments/goal-progression/authorizations/selfgoal-selective-v0.1-20261207.json')
+          authorized=False
+          if authpath.exists():
+              assert os.environ['GITHUB_REF']=='refs/heads/experiment/selfgoal-selective-v01'
+              assert os.environ['GITHUB_RUN_ATTEMPT']=='1'
+              assert json.loads(authpath.read_text())==expected
+              assert subprocess.check_output(['git','diff','--name-status','--no-renames','HEAD^','HEAD'],text=True).strip()=='A\t'+str(authpath)
+              authorized=True
+          outputs={'manifest':prep['manifest_sha256'],'cases':prep['cases_sha256'],
+                   'candidates':prep['candidate_ledger_sha256'],'slots':prep['slots_sha256'],
+                   'authorized':str(authorized).lower()}
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              for key,value in outputs.items():
+                  f.write(key+'='+value+'\n')
+          print('AUTHORIZATION',json.dumps(outputs,sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: selfgoal-prepare-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/selfgoal-prepare
+          if-no-files-found: warn
+          retention-days: 90
+  live:
+    needs: prepare
+    if: github.run_attempt == 1 && needs.prepare.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Run the bounded real-API planner and executor comparison
+        timeout-minutes: 126
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EXPECTED_MANIFEST: ${{ needs.prepare.outputs.manifest }}
+          EXPECTED_CASES: ${{ needs.prepare.outputs.cases }}
+          EXPECTED_CANDIDATES: ${{ needs.prepare.outputs.candidates }}
+          EXPECTED_SLOTS: ${{ needs.prepare.outputs.slots }}
+        run: |
+          set -euo pipefail
+          test -n "$OPENAI_API_KEY"
+          python "$EXP_DIR/runner.py" live --approve-paid-api --expected-manifest "$EXPECTED_MANIFEST" --expected-cases "$EXPECTED_CASES" --expected-candidates "$EXPECTED_CANDIDATES" --expected-slots "$EXPECTED_SLOTS" --output "$RUNNER_TEMP/selfgoal-live"
+      - name: Save execution identity and replay all available terminal evidence
+        if: always()
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os,json,platform,datetime
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'selfgoal-live'
+          out.mkdir(parents=True,exist_ok=True)
+          identity={'repository':os.environ['GITHUB_REPOSITORY'],'run_id':os.environ['GITHUB_RUN_ID'],
+                    'run_attempt':os.environ['GITHUB_RUN_ATTEMPT'],'head_sha':os.environ['GITHUB_SHA'],
+                    'python':platform.python_version(),'client_platform':platform.platform(),
+                    'provider_hardware_clock_internal_batch':'unobserved','max_concurrency':8,
+                    'api_admission_limit_seconds':7200,'conservative_usage_limit_usd':8,
+                    'recorded_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+          (out/'execution.json').write_text(json.dumps(identity,indent=2)+'\n')
+          PY
+          if test -f "$RUNNER_TEMP/selfgoal-live/summary.json"; then
+            python "$EXP_DIR/runner.py" audit --output "$RUNNER_TEMP/selfgoal-live"
+            cat "$RUNNER_TEMP/selfgoal-live/summary.json"
+          else
+            echo 'Incomplete evidence; retain raw records and partial plans/trials. No completed-performance claim.'
+            exit 1
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: selfgoal-live-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/selfgoal-live
+          if-no-files-found: warn
+          retention-days: 90
