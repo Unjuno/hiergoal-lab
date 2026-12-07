@@ -327,7 +327,7 @@ def contrast(w,l,t,u):
  return {"win":w,"loss":l,"tie":t,"unknown":u,"gain":(w-l)/n,
   "one_sided_exact_p":p,"simultaneous_interval":[max(-1.0,lw-ul),min(1.0,uw-ll)]}
 def decision(s):
- contrasts={k:contrast(**s["paired"]["tight"][k]) for k in ("D-F","D-S")}
+ contrasts={k:contrast(*(s["paired"]["tight"][k][q] for q in ("win","loss","tie","unknown"))) for k in ("D-F","D-S")}
  complete=s["statuses"].get("PASS",0)+s["statuses"].get("FAIL",0)==BLOCK_N*len(ARMS)
  quality=all(x["noncompleted_rate"] is not None and x["noncompleted_rate"]<=MAX_INCOMPLETE_RATE for x in s["results"]["tight"].values())
  result="UNCERTAIN"
