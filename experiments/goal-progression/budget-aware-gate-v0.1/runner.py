@@ -74,6 +74,7 @@ MANIFEST = {
     "budget_nano_usd": BUDGET_NANO_USD, "rates_nano_usd_per_token": RATES,
     "input_reservation": "UTF-8 byte count of canonical request plus 2048 tokens; observed usage must fit bound",
     "budget_policy": "reserve input guard plus maximum output before admitting request; include concurrent reservations; errors and unknown usage retain entire reservation; standard estimates are not account invoices",
+    "budget_assumptions": "reservation bounds are checked against returned integer usage; a breach is charged at its observed usage, explicitly flagged and stops the run; any reservation or conservative-cap breach forces the scientific decision to UNCERTAIN",
     "analysis": {
         "primary": "gpt-6-luna/tight/B-D", "min_observed_gain": MIN_GAIN,
         "one_sided_exact_p_max": 0.05,
@@ -327,6 +328,8 @@ class Client:
         self.pending = {}
         self.standard_estimate = 0
         self.unknown_charge_count = 0
+        self.reservation_breach_count = 0
+        self.limit_violation_observed = False
         self.stop_reason = None
         self.started = time.monotonic()
 
@@ -342,6 +345,9 @@ class Client:
                     "pending_reservations_nano_usd": sum(self.pending.values()),
                     "standard_usage_estimate_nano_usd": self.standard_estimate,
                     "unknown_charge_count": self.unknown_charge_count,
+                    "reservation_breach_count": self.reservation_breach_count,
+                    "conservative_limit_violation_observed": self.limit_violation_observed,
+                    "budget_assumptions_valid": self.reservation_breach_count == 0 and not self.limit_violation_observed,
                     "requests_admitted": self.count, "stop_reason": self.stop_reason,
                     "conservative_committed_usd": self.committed / 1e9,
                     "standard_usage_estimate_usd": self.standard_estimate / 1e9}
@@ -368,7 +374,8 @@ class Client:
             dump(self.out / "budget.json", self.ledger())
         record_path = self.out / "requests" / f"{num:05}.json"
         record = {"number": num, "slot": label, "request": body,
-                  "input_token_reservation": bound, "reserved_nano_usd": reserve}
+                  "input_token_reservation": bound, "reserved_nano_usd": reserve,
+                  "reservation_breach": False}
         dump(record_path, record)
         began = time.monotonic()
         measured = None
@@ -390,10 +397,14 @@ class Client:
             ni, no = usage.get("input_tokens"), usage.get("output_tokens")
             if type(ni) is not int or type(no) is not int or min(ni, no) < 0:
                 raise ValueError("invalid_token_usage")
-            if ni > bound or no > MAX_OUTPUT:
-                raise ValueError("usage_exceeded_reservation")
             measured = (ni * rates["guard_input"] + no * rates["output"],
                         ni * rates["input"] + no * rates["output"])
+            if ni > bound or no > MAX_OUTPUT:
+                record["reservation_breach"] = True
+                record["reservation_breach_detail"] = {"input_tokens": ni, "input_bound": bound,
+                                                       "output_tokens": no, "output_bound": MAX_OUTPUT}
+                self.stop("usage_exceeded_reservation")
+                raise ValueError("usage_exceeded_reservation")
         except urllib.error.HTTPError as err:
             try:
                 code = json.loads(err.read()).get("error", {}).get("code")
@@ -411,6 +422,8 @@ class Client:
         record["elapsed_seconds"] = time.monotonic() - began
         with self.lock:
             self.pending.pop(num)
+            if record["reservation_breach"]:
+                self.reservation_breach_count += 1
             if measured is None:
                 self.committed += reserve
                 self.unknown_charge_count += 1
@@ -422,7 +435,10 @@ class Client:
                 record["settled_conservative_nano_usd"] = measured[0]
                 record["standard_usage_estimate_nano_usd"] = measured[1]
                 record["charge_known"] = True
-            assert self.committed + sum(self.pending.values()) <= BUDGET_NANO_USD
+            record["limit_exceeded_after_settlement"] = self.committed + sum(self.pending.values()) > BUDGET_NANO_USD
+            if record["limit_exceeded_after_settlement"]:
+                self.limit_violation_observed = True
+                self.stop("conservative_budget_estimate_exceeded")
             dump(record_path, record)
             dump(self.out / "budget.json", self.ledger())
         return None if "error" in record else record["response"]
@@ -493,13 +509,15 @@ def summarize(cases, slots, trials, recs, budget):
     complete = all(a["statuses"].get("PASS", 0) + a["statuses"].get("FAIL", 0) == COUNTS["tight"] for a in primary_arms.values())
     quality = all(a["noncompleted_rate"] is not None and a["noncompleted_rate"] <= MAX_BAD_RATE and a["parse_invalid_rate"] <= MAX_BAD_RATE for a in primary_arms.values())
     result = "UNCERTAIN"
-    if complete and quality:
+    budget_valid = budget.get("budget_assumptions_valid") is True
+    if complete and quality and budget_valid:
         if primary["gain"] >= MIN_GAIN and primary["one_sided_exact_p"] <= 0.05:
             result = "PASS"
         elif primary["individual_conservative_95_interval"][1] < MIN_GAIN:
             result = "FAIL"
     summary["confirmatory"] = {"decision": result, "primary": "gpt-6-luna/tight/B-D", "complete": complete,
-                               "quality_gate": quality, "min_gain": MIN_GAIN, "contrast": primary,
+                               "quality_gate": quality, "budget_assumptions_valid": budget_valid,
+                               "min_gain": MIN_GAIN, "contrast": primary,
                                "scope": "this generator and fixed model only; FAIL rejects the practical five-point target, not all benefits"}
     return summary
 
@@ -648,13 +666,22 @@ def audit(out):
         assert rec["input_token_reservation"] == bound and rec["reserved_nano_usd"] == reserve
         if rec.get("charge_known"):
             usage = rec["response"]["usage"]
-            assert usage["input_tokens"] <= bound and usage["output_tokens"] <= MAX_OUTPUT
+            breach = usage["input_tokens"] > bound or usage["output_tokens"] > MAX_OUTPUT
+            assert rec["reservation_breach"] == breach
+            if breach:
+                assert rec["error"]["code"] == "usage_exceeded_reservation"
             assert rec["settled_conservative_nano_usd"] == usage["input_tokens"] * rates["guard_input"] + usage["output_tokens"] * rates["output"]
+            assert rec["standard_usage_estimate_nano_usd"] == usage["input_tokens"] * rates["input"] + usage["output_tokens"] * rates["output"]
     budget = json.loads((out / "budget.json").read_text()) if (out / "budget.json").exists() else None
     if full:
         assert budget["pending_reservations_nano_usd"] == 0
         assert budget["conservative_committed_nano_usd"] == sum(r["settled_conservative_nano_usd"] for r in recs)
-        assert budget["conservative_committed_nano_usd"] <= BUDGET_NANO_USD
+        assert budget["reservation_breach_count"] == sum(r["reservation_breach"] for r in recs)
+        assert budget["conservative_limit_violation_observed"] == any(r["limit_exceeded_after_settlement"] for r in recs)
+        assert budget["budget_assumptions_valid"] == (budget["reservation_breach_count"] == 0 and not budget["conservative_limit_violation_observed"])
+        if budget["conservative_committed_nano_usd"] > BUDGET_NANO_USD:
+            assert budget["conservative_limit_violation_observed"] and not budget["budget_assumptions_valid"]
+        assert budget["standard_usage_estimate_nano_usd"] == sum(r.get("standard_usage_estimate_nano_usd", 0) for r in recs)
         assert summarize(cases, slots, trials, recs, budget) == json.loads((out / "summary.json").read_text())
     result = {"replay": "PASS", "complete_inventory": full, "requests": len(recs),
               "valid_responses": len(good), "terminal_checks": len(trials),
