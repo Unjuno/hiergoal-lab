@@ -251,8 +251,11 @@ def render(audit, summary, failures, interventions, prior, id_check):
     results = audit["results"]
     d = results[MODELS[0]]["tight"]["D"]
     b = results[MODELS[0]]["tight"]["B"]
+    ba = audit["paired"][MODELS[0]]["tight"]["B-A"]
     budget = audit["budget"]
     status = primary["decision"]
+    invalid_proposals = sum(row["parse_invalid"] for regimes in results.values()
+                            for arms in regimes.values() for row in arms.values())
     complete_all = sum(audit["trial_statuses"].get(k, 0) for k in ("PASS", "FAIL")) == audit["checks"]["all_slots"]
     decision_text = {
         "PASS": "主要比較は事前に定めた運用基準を満たした。これは正差の検定通過と観測差の実務閾値達成を意味し、母効果の95%下限が5 pp以上という意味ではない。",
@@ -265,13 +268,19 @@ def render(audit, summary, failures, interventions, prior, id_check):
              f"Lunaのtight条件で、Bは **{b['statuses'].get('PASS',0)}/{b['assigned']}**、Dは **{d['statuses'].get('PASS',0)}/{d['assigned']}** の成功だった。"
              f"対応付き成功率差は **{pp(c.get('gain'))}**、保守的95%区間は **{interval(c)}**、正差を対象にした片側 exact McNemar p 値は **{pval(c)}**。"
              f"勝ち・負け・同率・未確定は順に {c['win']}・{c['loss']}・{c['tie']}・{c['unknown']} 対である。", "",
+             "この片側検定と保守的区間は、同じ統計手続きの反転ではない。区間は勝ち率・負け率を別々に広く囲んで差を作るため、"
+             "検定が有意でも区間が0を含むことがある。区間から正の下限や5 pp以上の下限が確定したとは主張しない。", "",
+             f"同じ主要課題での副次比較B−Aは **{pp(ba.get('gain'))}**、{ba['win']}勝{ba['loss']}敗、片側p値 **{pval(ba)}** だった。"
+             "固定ゲートDを修正する比較と、助言だけのA/Sに強制機能を追加する利益は別問題である。"
+             "今回、助言のみへの優越・同等性・非劣性、強制固有の追加利益は確認していない。群ごとのAPI応答は独立なので、成功数の純増をその件数の個別救済と解釈しない。", "",
              f"[事前固定プロトコル]({PROTOCOL})、[固定ソース]({SOURCE})、[実行記録]({RUN})、[集計・独立監査の保存先]({RESULTS})。"
              "以下の新実験の数値は、原応答から別実装で再計算した監査と原集計の一致を確認して使用した。", "",
              "### 1.1. 今回完成させたものと、検証した主張", "",
              f"全 {audit['checks']['all_slots']} 軌道の最終台帳を保存した。"
              + ("全軌道がPASSまたはFAILで終了している。" if complete_all else "未確定または未実行の軌道が残っており、その枠も消さずに表示する。")
              + f"新しいAPI試行は {summary['actual_attempts']:,} 件、そのうち検証可能な有効応答は {summary['valid_responses']:,} 件、completedは {summary['completed_responses']:,} 件である。"
-             "監査と本レポート生成では新しいモデル呼出を行っていない。", "",
+             f"ここで有効応答とは提供側応答として検証できる記録を指す。所定の操作形式として解析できなかった応答は {invalid_proposals} 件あり、"
+             "その呼出消費と失敗も集計に含めた。全completedと全操作正常は同義ではない。監査と本レポート生成では新しいモデル呼出を行っていない。", "",
              "**対象は、外部の有限探索で選択した『特定ジョブを観測する』中間目標と、その助言・拒否・撤回の制御である。モデルが自ら生成する目標一般や、階層型エージェント一般の優越を実証したものではない。**"
              "LLMは各API呼出で実際の操作を提案し、環境が物理的な費用と最終目標を評価する。課題生成・中間目標選択・環境遷移・成功判定は決定的なコードで行う。", "",
              "### 1.2. 比較条件と測定条件", "",
