@@ -422,6 +422,7 @@ def write_report(data,prior,provenance,out,plot_captions):
    ['A','同一 LLM goal と公開認定情報を助言として与える。予算に応じた撤回あり','初回 1 call、修正時は合計 2 calls','計画を含めて 10 / 8'],
    ['B','A と同じ goal・情報・費用・撤回に、未達中の早期 allocate の拒否を追加','A と同じ共有計画を帰属','計画を含めて 10 / 8']]),
   '', '**B−A** はこの条件下で拒否を加える効果、**B−F** は生成・認定・助言・撤回・拒否と計画費用を含む方法全体の効果である。同じ上限 calls/ticks を持つことは、実際の使用 tokens、USD、遅延が等しいことを意味しない。',
+  '', 'ここで「撤回」とは、中間目標を優先する明示的な助言欄を消し、B群では未達を理由とする拒否を以後停止し、履歴でinspectを任意と通知することである。初期計画のadopted_goal・採用経路・公開認定情報はplanning_informationに残る。この取扱いはA/B共通である。',
   '', '## 2. 主要結果：全ケースを保持した paired 比較','',
   table(['群','割付','PASS','FAIL','UNCERTAIN','NOT_RUN','PASS / 全割付'],[
    [arm,rows[arm]['assigned'],rows[arm]['pass'],rows[arm]['fail'],rows[arm]['uncertain'],rows[arm]['not_run'],f"{rows[arm]['success_pct']:.2f}%"] for arm in ARMS]),
